@@ -105,7 +105,7 @@ https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 ## Baka V2 原生 Provider
 
-55 个 Baka V2 Provider（`baka-plugins/*.js`），与 MusicFree、澜音同平台但按 Baka V2 规范独立实现。首行固定为 `// @baka-provider 2`，同步 CommonJS 导出，只使用官方 SDK。
+55 个 Baka V2 Provider（`baka-plugins/*.js`），与 MusicFree、澜音同平台但按 Baka V2 规范独立实现。首行固定为 `// @baka-provider 2`，同步 CommonJS 导出，只使用官方 SDK；公开仓仅分发混淆产物。
 
 - 批量导入清单：`baka-list.json`，严格使用官方 V2 订阅格式 `{plugins:[{id,name,author,version,url}]}`
 - 页面展示目录：`baka-catalog.json`，额外保留 sourceId、能力、音质与分类字段
