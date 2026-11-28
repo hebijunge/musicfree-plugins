@@ -56,7 +56,7 @@ function main() {
   console.log("\n✅ gen-site 完成：");
   console.log("   MusicFree 插件:", mf.plugins.length, "个");
   console.log("   澜音 Ceru 插件:", ceru.count, "个");
-  console.log("   Baka V2 Provider:", baka.count, "个");
+  console.log("   Baka V2 Provider:", baka.plugins.length, "个");
   console.log("   MusicFree 分类:", mfCat);
 }
 

@@ -188,7 +188,7 @@ window.Site.ready(function(){
   getJSON('plugins.json').then(function(d){mfItems=(d.plugins||mfItems).filter(function(p){return fileOf(p).indexOf('five-source-lx')<0});renderDir()}).catch(function(){renderDir()});
   getJSON('ceru-list.json').then(function(d){ceruItems[2]=d.plugins||[];renderDir()}).catch(function(){renderDir()});
   getJSON('ceru-list-v3.json').then(function(d){ceruItems[3]=(d.plugins||[]).map(function(p){p.manifestVersion=3;return p});renderDir()}).catch(function(){renderDir()});
-  getJSON('baka-list.json').then(function(d){bakaItems=d.plugins||[];renderDir()}).catch(function(){renderDir()});
+  getJSON('baka-catalog.json').then(function(d){bakaItems=d.plugins||[];renderDir()}).catch(function(){renderDir()});
   renderBackup();renderDir();
   document.getElementById('update-time').textContent='数据更新于 '+new Date().toLocaleString('zh-CN');
 });

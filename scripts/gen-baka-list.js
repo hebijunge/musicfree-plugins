@@ -1,11 +1,15 @@
-// 从 baka-plugins/*.js 读取 V2 manifest，生成 baka-list.json
+// 从 Baka V2 provider  manifest 生成官方订阅清单与页面展示目录。
+// 官方订阅格式: { plugins: [{ id, name, author, version, url }] }
+// 页面展示格式: baka-catalog.json（保留分类、能力、音质等扩展字段）
 // 用法: node scripts/gen-baka-list.js
+// 可选: BAKA_SRC_DIR=/path/to/private/baka-v2 BAKA_PUBLIC_BASE=https://...
 'use strict';
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const DIR = path.join(ROOT, 'baka-plugins');
+const DIR = process.env.BAKA_SRC_DIR || path.join(ROOT, 'baka-plugins');
+const PUBLIC_BASE = (process.env.BAKA_PUBLIC_BASE || 'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/').replace(/\/$/, '') + '/';
 const CAT_EDM = /电音|舞曲|Mix|黑色音频|172|36dj|dianyinge|hy57|mixdj|spacedj|xxedm|y2002|82dj/i;
 const CAT_DJ = /DJ|54dj|73dj|dj6|dj766|djcsj|djkk|djmei|djdjuu|djyule|djyyy|huole|huolongdj|pgdjz|qqdj|bibdj|bobidj|ddddj|djduoduo/i;
 const CAT_COMMON = /^org\.hebijunge\.(qq|kuwo|kugou|migu|netease|qishui)$/;
@@ -27,21 +31,26 @@ function categorize(id, name, top) {
   if (CAT_RADIO.test(id)) return 'radio';
   return 'music';
 }
-const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.js')).sort();
-const plugins = [];
 
+const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.js')).sort();
+const subscription = [];
+const catalog = [];
 for (const file of files) {
   const provider = require(path.join(DIR, file));
   const manifest = provider && provider.manifest;
-  if (!manifest || !manifest.id || !manifest.name) throw new Error('invalid Baka manifest: ' + file);
+  if (!manifest || !manifest.id || !manifest.name || !manifest.author || !manifest.version) throw new Error('invalid Baka manifest: ' + file);
+  const url = PUBLIC_BASE + encodeURIComponent(file);
+  subscription.push({ id: manifest.id, name: manifest.name, author: manifest.author, version: manifest.version, url });
   const supportedQualities = manifest.supportedQualities || [];
   const top = topQuality(supportedQualities);
-  plugins.push({
+  catalog.push({
     name: manifest.name,
-    version: manifest.version || '1.0.0',
+    version: manifest.version,
     file,
+    url,
     id: manifest.id,
     sourceId: manifest.sourceId,
+    author: manifest.author,
     capabilities: manifest.capabilities || [],
     supportedSearchType: manifest.supportedSearchType || [],
     supportedQualities,
@@ -50,6 +59,7 @@ for (const file of files) {
   });
 }
 
-const out = { generatedAt: new Date().toISOString(), count: plugins.length, plugins };
-fs.writeFileSync(path.join(ROOT, 'baka-list.json'), JSON.stringify(out, null, 2) + '\n');
-console.log('baka-list.json written: ' + plugins.length + ' plugins');
+fs.writeFileSync(path.join(ROOT, 'baka-list.json'), JSON.stringify({ plugins: subscription }, null, 2) + '\n');
+fs.writeFileSync(path.join(ROOT, 'baka-catalog.json'), JSON.stringify({ generatedAt: new Date().toISOString(), count: catalog.length, plugins: catalog }, null, 2) + '\n');
+console.log('baka-list.json written: ' + subscription.length + ' plugins');
+console.log('baka-catalog.json written: ' + catalog.length + ' plugins');

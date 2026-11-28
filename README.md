@@ -107,11 +107,12 @@ https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 55 个 Baka V2 Provider（`baka-plugins/*.js`），与 MusicFree、澜音同平台但按 Baka V2 规范独立实现。首行固定为 `// @baka-provider 2`，同步 CommonJS 导出，只使用官方 SDK。
 
-- 清单：`baka-list.json`（55 个，含 name/version/id/sourceId/能力与音质声明，由 `scripts/gen-baka-list.js` 生成）
+- 批量导入清单：`baka-list.json`，严格使用官方 V2 订阅格式 `{plugins:[{id,name,author,version,url}]}`
+- 页面展示目录：`baka-catalog.json`，额外保留 sourceId、能力、音质与分类字段
 - 在线导入链接示例：`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js`
 - 订阅站首页「Baka V2」区可浏览全部 Provider 并复制链接
 
-**导入方法：** Baka 客户端 → 插件管理 → 导入 Provider → 粘贴在线链接或选择本地 `.js`。
+**导入方法：** Baka 客户端 → 插件管理 → 导入 Provider/订阅 → 粘贴 `baka-list.json` 链接，或选择单个 `.js` 文件。
 
 ## 洛雪（LX）自定义源 · 多播放器通用
 
@@ -198,8 +199,9 @@ LX 自定义源为非订阅机制，一次导入一个脚本，升级需重新�
 - `sub/<line>/<cat>.json` — 分类订阅清单（main / dj / radio / music / all），按线路分组
 - `ceru-list.json` — 澜音 Ceru 插件清单（55 个，由 `ceru-plugins/` 生成）
 - `ceru-plugins/*.ceru.js` — 澜音 Ceru v2 原生插件（55 个，与 MusicFree 插件严格分离）
-- `baka-list.json` — Baka V2 Provider 清单（55 个，由 `baka-plugins/` 生成）
-- `baka-plugins/*.js` — Baka V2 原生 Provider（55 个，与 MusicFree / 澜音严格分离）
+- `baka-list.json` — Baka V2 官方批量导入订阅（`plugins[]`，每项 `id/name/author/version/url`）
+- `baka-catalog.json` — Baka V2 页面展示目录（能力、音质、分类等扩展字段）
+- `baka-plugins/*.js` — Baka V2 混淆产物（与 MusicFree / 澜音严格分离）
 - `plugins/five-source-lx.plugin.v1.6.0.js` — 洛雪自定义源脚本（仅洛雪专区入口分发，不进任何 `plugins*.json`）
 - `scripts/gen-site.js` — **统一生成入口**：串行跑 subscriptions + ceru-list + baka-list + readme（改完插件跑这一个命令）
 - `scripts/gen-subscriptions.js` — 生成分类 + 线路订阅清单
