@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:39:36.643Z",
+  "generatedAt": "2026-11-29T11:03:37.412Z",
   "count": 55,
   "plugins": [
     {
@@ -328,7 +328,7 @@
         "hires",
         "dolby"
       ],
-      "category": "music",
+      "category": "common",
       "topQuality": "hires"
     },
     {

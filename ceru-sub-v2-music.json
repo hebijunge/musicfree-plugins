@@ -1,6 +1,6 @@
 {
-  "desc": "music · 13 个澜音插件",
-  "count": 13,
+  "desc": "music · 12 个澜音插件",
+  "count": 12,
   "plugins": [
     {
       "name": "一听音乐",
@@ -59,23 +59,6 @@
         "flac"
       ],
       "topQuality": "flac"
-    },
-    {
-      "name": "B站",
-      "version": "1.0.2",
-      "file": "bilibili.ceru.js",
-      "description": "B站 原生澜音 provider",
-      "author": "hebijunge",
-      "id": "ceru.bilibili",
-      "category": "music",
-      "qualities": [
-        "64k",
-        "96k",
-        "192k",
-        "hires",
-        "dolby"
-      ],
-      "topQuality": "hires"
     },
     {
       "name": "好听轻音乐",

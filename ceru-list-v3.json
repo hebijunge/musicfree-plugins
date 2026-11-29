@@ -203,7 +203,7 @@
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",
       "id": "ceru.bilibili",
-      "category": "music",
+      "category": "common",
       "qualities": [
         "64k",
         "96k",
@@ -211,7 +211,7 @@
         "hires",
         "dolby"
       ],
-      "topQuality": "192k",
+      "topQuality": "dolby",
       "manifestVersion": 3,
       "homeSections": []
     },

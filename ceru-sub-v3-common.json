@@ -1,7 +1,26 @@
 {
-  "desc": "common · 6 个澜音插件",
-  "count": 6,
+  "desc": "common · 7 个澜音插件",
+  "count": 7,
   "plugins": [
+    {
+      "name": "B站",
+      "version": "1.0.2",
+      "file": "v3/bilibili.ceru.js",
+      "description": "B站 原生澜音 provider",
+      "author": "hebijunge",
+      "id": "ceru.bilibili",
+      "category": "common",
+      "qualities": [
+        "64k",
+        "96k",
+        "192k",
+        "hires",
+        "dolby"
+      ],
+      "topQuality": "dolby",
+      "manifestVersion": 3,
+      "homeSections": []
+    },
     {
       "name": "酷狗音乐",
       "version": "2.1.2",

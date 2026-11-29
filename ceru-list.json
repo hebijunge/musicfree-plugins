@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:39:54.133Z",
+  "generatedAt": "2026-11-29T11:06:32.317Z",
   "count": 55,
   "plugins": [
     {
@@ -147,7 +147,7 @@
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",
       "id": "ceru.bilibili",
-      "category": "music",
+      "category": "common",
       "qualities": [
         "64k",
         "96k",
@@ -155,7 +155,7 @@
         "hires",
         "dolby"
       ],
-      "topQuality": "hires"
+      "topQuality": "dolby"
     },
     {
       "name": "波比DJ",

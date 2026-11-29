@@ -12,7 +12,7 @@ const DIR = process.env.BAKA_SRC_DIR || path.join(ROOT, 'baka-plugins');
 const PUBLIC_BASE = (process.env.BAKA_PUBLIC_BASE || 'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/').replace(/\/$/, '') + '/';
 const CAT_EDM = /电音|舞曲|Mix|黑色音频|172|36dj|dianyinge|hy57|mixdj|spacedj|xxedm|y2002|82dj/i;
 const CAT_DJ = /DJ|54dj|73dj|dj6|dj766|djcsj|djkk|djmei|djdjuu|djyule|djyyy|huole|huolongdj|pgdjz|qqdj|bibdj|bobidj|ddddj|djduoduo/i;
-const CAT_COMMON = /^org\.hebijunge\.(qq|kuwo|kugou|migu|netease|qishui)$/;
+const CAT_COMMON = /^org\.hebijunge\.(qq|kuwo|kugou|migu|netease|qishui|bilibili)$/;
 const CAT_RADIO = /^org\.hebijunge\.(fanqie|lrts|bokantingshu|missevan|qingting|ximalaya|lizhi|neteaseradio|cctv|xiangsheng-pingshu)$/;
 const QUAL_RANK = { '64k': 1, '96k': 2, '128k': 3, '192k': 4, '320k': 5, flac: 6, flac24bit: 7, hires: 8, master: 9 };
 function topQuality(qualities) {
