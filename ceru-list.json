@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T23:03:03.636Z",
+  "generatedAt": "2026-11-29T00:55:52.009Z",
   "count": 55,
   "plugins": [
     {
       "name": "172Mix",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "172mix.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -17,7 +17,7 @@
     },
     {
       "name": "一听音乐",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "1ting.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -30,7 +30,7 @@
     },
     {
       "name": "36DJ",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "36dj.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -43,7 +43,7 @@
     },
     {
       "name": "我是DJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "54dj.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -56,7 +56,7 @@
     },
     {
       "name": "5sing",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "5sing.ceru.js",
       "description": "支持音质：128k/192k/320k",
       "author": "hebijunge",
@@ -71,7 +71,7 @@
     },
     {
       "name": "73DJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "73dj.ceru.js",
       "description": "73DJ",
       "author": "hebijunge",
@@ -84,7 +84,7 @@
     },
     {
       "name": "82DJ舞曲网",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "82dj.ceru.js",
       "description": "支持音质：64k/320k",
       "author": "hebijunge",
@@ -98,7 +98,7 @@
     },
     {
       "name": "聚合源",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "file": "agg.ceru.js",
       "description": "聚合源 原生澜音 provider",
       "author": "hebijunge",
@@ -113,7 +113,7 @@
     },
     {
       "name": "Apple Music",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "apple-music.ceru.js",
       "description": "Apple Music 搜索 + 酷我兜底取链，音质 128k/320k/flac",
       "author": "hebijunge",
@@ -128,7 +128,7 @@
     },
     {
       "name": "宝贝DJ",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "bibdj.ceru.js",
       "description": "支持音质：128k/320k",
       "author": "hebijunge",
@@ -142,7 +142,7 @@
     },
     {
       "name": "B站",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "file": "bilibili.ceru.js",
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",
@@ -159,7 +159,7 @@
     },
     {
       "name": "波比DJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "bobidj.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -172,7 +172,7 @@
     },
     {
       "name": "博看听书",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "bokantingshu.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -185,7 +185,7 @@
     },
     {
       "name": "CCTV听音",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "cctv.ceru.js",
       "description": "央视听音，AAC over HLS，音质 128k/64k",
       "author": "hebijunge",
@@ -199,7 +199,7 @@
     },
     {
       "name": "清风DJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "ddddj.ceru.js",
       "description": "支持音质：96k/320k",
       "author": "hebijunge",
@@ -213,7 +213,7 @@
     },
     {
       "name": "电音阁",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "dianyinge.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -226,7 +226,7 @@
     },
     {
       "name": "DJ6",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "file": "dj6.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -239,7 +239,7 @@
     },
     {
       "name": "DJ766",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "dj766.ceru.js",
       "description": "支持音质：96k/320k",
       "author": "hebijunge",
@@ -253,7 +253,7 @@
     },
     {
       "name": "DJ串烧集",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "djcsj.ceru.js",
       "description": "支持音质：64k/320k",
       "author": "hebijunge",
@@ -267,20 +267,23 @@
     },
     {
       "name": "DJ多多",
-      "version": "1.0.0",
+      "version": "1.1.2",
       "file": "djduoduo.ceru.js",
-      "description": "支持音质：64k",
+      "description": "支持音质：64k/128k/320k/flac",
       "author": "hebijunge",
       "id": "ceru.djduoduo",
-      "category": "dj64",
+      "category": "djhq",
       "qualities": [
-        "64k"
+        "64k",
+        "128k",
+        "320k",
+        "flac"
       ],
-      "topQuality": "64k"
+      "topQuality": "flac"
     },
     {
       "name": "DJKK",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "djkk.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -293,7 +296,7 @@
     },
     {
       "name": "魅力DJ",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "djmei.ceru.js",
       "description": "魅力DJ现行HTML搜索、分类浏览与128k整曲取链",
       "author": "hebijunge",
@@ -306,7 +309,7 @@
     },
     {
       "name": "DJ秀",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "file": "djshow.ceru.js",
       "description": "DJ秀 原生澜音 provider",
       "author": "hebijunge",
@@ -317,7 +320,7 @@
     },
     {
       "name": "djuu DJ",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "djuu.ceru.js",
       "description": "djuu DJ 音源（搜索 / 取链 / 榜单 / 歌单，64k m4a）",
       "author": "hebijunge",
@@ -330,7 +333,7 @@
     },
     {
       "name": "DJ娱乐",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "djyule.ceru.js",
       "description": "支持音质：64k/320k",
       "author": "hebijunge",
@@ -344,7 +347,7 @@
     },
     {
       "name": "DJ耶耶耶",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "djyyy.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -357,7 +360,7 @@
     },
     {
       "name": "番茄畅听",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "file": "fanqie.ceru.js",
       "description": "番茄畅听 原生澜音 provider",
       "author": "hebijunge",
@@ -370,7 +373,7 @@
     },
     {
       "name": "好听轻音乐",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "htqyy.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -383,7 +386,7 @@
     },
     {
       "name": "火龙DJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "huolongdj.ceru.js",
       "description": "支持音质：64k/320k/flac",
       "author": "hebijunge",
@@ -413,7 +416,7 @@
     },
     {
       "name": "黑色音频",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "hy57.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -426,7 +429,7 @@
     },
     {
       "name": "Jamendo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "jamendo.ceru.js",
       "description": "Jamendo 原生澜音 provider",
       "author": "hebijunge",
@@ -441,7 +444,7 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "joox.ceru.js",
       "description": "支持音质：128k/320k/flac",
       "author": "hebijunge",
@@ -456,7 +459,7 @@
     },
     {
       "name": "快音",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "kuaiyin.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -499,7 +502,7 @@
     },
     {
       "name": "荔枝FM",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "lizhi.ceru.js",
       "description": "支持音质：64k/128k",
       "author": "hebijunge",
@@ -542,7 +545,7 @@
     },
     {
       "name": "猫耳FM",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "missevan.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -555,7 +558,7 @@
     },
     {
       "name": "MixDJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "mixdj.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -584,7 +587,7 @@
     },
     {
       "name": "网易电台",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "neteaseradio.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -597,7 +600,7 @@
     },
     {
       "name": "皮狗DJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "pgdjz.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -610,7 +613,7 @@
     },
     {
       "name": "千千音乐",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "qianqian.ceru.js",
       "description": "支持音质：128k/320k/flac",
       "author": "hebijunge",
@@ -625,7 +628,7 @@
     },
     {
       "name": "蜻蜓FM",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "qingting.ceru.js",
       "description": "支持音质：128k/64k/24k",
       "author": "hebijunge",
@@ -671,7 +674,7 @@
     },
     {
       "name": "QQDJ",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "qqdjs.ceru.js",
       "description": "支持音质：96k/320k",
       "author": "hebijunge",
@@ -685,7 +688,7 @@
     },
     {
       "name": "SpaceDJ",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "spacedj.ceru.js",
       "description": "支持音质：96k",
       "author": "hebijunge",
@@ -698,7 +701,7 @@
     },
     {
       "name": "街声",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "streetvoice.ceru.js",
       "description": "街声独立音乐，96k HLS 单档",
       "author": "hebijunge",
@@ -711,7 +714,7 @@
     },
     {
       "name": "相声评书",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "file": "xiangsheng-pingshu.ceru.js",
       "description": "相声评书 原生澜音 provider",
       "author": "hebijunge",
@@ -724,7 +727,7 @@
     },
     {
       "name": "喜马拉雅",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "ximalaya.ceru.js",
       "description": "支持音质：64k（免费声音）",
       "author": "hebijunge",
@@ -737,7 +740,7 @@
     },
     {
       "name": "小熊电音",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "xxedm.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -750,7 +753,7 @@
     },
     {
       "name": "Y2002电音",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "y2002.ceru.js",
       "description": "支持音质：64k/320k/flac",
       "author": "hebijunge",
