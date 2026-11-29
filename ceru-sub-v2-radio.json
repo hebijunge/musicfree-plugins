@@ -1,0 +1,127 @@
+{
+  "desc": "radio · 9 个澜音插件",
+  "count": 9,
+  "plugins": [
+    {
+      "name": "博看听书",
+      "version": "1.0.2",
+      "file": "bokantingshu.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.bokantingshu",
+      "category": "radio",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k"
+    },
+    {
+      "name": "CCTV听音",
+      "version": "1.0.1",
+      "file": "cctv.ceru.js",
+      "description": "央视听音，AAC over HLS，音质 128k/64k",
+      "author": "hebijunge",
+      "id": "ceru.cctv",
+      "category": "radio",
+      "qualities": [
+        "128k",
+        "64k"
+      ],
+      "topQuality": "128k"
+    },
+    {
+      "name": "番茄畅听",
+      "version": "1.0.2",
+      "file": "fanqie.ceru.js",
+      "description": "番茄畅听 原生澜音 provider",
+      "author": "hebijunge",
+      "id": "ceru.fanqie",
+      "category": "radio",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k"
+    },
+    {
+      "name": "荔枝FM",
+      "version": "1.0.1",
+      "file": "lizhi.ceru.js",
+      "description": "支持音质：64k/128k",
+      "author": "hebijunge",
+      "id": "ceru.lizhi",
+      "category": "radio",
+      "qualities": [
+        "64k",
+        "128k"
+      ],
+      "topQuality": "128k"
+    },
+    {
+      "name": "懒人听书",
+      "version": "1.1.0",
+      "file": "lrts.ceru.js",
+      "description": "懒人听书 原生澜音 provider",
+      "author": "hebijunge",
+      "id": "ceru.lrts",
+      "category": "radio",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k"
+    },
+    {
+      "name": "猫耳FM",
+      "version": "1.0.2",
+      "file": "missevan.ceru.js",
+      "description": "支持音质：128k",
+      "author": "hebijunge",
+      "id": "ceru.missevan",
+      "category": "radio",
+      "qualities": [
+        "128k"
+      ],
+      "topQuality": "128k"
+    },
+    {
+      "name": "网易电台",
+      "version": "1.0.1",
+      "file": "neteaseradio.ceru.js",
+      "description": "支持音质：128k",
+      "author": "hebijunge",
+      "id": "ceru.neteaseradio",
+      "category": "radio",
+      "qualities": [
+        "128k"
+      ],
+      "topQuality": "128k"
+    },
+    {
+      "name": "蜻蜓FM",
+      "version": "1.0.2",
+      "file": "qingting.ceru.js",
+      "description": "支持音质：128k/64k/24k",
+      "author": "hebijunge",
+      "id": "ceru.qingting",
+      "category": "radio",
+      "qualities": [
+        "128k",
+        "64k",
+        "24k"
+      ],
+      "topQuality": "128k"
+    },
+    {
+      "name": "喜马拉雅",
+      "version": "1.0.1",
+      "file": "ximalaya.ceru.js",
+      "description": "支持音质：64k（免费声音）",
+      "author": "hebijunge",
+      "id": "ceru.ximalaya",
+      "category": "radio",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k"
+    }
+  ]
+}

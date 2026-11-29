@@ -3,8 +3,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const DIR = path.join(__dirname, '..', 'ceru-plugins');
-const OUT = path.join(__dirname, '..', 'ceru-list.json');
+const ROOT = path.join(__dirname, '..');
+const DIR = path.join(ROOT, 'ceru-plugins');
+const OUT = path.join(ROOT, 'ceru-list.json');
 
 // 分类规则：
 //   common = 常用音乐（QQ/酷我/酷狗/咪咕/网易云/汽水；澜音暂无哔哩哔哩）
@@ -70,3 +71,19 @@ console.log('ceru-list.json written: ' + list.length + ' plugins');
 const byCat = {};
 for (const p of list) byCat[p.category] = (byCat[p.category] || 0) + 1;
 console.log('分类:', JSON.stringify(byCat));
+
+const SUB_CATS = ['common', 'djhq', 'dj64', 'radio', 'music'];
+function writeCeruCategoryLists(sourceList, prefix) {
+  for (const cat of SUB_CATS) {
+    const items = sourceList.filter((p) => p.category === cat);
+    const out = { desc: `${cat} · ${items.length} 个澜音插件`, count: items.length, plugins: items };
+    fs.writeFileSync(path.join(ROOT, `ceru-sub-${prefix}-${cat}.json`), JSON.stringify(out, null, 2) + '\n');
+  }
+}
+writeCeruCategoryLists(list, 'v2');
+const v3Path = path.join(ROOT, 'ceru-list-v3.json');
+if (fs.existsSync(v3Path)) {
+  const v3 = JSON.parse(fs.readFileSync(v3Path, 'utf8'));
+  writeCeruCategoryLists(v3.plugins || [], 'v3');
+}
+console.log('澜音分类订阅清单已生成');

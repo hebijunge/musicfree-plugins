@@ -63,3 +63,11 @@ fs.writeFileSync(path.join(ROOT, 'baka-list.json'), JSON.stringify({ plugins: su
 fs.writeFileSync(path.join(ROOT, 'baka-catalog.json'), JSON.stringify({ generatedAt: new Date().toISOString(), count: catalog.length, plugins: catalog }, null, 2) + '\n');
 console.log('baka-list.json written: ' + subscription.length + ' plugins');
 console.log('baka-catalog.json written: ' + catalog.length + ' plugins');
+
+const SUB_CATS = ['common', 'djhq', 'dj64', 'radio', 'music'];
+for (const cat of SUB_CATS) {
+  const ids = new Set(catalog.filter((item) => item.category === cat).map((item) => item.id));
+  const plugins = subscription.filter((item) => ids.has(item.id));
+  fs.writeFileSync(path.join(ROOT, `baka-list-${cat}.json`), JSON.stringify({ plugins }, null, 2) + '\n');
+}
+console.log('Baka 分类订阅清单已生成');

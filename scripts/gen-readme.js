@@ -4,7 +4,7 @@
  *
  * 数据源（全部来自仓库既有权威文件，不重复维护）：
  *   plugins.json            name/version/file
- *   sub/padao/*.json        分类归属（main/dj/radio/music/all）
+ *   sub/padao/*.json        分类归属（main/djhq/dj64/radio/music/all）
  *   dl/sizes.json           各插件源文件字节数
  *
  * README 静态部分（订阅说明、线路实测、洛雪、目录、维护约定）作为模板保留，
@@ -21,7 +21,7 @@ const README = path.join(ROOT, "README.md");
 // ---- 读权威数据 ----
 const plugins = JSON.parse(fs.readFileSync(path.join(ROOT, "plugins.json"), "utf8")).plugins;
 const sizes = JSON.parse(fs.readFileSync(path.join(ROOT, "dl", "sizes.json"), "utf8"));
-const CATS = ["main", "dj", "radio", "music", "all"];
+const CATS = ["main", "djhq", "dj64", "radio", "music", "all"];
 const catData = {};
 for (const c of CATS) {
   catData[c] = JSON.parse(fs.readFileSync(path.join(ROOT, "sub", "padao", c + ".json"), "utf8")).plugins;
@@ -77,17 +77,18 @@ ${pluginTable()}
 const dynCats = `<!-- README:cat-stats -->
 | 类别 | 条目 | 体积 | 订阅地址 |
 |---|---|---|---|
-| ① 常用六平台 | ${stats.main.count} | ${stats.main.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json\` |
-| ② DJ / 舞曲 / 电音 | ${stats.dj.count} | ${stats.dj.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/dj.json\` |
-| ③ 听书 / 电台 / 播客 | ${stats.radio.count} | ${stats.radio.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/radio.json\` |
-| ④ 其它音乐平台 | ${stats.music.count} | ${stats.music.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/music.json\` |
-| ⑤ 全部插件 | ${stats.all.count} | ${stats.all.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/all.json\` |
+| ① 常用平台 | ${stats.main.count} | ${stats.main.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json\` |
+| ② DJ 高音质 | ${stats.djhq.count} | ${stats.djhq.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/djhq.json\` |
+| ③ DJ 低音质 | ${stats.dj64.count} | ${stats.dj64.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/dj64.json\` |
+| ④ 有声书 / 电台 | ${stats.radio.count} | ${stats.radio.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/radio.json\` |
+| ⑤ 其他音乐 | ${stats.music.count} | ${stats.music.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/music.json\` |
+| ⑥ 全部插件 | ${stats.all.count} | ${stats.all.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/all.json\` |
 <!-- /README:cat-stats -->`;
 
 const dynDesc = `<!-- README:cat-desc -->
-- ① 常用六平台 = ${main}
-- ③ 听书 / 电台 / 播客 = ${radio}
-- ④ 其它音乐平台 = ${music}
+- ① 常用平台 = ${main}
+- ④ 有声书 / 电台 = ${radio}
+- ⑤ 其他音乐 = ${music}
 <!-- /README:cat-desc -->`;
 
 // ---- 写回 README（用锚点替换，静态部分不动） ----

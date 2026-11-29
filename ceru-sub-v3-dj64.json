@@ -1,0 +1,307 @@
+{
+  "desc": "dj64 · 15 个澜音插件",
+  "count": 15,
+  "plugins": [
+    {
+      "name": "172Mix",
+      "version": "1.1.1",
+      "file": "v3/172mix.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.172mix",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.172mix.charts",
+          "title": "172Mix榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "36DJ",
+      "version": "1.1.2",
+      "file": "v3/36dj.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.36dj",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.36dj.charts",
+          "title": "36DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "我是DJ",
+      "version": "1.1.1",
+      "file": "v3/54dj.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.54dj",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.54dj.charts",
+          "title": "我是DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "73DJ",
+      "version": "1.1.1",
+      "file": "v3/73dj.ceru.js",
+      "description": "73DJ",
+      "author": "hebijunge",
+      "id": "ceru.73dj",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": []
+    },
+    {
+      "name": "波比DJ",
+      "version": "1.1.1",
+      "file": "v3/bobidj.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.bobidj",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.bobidj.charts",
+          "title": "波比DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "电音阁",
+      "version": "1.1.1",
+      "file": "v3/dianyinge.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.dianyinge",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.dianyinge.charts",
+          "title": "电音阁榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "DJ6",
+      "version": "1.1.3",
+      "file": "v3/dj6.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.dj6",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.dj6.charts",
+          "title": "DJ6榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "DJKK",
+      "version": "1.1.1",
+      "file": "v3/djkk.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.djkk",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.djkk.charts",
+          "title": "DJKK榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "DJ秀",
+      "version": "1.0.2",
+      "file": "v3/djshow.ceru.js",
+      "description": "DJ秀 原生澜音 provider",
+      "author": "hebijunge",
+      "id": "ceru.djshow",
+      "category": "dj64",
+      "qualities": [],
+      "topQuality": "",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.djshow.charts",
+          "title": "DJ秀榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "djuu DJ",
+      "version": "1.2.1",
+      "file": "v3/djuu.ceru.js",
+      "description": "djuu DJ 音源（搜索 / 取链 / 榜单 / 歌单，64k m4a）",
+      "author": "hebijunge",
+      "id": "ceru.djdjuu",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "djuu-charts",
+          "title": "djuu DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "DJ耶耶耶",
+      "version": "1.1.1",
+      "file": "v3/djyyy.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.djyyy",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.djyyy.charts",
+          "title": "DJ耶耶耶榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "黑色音频",
+      "version": "1.1.1",
+      "file": "v3/hy57.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.hy57",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.hy57.charts",
+          "title": "黑色音频榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "皮狗DJ",
+      "version": "1.1.1",
+      "file": "v3/pgdjz.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.pgdjz",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.pgdjz.charts",
+          "title": "皮狗DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "SpaceDJ",
+      "version": "1.1.2",
+      "file": "v3/spacedj.ceru.js",
+      "description": "支持音质：96k",
+      "author": "hebijunge",
+      "id": "ceru.spacedj",
+      "category": "dj64",
+      "qualities": [
+        "96k"
+      ],
+      "topQuality": "96k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.spacedj.charts",
+          "title": "SpaceDJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "小熊电音",
+      "version": "1.1.1",
+      "file": "v3/xxedm.ceru.js",
+      "description": "支持音质：64k",
+      "author": "hebijunge",
+      "id": "ceru.xxedm",
+      "category": "dj64",
+      "qualities": [
+        "64k"
+      ],
+      "topQuality": "64k",
+      "manifestVersion": 3,
+      "homeSections": []
+    }
+  ]
+}

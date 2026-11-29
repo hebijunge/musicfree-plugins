@@ -1,5 +1,5 @@
 {
-    "desc": "常用六平台 · QQ音乐 / 酷我 / 酷狗 / 咪咕 / 网易云 / 汽水（推荐只装这一份）",
+    "desc": "常用平台 · QQ音乐 / 酷我 / 酷狗 / 咪咕 / 网易云 / 汽水 / B站",
     "plugins": [
         {
             "name": "QQ音乐",
@@ -30,6 +30,11 @@
             "name": "汽水音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qishui-source.plugin.js",
             "version": "1.9.25"
+        },
+        {
+            "name": "B站",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bilibili-source.plugin.js",
+            "version": "1.1.4"
         }
     ]
 }

@@ -1,0 +1,74 @@
+{
+  "plugins": [
+    {
+      "id": "org.hebijunge.bokantingshu",
+      "name": "博看听书",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bokantingshu.js"
+    },
+    {
+      "id": "org.hebijunge.cctv",
+      "name": "CCTV听音",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/cctv.js"
+    },
+    {
+      "id": "org.hebijunge.fanqie",
+      "name": "番茄畅听",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie.js"
+    },
+    {
+      "id": "org.hebijunge.lizhi",
+      "name": "荔枝FM",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/lizhi.js"
+    },
+    {
+      "id": "org.hebijunge.lrts",
+      "name": "懒人听书",
+      "author": "hebijunge",
+      "version": "1.1.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/lrts.js"
+    },
+    {
+      "id": "org.hebijunge.missevan",
+      "name": "猫耳FM",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/missevan.js"
+    },
+    {
+      "id": "org.hebijunge.neteaseradio",
+      "name": "网易电台",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/neteaseradio.js"
+    },
+    {
+      "id": "org.hebijunge.qingting",
+      "name": "蜻蜓FM",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qingting.js"
+    },
+    {
+      "id": "org.hebijunge.xiangsheng-pingshu",
+      "name": "相声评书",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/xiangsheng-pingshu.js"
+    },
+    {
+      "id": "org.hebijunge.ximalaya",
+      "name": "喜马拉雅",
+      "author": "hebijunge",
+      "version": "1.0.1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/ximalaya.js"
+    }
+  ]
+}

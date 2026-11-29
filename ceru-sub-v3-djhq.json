@@ -1,0 +1,282 @@
+{
+  "desc": "djhq · 12 个澜音插件",
+  "count": 12,
+  "plugins": [
+    {
+      "name": "82DJ舞曲网",
+      "version": "1.1.1",
+      "file": "v3/82dj.ceru.js",
+      "description": "支持音质：64k/320k",
+      "author": "hebijunge",
+      "id": "ceru.82dj",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k"
+      ],
+      "topQuality": "320k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.82dj.charts",
+          "title": "82DJ舞曲网榜单",
+          "kind": "charts"
+        },
+        {
+          "id": "ceru.82dj.playlists",
+          "title": "82DJ舞曲网歌单",
+          "kind": "playlists"
+        }
+      ]
+    },
+    {
+      "name": "宝贝DJ",
+      "version": "1.1.2",
+      "file": "v3/bibdj.ceru.js",
+      "description": "支持音质：128k/320k",
+      "author": "hebijunge",
+      "id": "ceru.bibdj",
+      "category": "djhq",
+      "qualities": [
+        "128k",
+        "320k"
+      ],
+      "topQuality": "320k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.bibdj.charts",
+          "title": "宝贝DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "清风DJ",
+      "version": "1.1.1",
+      "file": "v3/ddddj.ceru.js",
+      "description": "支持音质：96k/320k",
+      "author": "hebijunge",
+      "id": "ceru.ddddj",
+      "category": "djhq",
+      "qualities": [
+        "96k",
+        "320k"
+      ],
+      "topQuality": "320k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.ddddj.charts",
+          "title": "清风DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "DJ766",
+      "version": "1.1.1",
+      "file": "v3/dj766.ceru.js",
+      "description": "支持音质：96k/320k",
+      "author": "hebijunge",
+      "id": "ceru.dj766",
+      "category": "djhq",
+      "qualities": [
+        "96k",
+        "320k"
+      ],
+      "topQuality": "320k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.dj766.charts",
+          "title": "DJ766榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "DJ串烧集",
+      "version": "1.1.1",
+      "file": "v3/djcsj.ceru.js",
+      "description": "支持音质：64k/320k",
+      "author": "hebijunge",
+      "id": "ceru.djcsj",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k"
+      ],
+      "topQuality": "320k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.djcsj.charts",
+          "title": "DJ串烧集榜单",
+          "kind": "charts"
+        },
+        {
+          "id": "ceru.djcsj.playlists",
+          "title": "DJ串烧集歌单",
+          "kind": "playlists"
+        }
+      ]
+    },
+    {
+      "name": "DJ多多",
+      "version": "1.2.2",
+      "file": "v3/djduoduo.ceru.js",
+      "description": "支持音质：64k/128k/320k/flac",
+      "author": "hebijunge",
+      "id": "ceru.djduoduo",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "128k",
+        "320k",
+        "flac"
+      ],
+      "topQuality": "flac",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.djduoduo.charts",
+          "title": "DJ多多榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "魅力DJ",
+      "version": "1.1.1",
+      "file": "v3/djmei.ceru.js",
+      "description": "魅力DJ现行HTML搜索、分类浏览与128k整曲取链",
+      "author": "hebijunge",
+      "id": "ceru.djmei",
+      "category": "djhq",
+      "qualities": [
+        "128k"
+      ],
+      "topQuality": "128k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.djmei.charts",
+          "title": "魅力DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "DJ娱乐",
+      "version": "1.1.1",
+      "file": "v3/djyule.ceru.js",
+      "description": "支持音质：64k/320k",
+      "author": "hebijunge",
+      "id": "ceru.djyule",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k"
+      ],
+      "topQuality": "320k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.djyule.charts",
+          "title": "DJ娱乐榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "火龙DJ",
+      "version": "1.1.1",
+      "file": "v3/huolongdj.ceru.js",
+      "description": "支持音质：64k/320k/flac",
+      "author": "hebijunge",
+      "id": "ceru.huolongdj",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k",
+        "flac"
+      ],
+      "topQuality": "flac",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.huolongdj.charts",
+          "title": "火龙DJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "MixDJ",
+      "version": "1.1.1",
+      "file": "v3/mixdj.ceru.js",
+      "description": "支持音质：128k",
+      "author": "hebijunge",
+      "id": "ceru.mixdj",
+      "category": "djhq",
+      "qualities": [
+        "128k"
+      ],
+      "topQuality": "128k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.mixdj.charts",
+          "title": "MixDJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "QQDJ",
+      "version": "1.1.1",
+      "file": "v3/qqdjs.ceru.js",
+      "description": "支持音质：96k/320k",
+      "author": "hebijunge",
+      "id": "ceru.qqdj",
+      "category": "djhq",
+      "qualities": [
+        "96k",
+        "320k"
+      ],
+      "topQuality": "320k",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.qqdj.charts",
+          "title": "QQDJ榜单",
+          "kind": "charts"
+        }
+      ]
+    },
+    {
+      "name": "Y2002电音",
+      "version": "1.1.1",
+      "file": "v3/y2002.ceru.js",
+      "description": "支持音质：64k/320k/flac",
+      "author": "hebijunge",
+      "id": "ceru.y2002",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k",
+        "flac"
+      ],
+      "topQuality": "flac",
+      "manifestVersion": 3,
+      "homeSections": [
+        {
+          "id": "ceru.y2002.charts",
+          "title": "Y2002电音榜单",
+          "kind": "charts"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "desc": "djhq · 12 个澜音插件",
+  "count": 12,
+  "plugins": [
+    {
+      "name": "82DJ舞曲网",
+      "version": "1.0.2",
+      "file": "82dj.ceru.js",
+      "description": "支持音质：64k/320k",
+      "author": "hebijunge",
+      "id": "ceru.82dj",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k"
+      ],
+      "topQuality": "320k"
+    },
+    {
+      "name": "宝贝DJ",
+      "version": "1.0.2",
+      "file": "bibdj.ceru.js",
+      "description": "支持音质：128k/320k",
+      "author": "hebijunge",
+      "id": "ceru.bibdj",
+      "category": "djhq",
+      "qualities": [
+        "128k",
+        "320k"
+      ],
+      "topQuality": "320k"
+    },
+    {
+      "name": "清风DJ",
+      "version": "1.0.1",
+      "file": "ddddj.ceru.js",
+      "description": "支持音质：96k/320k",
+      "author": "hebijunge",
+      "id": "ceru.ddddj",
+      "category": "djhq",
+      "qualities": [
+        "96k",
+        "320k"
+      ],
+      "topQuality": "320k"
+    },
+    {
+      "name": "DJ766",
+      "version": "1.0.1",
+      "file": "dj766.ceru.js",
+      "description": "支持音质：96k/320k",
+      "author": "hebijunge",
+      "id": "ceru.dj766",
+      "category": "djhq",
+      "qualities": [
+        "96k",
+        "320k"
+      ],
+      "topQuality": "320k"
+    },
+    {
+      "name": "DJ串烧集",
+      "version": "1.0.1",
+      "file": "djcsj.ceru.js",
+      "description": "支持音质：64k/320k",
+      "author": "hebijunge",
+      "id": "ceru.djcsj",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k"
+      ],
+      "topQuality": "320k"
+    },
+    {
+      "name": "DJ多多",
+      "version": "1.1.2",
+      "file": "djduoduo.ceru.js",
+      "description": "支持音质：64k/128k/320k/flac",
+      "author": "hebijunge",
+      "id": "ceru.djduoduo",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "128k",
+        "320k",
+        "flac"
+      ],
+      "topQuality": "flac"
+    },
+    {
+      "name": "魅力DJ",
+      "version": "1.1.1",
+      "file": "djmei.ceru.js",
+      "description": "魅力DJ现行HTML搜索、分类浏览与128k整曲取链",
+      "author": "hebijunge",
+      "id": "ceru.djmei",
+      "category": "djhq",
+      "qualities": [
+        "128k"
+      ],
+      "topQuality": "128k"
+    },
+    {
+      "name": "DJ娱乐",
+      "version": "1.0.1",
+      "file": "djyule.ceru.js",
+      "description": "支持音质：64k/320k",
+      "author": "hebijunge",
+      "id": "ceru.djyule",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k"
+      ],
+      "topQuality": "320k"
+    },
+    {
+      "name": "火龙DJ",
+      "version": "1.0.1",
+      "file": "huolongdj.ceru.js",
+      "description": "支持音质：64k/320k/flac",
+      "author": "hebijunge",
+      "id": "ceru.huolongdj",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k",
+        "flac"
+      ],
+      "topQuality": "flac"
+    },
+    {
+      "name": "MixDJ",
+      "version": "1.0.1",
+      "file": "mixdj.ceru.js",
+      "description": "支持音质：128k",
+      "author": "hebijunge",
+      "id": "ceru.mixdj",
+      "category": "djhq",
+      "qualities": [
+        "128k"
+      ],
+      "topQuality": "128k"
+    },
+    {
+      "name": "QQDJ",
+      "version": "1.0.1",
+      "file": "qqdjs.ceru.js",
+      "description": "支持音质：96k/320k",
+      "author": "hebijunge",
+      "id": "ceru.qqdj",
+      "category": "djhq",
+      "qualities": [
+        "96k",
+        "320k"
+      ],
+      "topQuality": "320k"
+    },
+    {
+      "name": "Y2002电音",
+      "version": "1.0.1",
+      "file": "y2002.ceru.js",
+      "description": "支持音质：64k/320k/flac",
+      "author": "hebijunge",
+      "id": "ceru.y2002",
+      "category": "djhq",
+      "qualities": [
+        "64k",
+        "320k",
+        "flac"
+      ],
+      "topQuality": "flac"
+    }
+  ]
+}

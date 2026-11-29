@@ -3,7 +3,7 @@
  * 生成 MusicFree 订阅清单（按类别 + 按线路）。
  *
  * 输出：
- *   sub/<line>/<cat>.json   分类订阅（main / dj / radio / music / all）
+ *   sub/<line>/<cat>.json   分类订阅（main / djhq / dj64 / radio / music / dj / all）
  *   plugins*.json           根目录历史通道清单（保持文件名不变，内容重排到实测可用线路）
  *
  * 用法：node scripts/gen-subscriptions.js
@@ -49,24 +49,34 @@ const DEAD = [
 
 const CATS = {
     main: {
-        label: "常用六平台",
-        desc: "QQ音乐 / 酷我 / 酷狗 / 咪咕 / 网易云 / 汽水（推荐只装这一份）",
-        keys: ["qq", "kuwo", "kugou", "migu", "netease", "qishui"],
+        label: "常用平台",
+        desc: "QQ音乐 / 酷我 / 酷狗 / 咪咕 / 网易云 / 汽水 / B站",
+        keys: ["qq", "kuwo", "kugou", "migu", "netease", "qishui", "bilibili"],
     },
-    dj: {
-        label: "DJ / 舞曲 / 电音",
-        desc: "DJ 站与电音站合集",
-        keys: [], // 未显式归类的都进这里
+    djhq: {
+        label: "DJ 高音质",
+        desc: "支持 128k 及以上音质的 DJ 与电音源",
+        keys: ["djduoduo", "y2002", "huolongdj", "djcsj", "djshow", "ddddj", "dj766", "82dj", "qqdjs", "bibdj", "djmei", "djyule", "xxedm"],
+    },
+    dj64: {
+        label: "DJ 低音质",
+        desc: "仅支持 64k / 96k 在线流的 DJ 与电音源",
+        keys: ["djuu", "pgdjz", "djkk", "36dj", "172mix", "djyyy", "hy57", "54dj", "dianyinge", "spacedj", "dj6", "73dj", "mixdj", "bobidj"],
     },
     radio: {
-        label: "听书 / 电台 / 播客",
+        label: "有声书 / 电台",
         desc: "有声书、FM、播客",
         keys: ["fanqie", "lrts", "bokantingshu", "missevan", "qingting", "ximalaya", "lizhi", "neteaseradio", "cctv", "xiangsheng-pingshu"],
     },
     music: {
-        label: "其它音乐平台",
-        desc: "B站、5sing、千千、Apple Music、华为、JOOX 等",
-        keys: ["bilibili", "5sing", "qianqian", "1ting", "streetvoice", "apple-music", "hwmusic", "jamendo", "agg", "joox", "htqyy"],
+        label: "其他音乐",
+        desc: "5sing、千千、Apple Music、华为、JOOX 等",
+        keys: ["5sing", "qianqian", "1ting", "streetvoice", "kuaiyin", "apple-music", "hwmusic", "jamendo", "agg", "joox", "htqyy"],
+    },
+    dj: {
+        label: "DJ / 舞曲 / 电音",
+        desc: "DJ 高音质与低音质合集",
+        keys: ["djduoduo", "y2002", "huolongdj", "djcsj", "djshow", "ddddj", "dj766", "82dj", "qqdjs", "bibdj", "djmei", "djyule", "xxedm", "djuu", "pgdjz", "djkk", "36dj", "172mix", "djyyy", "hy57", "54dj", "dianyinge", "spacedj", "dj6", "73dj", "mixdj", "bobidj"],
     },
 };
 

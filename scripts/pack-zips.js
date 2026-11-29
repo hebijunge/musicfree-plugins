@@ -9,7 +9,7 @@ const DL_DIR = path.join(ROOT, "dl");
 fs.mkdirSync(DL_DIR, { recursive: true });
 
 const CATS = [
-    ["main", "mf-common-6"],
+    ["main", "mf-common-7"],
     ["dj", "mf-dj"],
     ["radio", "mf-radio"],
     ["music", "mf-music"],
@@ -48,7 +48,7 @@ for (const [, name] of CATS) {
     console.log(`校验 ${name}.zip：${entries.length} 个 .js 条目`);
 }
 
-// 生成插件体积索引（download.html 显示每行大小用）
+// 生成插件体积索引
 const allJson = JSON.parse(fs.readFileSync(path.join(ROOT, "sub", "githubio", "all.json"), "utf8"));
 const sizes = {};
 for (const p of allJson.plugins) {

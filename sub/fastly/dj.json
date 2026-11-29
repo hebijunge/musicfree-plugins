@@ -1,5 +1,5 @@
 {
-    "desc": "DJ / 舞曲 / 电音 · DJ 站与电音站合集",
+    "desc": "DJ / 舞曲 / 电音 · DJ 高音质与低音质合集",
     "plugins": [
         {
             "name": "DJ多多",
@@ -17,11 +17,6 @@
             "version": "1.0.4"
         },
         {
-            "name": "快音",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kuaiyin-source.plugin.js",
-            "version": "1.0.2"
-        },
-        {
             "name": "DJ串烧集",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djcsj-source.plugin.js",
             "version": "1.0.1"
@@ -30,21 +25,6 @@
             "name": "DJ秀",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djshow.plugin.js",
             "version": "1.0.4"
-        },
-        {
-            "name": "djuu DJ",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djuu-source.plugin.js",
-            "version": "1.1.2"
-        },
-        {
-            "name": "皮狗DJ",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/pgdjz-source.plugin.js",
-            "version": "1.1.2"
-        },
-        {
-            "name": "DJKK",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djkk-source.plugin.js",
-            "version": "1.1.2"
         },
         {
             "name": "清风DJ",
@@ -67,14 +47,44 @@
             "version": "1.2.2"
         },
         {
-            "name": "36DJ",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/36dj-source.plugin.js",
-            "version": "1.2.2"
-        },
-        {
             "name": "宝贝DJ",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bibdj-source.plugin.js",
             "version": "1.2.1"
+        },
+        {
+            "name": "魅力DJ",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djmei-source.plugin.js",
+            "version": "1.0.2"
+        },
+        {
+            "name": "DJ娱乐",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djyule-source.plugin.js",
+            "version": "1.3.0"
+        },
+        {
+            "name": "小熊电音",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/xxedm-source.plugin.js",
+            "version": "1.0.3"
+        },
+        {
+            "name": "djuu DJ",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djuu-source.plugin.js",
+            "version": "1.1.2"
+        },
+        {
+            "name": "皮狗DJ",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/pgdjz-source.plugin.js",
+            "version": "1.1.2"
+        },
+        {
+            "name": "DJKK",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djkk-source.plugin.js",
+            "version": "1.1.2"
+        },
+        {
+            "name": "36DJ",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/36dj-source.plugin.js",
+            "version": "1.2.2"
         },
         {
             "name": "172Mix",
@@ -125,21 +135,6 @@
             "name": "波比DJ",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bobidj-source.plugin.js",
             "version": "1.0.2"
-        },
-        {
-            "name": "魅力DJ",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djmei-source.plugin.js",
-            "version": "1.0.2"
-        },
-        {
-            "name": "DJ娱乐",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djyule-source.plugin.js",
-            "version": "1.3.0"
-        },
-        {
-            "name": "小熊电音",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/xxedm-source.plugin.js",
-            "version": "1.0.3"
         }
     ]
 }
