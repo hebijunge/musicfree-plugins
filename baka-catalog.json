@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:17:00.374Z",
+  "generatedAt": "2026-11-29T07:57:39.712Z",
   "count": 55,
   "plugins": [
     {
@@ -1388,7 +1388,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file": "qq.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js",
       "id": "org.hebijunge.qq",
@@ -1422,10 +1422,12 @@
       "supportedQualities": [
         "128k",
         "320k",
-        "flac"
+        "flac",
+        "flac24bit",
+        "master"
       ],
       "category": "common",
-      "topQuality": "flac"
+      "topQuality": "master"
     },
     {
       "name": "QQDJ",

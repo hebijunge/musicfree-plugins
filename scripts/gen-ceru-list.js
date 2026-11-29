@@ -33,7 +33,7 @@ function field(block, key) {
   return m ? m[1].replace(/\\'/g, "'").replace(/\\\\/g, '\\') : '';
 }
 function qualitiesOf(block) {
-  // 取第一个 qualities: [...]（manifest 内明文数组，混淆产物可能二次出现但首个在 manifest）
+  // 取第一个 qualities: [...]（manifest 内明文数组）
   const m = block.match(/qualities\s*:\s*\[([^\]]*)\]/);
   if (!m) return [];
   return m[1].split(',').map(s => s.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean);

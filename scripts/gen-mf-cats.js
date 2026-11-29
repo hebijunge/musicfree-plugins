@@ -6,8 +6,7 @@
 //   djhq   = DJ / 电音 / 舞曲（中高品质，128k/320k/flac）
 //   dj64   = DJ / 电音 / 舞曲（低品质，仅 64k/96k 在线流）
 //
-// 音质档位只在未混淆的源码仓 musicfree-plugins-src/plugins/*.js 里（supportedQualities 明文），
-// 混淆后的公开仓产物读不到，所以：
+// 音质档位从本地权威源码读取（supportedQualities 明文）；公开产物无法读取时沿用已提交清单，
 //   1. 有源码仓（本地开发机）→ 直接从源码解析，音质权威
 //   2. 无源码仓（GitHub Actions / 公开仓克隆）→ 沿用已提交的 mf-cats.json 音质档位，
 //      重算分类，保证新增/删除插件后分类不失效
