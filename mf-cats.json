@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:01:19.493Z",
+  "generatedAt": "2026-11-29T10:18:02.179Z",
   "count": 55,
   "plugins": [
     {
@@ -18,10 +18,10 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.25",
+      "version": "1.9.27",
       "file": "kugou-source.plugin.js",
       "category": "common",
-      "topQuality": "master"
+      "topQuality": "flac24bit"
     },
     {
       "name": "咪咕音乐",

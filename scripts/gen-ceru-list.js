@@ -17,7 +17,7 @@ const CAT_DJ = /DJ|54dj|73dj|dj6|dj766|djcsj|djkk|djmei|djdjuu|djyule|djyyy|huol
 const CAT_COMMON = /^ceru\.(qq|kuwo|kugou|migu|netease|qishui)$/;
 const CAT_RADIO = /^ceru\.(fanqie|lrts|bokantingshu|missevan|qingting|ximalaya|lizhi|neteaseradio|cctv|xiangsheng)$/;
 
-const QUAL_RANK = { '64k': 1, '96k': 2, '128k': 3, '192k': 4, '320k': 5, flac: 6 };
+const QUAL_RANK = { '64k': 1, '96k': 2, '128k': 3, '192k': 4, '320k': 5, flac: 6, flac24bit: 7, hires: 8, master: 9 };
 function topQuality(qualities) {
   if (!Array.isArray(qualities) || !qualities.length) return '';
   let best = '', bestR = 0;
@@ -57,7 +57,7 @@ for (const f of files) {
   let category;
   if (CAT_EDM.test(id) || CAT_EDM.test(name) || CAT_DJ.test(id) || CAT_DJ.test(name)) {
     // DJ 与电音舞曲同属 DJ 大类，按最高音质拆：≥128k 归 djhq，否则 dj64
-    category = (top === '320k' || top === 'flac' || top === '192k' || top === '128k') ? 'djhq' : 'dj64';
+    category = (top === '320k' || top === 'flac' || top === 'flac24bit' || top === 'hires' || top === 'master' || top === '192k' || top === '128k') ? 'djhq' : 'dj64';
   }
   else if (CAT_COMMON.test(id)) category = 'common';
   else if (CAT_RADIO.test(id)) category = 'radio';
