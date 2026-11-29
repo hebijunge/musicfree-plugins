@@ -104,13 +104,13 @@ const had = {
   cats: readme.indexOf("<!-- README:cat-stats -->") >= 0,
   desc: readme.indexOf("<!-- README:cat-desc -->") >= 0,
 };
-if (!had.plugins || !had.cats || !had.desc) {
-  console.error("README 缺少动态区块锚点，请先确保 README 含注释标记。had=", had);
-  process.exit(1);
+if (!had.plugins && !had.cats && !had.desc) {
+  console.log("README 使用精简静态模板，跳过动态表格生成");
+  process.exit(0);
 }
-readme = replaceBlock(readme, "<!-- README:plugins-table -->", "<!-- /README:plugins-table -->", dynPlugins);
-readme = replaceBlock(readme, "<!-- README:cat-stats -->", "<!-- /README:cat-stats -->", dynCats);
-readme = replaceBlock(readme, "<!-- README:cat-desc -->", "<!-- /README:cat-desc -->", dynDesc);
+if (had.plugins) readme = replaceBlock(readme, "<!-- README:plugins-table -->", "<!-- /README:plugins-table -->", dynPlugins);
+if (had.cats) readme = replaceBlock(readme, "<!-- README:cat-stats -->", "<!-- /README:cat-stats -->", dynCats);
+if (had.desc) readme = replaceBlock(readme, "<!-- README:cat-desc -->", "<!-- /README:cat-desc -->", dynDesc);
 fs.writeFileSync(README, readme, "utf8");
 
 console.log("README 已更新：插件", plugins.length, "个；分类 main/dj/radio/music/all =",
