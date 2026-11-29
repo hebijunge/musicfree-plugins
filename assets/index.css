@@ -43,14 +43,15 @@ details.backup[open] summary::after{content:"−"}
 .backup-item .copy-row{margin-top:8px;display:flex}
 .backup-item .copy-row .mini{flex:0 0 auto}
 
-.offline-block{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);scroll-margin-top:72px}
-.offline-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.offline-eco{margin-top:18px}
+.offline-eco h3{margin:0;font:500 15px/1.3 var(--sans)}
+.offline-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.offline-note{margin-top:18px;padding:12px 14px;border:1px dashed var(--line-strong);border-radius:11px;color:var(--muted);font-size:12px;line-height:1.7}
 .offline-card{display:flex;flex-direction:column;gap:3px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .2s,background .2s}
 .offline-card:hover{border-color:var(--accent-line);background:var(--accent-soft)}
 .offline-card b{font-size:13px}
 .offline-card span{font-size:10.5px;color:var(--faint)}
-.offline-card:last-child{grid-column:1/-1}
-@media(max-width:359px){.offline-grid{grid-template-columns:1fr}.offline-card:last-child{grid-column:auto}}
+@media(max-width:359px){.offline-grid{grid-template-columns:1fr}}
 
 .ceru-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 12px}
 .ceru-top h2{margin:0;font:500 16px/1.3 var(--sans)}
