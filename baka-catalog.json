@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T11:03:37.412Z",
+  "generatedAt": "2026-11-29T15:53:37.949Z",
   "count": 55,
   "plugins": [
     {
       "name": "172Mix",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "172mix.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/172mix.js",
       "id": "org.hebijunge.x172mix",
@@ -32,7 +32,7 @@
     },
     {
       "name": "一听音乐",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "1ting.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/1ting.js",
       "id": "org.hebijunge.x1ting",
@@ -58,7 +58,7 @@
     },
     {
       "name": "36DJ",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "36dj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/36dj.js",
       "id": "org.hebijunge.x36dj",
@@ -85,7 +85,7 @@
     },
     {
       "name": "我是DJ",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "54dj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/54dj.js",
       "id": "org.hebijunge.x54dj",
@@ -109,7 +109,7 @@
     },
     {
       "name": "5sing",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "5sing.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/5sing.js",
       "id": "org.hebijunge.x5sing",
@@ -140,7 +140,7 @@
     },
     {
       "name": "73DJ",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "73dj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/73dj.js",
       "id": "org.hebijunge.x73dj",
@@ -164,7 +164,7 @@
     },
     {
       "name": "82DJ舞曲网",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "82dj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/82dj.js",
       "id": "org.hebijunge.x82dj",
@@ -175,6 +175,7 @@
         "collections.members",
         "discovery.charts",
         "discovery.playlistTags",
+        "discovery.playlists",
         "media.resolve",
         "links.resolve",
         "links.share",
@@ -193,7 +194,7 @@
     },
     {
       "name": "聚合源",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "agg.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/agg.js",
       "id": "org.hebijunge.agg",
@@ -232,7 +233,7 @@
     },
     {
       "name": "Apple Music",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "file": "apple-music.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/apple-music.js",
       "id": "org.hebijunge.apple-music",
@@ -268,7 +269,7 @@
     },
     {
       "name": "宝贝DJ",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "bibdj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bibdj.js",
       "id": "org.hebijunge.bibdj",
@@ -297,7 +298,7 @@
     },
     {
       "name": "B站",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "bilibili.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bilibili.js",
       "id": "org.hebijunge.bilibili",
@@ -333,7 +334,7 @@
     },
     {
       "name": "波比DJ",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "bobidj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bobidj.js",
       "id": "org.hebijunge.bobidj",
@@ -442,7 +443,7 @@
     },
     {
       "name": "电音阁",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "dianyinge.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/dianyinge.js",
       "id": "org.hebijunge.dianyinge",
@@ -453,6 +454,7 @@
         "collections.members",
         "discovery.charts",
         "discovery.playlistTags",
+        "discovery.playlists",
         "media.resolve",
         "links.resolve",
         "links.share",
@@ -975,7 +977,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "file": "kugou.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kugou.js",
       "id": "org.hebijunge.kugou",
@@ -1017,7 +1019,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "kuwo.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuwo.js",
       "id": "org.hebijunge.kuwo",
@@ -1109,7 +1111,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "migu.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/migu.js",
       "id": "org.hebijunge.migu",
@@ -1201,7 +1203,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "file": "netease.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/netease.js",
       "id": "org.hebijunge.netease",
@@ -1242,7 +1244,7 @@
     },
     {
       "name": "网易电台",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "neteaseradio.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/neteaseradio.js",
       "id": "org.hebijunge.neteaseradio",
@@ -1354,7 +1356,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "qishui.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qishui.js",
       "id": "org.hebijunge.qishui",
@@ -1391,7 +1393,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "file": "qq.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js",
       "id": "org.hebijunge.qq",
@@ -1539,7 +1541,7 @@
     },
     {
       "name": "喜马拉雅",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "file": "ximalaya.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/ximalaya.js",
       "id": "org.hebijunge.ximalaya",
