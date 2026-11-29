@@ -1,11 +1,15 @@
 # MusicFree 插件订阅站
 
-MusicFree 插件订阅仓库（55 个插件）+ 澜音 Ceru 原生插件（55 个）+ Baka V2 Provider（55 个）+ 洛雪（LX Music）自定义源，四个生态相互独立。
+面向 **MusicFree、澜音 CeruMusic、Baka 和洛雪 LX Music** 的插件分发站，收录 55 个 MusicFree 插件、55 组澜音 Ceru 插件（v2/v3 双版本）、55 个 Baka V2 Provider，以及 1 个洛雪五源合一自定义源。
 
-- **MusicFree 插件**：通过「订阅」机制安装/更新，订阅清单不含洛雪/澜音/Baka 内容
-- **澜音 Ceru 原生插件**：`ceru-plugins/` 下 55 个 `.ceru.js`（`manifestVersion: 2`），逐条在线导入，非订阅机制
-- **Baka V2 Provider**：`baka-plugins/` 下 55 个独立 `.js`，标准 V2 容器，逐条导入
-- **洛雪自定义源**：五源合一脚本，仅适用于洛雪/澜音等 LX 协议播放器，单独下载导入
+| 生态 | 内容 | 安装方式 |
+| --- | --- | --- |
+| **MusicFree** | 55 个 `.js` 插件，覆盖常用音乐、DJ/电音、听书与电台 | 订阅链接批量安装/更新，也支持本地安装 |
+| **澜音 CeruMusic** | 55 个原生 `.ceru.js` 插件，提供 v2 / v3 双版本 | 按宿主版本逐个在线导入或本地导入 |
+| **Baka V2** | 55 个标准 V2 Provider | 批量订阅导入或单个 `.js` 导入 |
+| **洛雪 LX Music** | 1 个五源合一自定义源脚本 | 在洛雪或兼容 LX 协议的播放器中导入 |
+
+> 本仓库只分发可安装的混淆产物；未混淆源码、构建脚本与审计记录保存在私有仓库。四种生态格式互不通用，请按客户端选择对应入口。
 
 ## 订阅站首页
 
@@ -89,17 +93,22 @@ https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 重新打包：`node scripts/pack-zips.js`。
 
-## 澜音（CeruMusic）原生插件 · Ceru v2
+## 澜音（CeruMusic）原生插件 · Ceru v2 / v3
 
-55 个澜音 Ceru v2 原生插件（`ceru-plugins/*.ceru.js`，`manifestVersion: 2`），适用于澜音 CeruMusic 手机 v2 / 桌面端。搜索、取链、歌词由插件内建逻辑完成（与 MusicFree 插件生态完全独立）。
+55 个澜音原生插件，按宿主版本提供两套产物：
 
-> 这是澜音**原生**插件格式（`.ceru.js`），**不是** MusicFree 插件格式，无法在 MusicFree「插件订阅」里安装；也无法用洛雪 LX 导入入口导入（LX 只认 `exports.manifest` 的洛雪协议）。
+- **Ceru v2**：`ceru-plugins/*.ceru.js`，适用于澜音移动端与兼容 v2 的桌面端。
+- **Ceru v3**：`ceru-plugins/v3/*.ceru.js`，适用于澜音桌面 2.5.0+ 双运行时。
+- 两套插件 ID 与业务能力一致，`manifestVersion` 分别为 2 / 3；请按客户端支持的版本导入。
 
-- 清单：`ceru-list.json`（55 个，含 name/version/id，由 `scripts/gen-ceru-list.js` 生成）
-- 在线导入链接示例：`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/qq.ceru.js`（每个插件一个文件，逐个导入）
+> 这是澜音**原生**插件格式（`.ceru.js`），不是 MusicFree 插件格式，无法在 MusicFree「插件订阅」里安装；也不能直接当洛雪 LX 脚本导入。
+
+- v2 清单：`ceru-list.json`（55 个）
+- v3 清单：`ceru-list-v3.json`（55 个，`file` 带 `v3/` 前缀）
+- 在线导入链接示例：`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/qq.ceru.js`
 - 一键复制全部：订阅站首页「澜音 Ceru」区可浏览 v2/v3 目录并逐条复制链接
 
-**导入方法：** 澜音 CeruMusic → 插件管理 → 添加插件 → 粘贴任一 `https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/xxx.ceru.js` 在线链接导入，或下载 `.ceru.js` 本地导入；首次启用授予 network（网络）权限即可。
+**导入方法：** 澜音 CeruMusic → 插件管理 → 添加插件 → 粘贴对应版本的在线链接，或下载 `.ceru.js` 本地导入；首次启用授予 network（网络）权限即可。
 
 > 澜音也能装下面「洛雪 LX 五源合一」脚本（走 LX 导入入口），两者不冲突，可都装。
 
@@ -197,8 +206,10 @@ LX 自定义源为非订阅机制，一次导入一个脚本，升级需重新�
 - `download.html` — 离线安装包下载页
 - `plugins.json` — MusicFree 订阅清单（`desc` + `plugins[]`，每项 `name/url/version`；不含洛雪脚本）
 - `sub/<line>/<cat>.json` — 分类订阅清单（main / dj / radio / music / all），按线路分组
-- `ceru-list.json` — 澜音 Ceru 插件清单（55 个，由 `ceru-plugins/` 生成）
-- `ceru-plugins/*.ceru.js` — 澜音 Ceru v2 原生插件（55 个，与 MusicFree 插件严格分离）
+- `ceru-list.json` — 澜音 Ceru v2 插件清单（55 个，由 `ceru-plugins/` 生成）
+- `ceru-list-v3.json` — 澜音 Ceru v3 插件清单（55 个，由私有仓 v3 源码 manifest 生成）
+- `ceru-plugins/*.ceru.js` — 澜音 Ceru v2 混淆产物（55 个）
+- `ceru-plugins/v3/*.ceru.js` — 澜音 Ceru v3 混淆产物（55 个）
 - `baka-list.json` — Baka V2 官方批量导入订阅（`plugins[]`，每项 `id/name/author/version/url`）
 - `baka-catalog.json` — Baka V2 页面展示目录（能力、音质、分类等扩展字段）
 - `baka-plugins/*.js` — Baka V2 混淆产物（与 MusicFree / 澜音严格分离）
@@ -213,7 +224,8 @@ LX 自定义源为非订阅机制，一次导入一个脚本，升级需重新�
 
 ## 维护约定
 
-- 新插件完成后：按对应规范放入 `plugins/`（MusicFree）、`ceru-plugins/`（澜音）或 `baka-plugins/`（Baka V2），并同步对应清单
+- 新插件完成后：按对应规范放入 `plugins/`（MusicFree）、`ceru-plugins/` 与 `ceru-plugins/v3/`（澜音 v2/v3）或 `baka-plugins/`（Baka V2），并同步对应清单
+- 澜音同源插件变更需同步 v2/v3 两份源码与产物，分别构建、分别校验
 - **改完自动同步**：跑 `node scripts/gen-site.js` 一键重生成订阅清单 + 澜音清单 + Baka 清单 + README；GitHub Actions（`.github/workflows/gen-site.yml`）在 push 到 `plugins/` 或 `ceru-plugins/` 时自动执行并提交派生产物，无需手动跑
 - 插件升级：远端 `plugins/` 每个源只保留最新版本文件，旧版本不保留（回看历史走 git 记录），`plugins.json` 中 url/version 更新到新文件
 - 版本号以各插件 js 内部 `version` 字段为权威依据
