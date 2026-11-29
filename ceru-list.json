@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:58:02.554Z",
+  "generatedAt": "2026-11-29T04:07:59.843Z",
   "count": 55,
   "plugins": [
     {
@@ -571,7 +571,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "2.0.0",
+      "version": "2.0.2",
       "file": "netease.ceru.js",
       "description": "网易云音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
