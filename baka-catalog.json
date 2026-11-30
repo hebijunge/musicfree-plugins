@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T07:39:28.008Z",
+  "generatedAt": "2026-11-30T08:49:41.028Z",
   "count": 55,
   "plugins": [
     {
       "name": "172Mix",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "172mix.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/172mix.js",
       "id": "org.hebijunge.x172mix",
@@ -25,10 +25,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "一听音乐",
@@ -58,7 +58,7 @@
     },
     {
       "name": "36DJ",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "36dj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/36dj.js",
       "id": "org.hebijunge.x36dj",
@@ -78,14 +78,14 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "我是DJ",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "54dj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/54dj.js",
       "id": "org.hebijunge.x54dj",
@@ -102,10 +102,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "5sing",
@@ -140,7 +140,7 @@
     },
     {
       "name": "73DJ",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "73dj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/73dj.js",
       "id": "org.hebijunge.x73dj",
@@ -157,10 +157,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "82DJ舞曲网",
@@ -334,7 +334,7 @@
     },
     {
       "name": "波比DJ",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "bobidj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bobidj.js",
       "id": "org.hebijunge.bobidj",
@@ -355,14 +355,14 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "博看听书",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "bokantingshu.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bokantingshu.js",
       "id": "org.hebijunge.bokantingshu",
@@ -382,10 +382,10 @@
         "album"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "CCTV听音",
@@ -443,7 +443,7 @@
     },
     {
       "name": "电音阁",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "dianyinge.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/dianyinge.js",
       "id": "org.hebijunge.dianyinge",
@@ -465,14 +465,14 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "DJ6",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "dj6.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/dj6.js",
       "id": "org.hebijunge.dj6",
@@ -489,10 +489,10 @@
       ],
       "supportedSearchType": [],
       "supportedQualities": [
-        "original"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": ""
+      "topQuality": "96k"
     },
     {
       "name": "DJ766",
@@ -587,7 +587,7 @@
     },
     {
       "name": "DJKK",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "djkk.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/djkk.js",
       "id": "org.hebijunge.djkk",
@@ -608,10 +608,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "魅力DJ",
@@ -668,7 +668,7 @@
     },
     {
       "name": "djuu DJ",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "djuu.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/djuu.js",
       "id": "org.hebijunge.djuu",
@@ -691,10 +691,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "DJ娱乐",
@@ -727,7 +727,7 @@
     },
     {
       "name": "DJ耶耶耶",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "djyyy.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/djyyy.js",
       "id": "org.hebijunge.djyyy",
@@ -749,14 +749,14 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "番茄畅听",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "fanqie.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie.js",
       "id": "org.hebijunge.fanqie",
@@ -779,10 +779,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "好听轻音乐",
@@ -872,7 +872,7 @@
     },
     {
       "name": "黑色音频",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "hy57.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/hy57.js",
       "id": "org.hebijunge.hy57",
@@ -893,10 +893,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "Jamendo",
@@ -1094,7 +1094,7 @@
     },
     {
       "name": "懒人听书",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "file": "lrts.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/lrts.js",
       "id": "org.hebijunge.lrts",
@@ -1115,10 +1115,10 @@
         "album"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "咪咕音乐",
@@ -1189,7 +1189,7 @@
     },
     {
       "name": "MixDJ",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "mixdj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/mixdj.js",
       "id": "org.hebijunge.mixdj",
@@ -1209,10 +1209,10 @@
         "music"
       ],
       "supportedQualities": [
-        "48k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": ""
+      "topQuality": "96k"
     },
     {
       "name": "网易云音乐",
@@ -1285,7 +1285,7 @@
     },
     {
       "name": "皮狗DJ",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "pgdjz.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/pgdjz.js",
       "id": "org.hebijunge.pgdjz",
@@ -1306,10 +1306,10 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "千千音乐",
@@ -1371,7 +1371,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "file": "qishui.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qishui.js",
       "id": "org.hebijunge.qishui",
@@ -1534,7 +1534,7 @@
     },
     {
       "name": "相声评书",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "xiangsheng-pingshu.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/xiangsheng-pingshu.js",
       "id": "org.hebijunge.xiangsheng-pingshu",
@@ -1552,14 +1552,14 @@
         "music"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "喜马拉雅",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "file": "ximalaya.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/ximalaya.js",
       "id": "org.hebijunge.ximalaya",
@@ -1581,10 +1581,10 @@
         "album"
       ],
       "supportedQualities": [
-        "64k"
+        "96k"
       ],
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": "96k"
     },
     {
       "name": "小熊电音",
