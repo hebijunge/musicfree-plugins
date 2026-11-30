@@ -1216,7 +1216,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "file": "netease.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/netease.js",
       "id": "org.hebijunge.netease",
@@ -1231,6 +1231,7 @@
         "discovery.playlistTags",
         "discovery.playlists",
         "discovery.hotSearch",
+        "discovery.daily",
         "discovery.searchSuggestions",
         "media.prepare",
         "media.resolve",
@@ -1250,10 +1251,14 @@
       "supportedQualities": [
         "128k",
         "320k",
-        "flac"
+        "flac",
+        "hires",
+        "atmos",
+        "atmos_plus",
+        "master"
       ],
       "category": "common",
-      "topQuality": "flac"
+      "topQuality": "master"
     },
     {
       "name": "网易电台",
