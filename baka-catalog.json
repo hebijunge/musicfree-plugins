@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:27:25.752Z",
+  "generatedAt": "2026-11-30T13:48:29.118Z",
   "count": 55,
   "plugins": [
     {
@@ -233,7 +233,7 @@
     },
     {
       "name": "Apple Music",
-      "version": "1.2.4",
+      "version": "1.3.0",
       "file": "apple-music.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/apple-music.js",
       "id": "org.hebijunge.apple-music",
@@ -247,6 +247,7 @@
         "discovery.charts",
         "discovery.playlistTags",
         "discovery.playlists",
+        "discovery.searchSuggestions",
         "lyrics.get",
         "media.resolve",
         "links.resolve",
@@ -298,7 +299,7 @@
     },
     {
       "name": "B站",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "file": "bilibili.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bilibili.js",
       "id": "org.hebijunge.bilibili",
@@ -310,6 +311,8 @@
         "collections.get",
         "collections.members",
         "discovery.charts",
+        "discovery.playlistTags",
+        "discovery.playlists",
         "discovery.hotSearch",
         "media.resolve",
         "media.video",
@@ -988,7 +991,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.1.6",
+      "version": "1.2.0",
       "file": "kugou.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kugou.js",
       "id": "org.hebijunge.kugou",
@@ -1004,6 +1007,7 @@
         "discovery.playlistTags",
         "discovery.playlists",
         "discovery.hotSearch",
+        "discovery.daily",
         "media.prepare",
         "media.resolve",
         "media.video",
@@ -1030,7 +1034,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "file": "kuwo.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuwo.js",
       "id": "org.hebijunge.kuwo",
@@ -1045,6 +1049,7 @@
         "discovery.playlistTags",
         "discovery.playlists",
         "discovery.hotSearch",
+        "discovery.daily",
         "media.prepare",
         "media.resolve",
         "media.video",
@@ -1376,7 +1381,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "file": "qishui.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qishui.js",
       "id": "org.hebijunge.qishui",
@@ -1390,7 +1395,9 @@
         "discovery.charts",
         "discovery.playlistTags",
         "discovery.playlists",
+        "discovery.hotSearch",
         "media.resolve",
+        "media.video",
         "lyrics.get",
         "comments.list",
         "links.resolve",
@@ -1413,7 +1420,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "1.2.3",
+      "version": "1.3.0",
       "file": "qq.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js",
       "id": "org.hebijunge.qq",
@@ -1428,6 +1435,7 @@
         "discovery.playlistTags",
         "discovery.playlists",
         "discovery.hotSearch",
+        "discovery.daily",
         "discovery.similar",
         "media.prepare",
         "media.resolve",
