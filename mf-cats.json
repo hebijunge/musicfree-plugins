@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T01:07:29.582Z",
+  "generatedAt": "2026-11-30T09:43:44.367Z",
   "count": 55,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.28",
+      "version": "1.9.29",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -32,21 +32,21 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.30",
+      "version": "1.9.31",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.25",
+      "version": "1.9.26",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "B站",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "file": "bilibili-source.plugin.js",
       "category": "common",
       "topQuality": ""

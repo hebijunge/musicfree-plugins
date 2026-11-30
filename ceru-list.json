@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:07:27.956Z",
+  "generatedAt": "2026-11-30T09:43:43.055Z",
   "count": 55,
   "plugins": [
     {
@@ -644,9 +644,9 @@
     },
     {
       "name": "汽水音乐",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "file": "qishui.ceru.js",
-      "description": "汽水音乐音源（取链 / 歌词 / 榜单 / 歌单 / 有限目录搜索）",
+      "description": "汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
       "id": "ceru.qishui",
       "category": "common",
