@@ -141,7 +141,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.1.4",
+      "version": "2.1.5",
       "file": "v3/qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
