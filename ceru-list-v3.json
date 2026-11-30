@@ -944,7 +944,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.1.1",
+      "version": "2.1.3",
       "file": "v3/qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
