@@ -269,7 +269,7 @@
     },
     {
       "name": "宝贝DJ",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "file": "bibdj.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bibdj.js",
       "id": "org.hebijunge.bibdj",
@@ -872,7 +872,7 @@
     },
     {
       "name": "黑色音频",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "hy57.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/hy57.js",
       "id": "org.hebijunge.hy57",
@@ -1030,7 +1030,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "file": "kuwo.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuwo.js",
       "id": "org.hebijunge.kuwo",
