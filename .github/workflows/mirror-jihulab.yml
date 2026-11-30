@@ -1,6 +1,6 @@
 name: mirror-jihulab
 
-# 半自动 jihulab 镜像：main 有推送即镜像到 jihulab（GitLab 国内镜像）。
+# 半自动 jihulab 镜像：master 有推送即镜像到 jihulab（GitLab 国内镜像）。
 # 启用条件（缺一则自动跳过，不会报错红叉）：
 #   仓库 Secrets 配置 JIHULAB_TOKEN（jihulab PAT，write_repository 权限）
 #   仓库 Secrets 或 Variables 配置 JIHULAB_PATH（形如 yourname/musicfree-plugins）
@@ -39,5 +39,5 @@ jobs:
           TK: ${{ secrets.JIHULAB_TOKEN }}
           PATH_: ${{ secrets.JIHULAB_PATH }}
         run: |
-          git push --force "https://oauth2:${TK}@jihulab.com/${PATH_}.git" "main:main"
+          git push --force "https://oauth2:${TK}@jihulab.com/${PATH_}.git" "master:master"
           echo "已镜像到 https://jihulab.com/${PATH_}"
