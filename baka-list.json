@@ -60,7 +60,7 @@
       "id": "org.hebijunge.apple-music",
       "name": "Apple Music",
       "author": "hebijunge",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/apple-music.js"
     },
     {
@@ -242,14 +242,14 @@
       "id": "org.hebijunge.kugou",
       "name": "酷狗音乐",
       "author": "hebijunge",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kugou.js"
     },
     {
       "id": "org.hebijunge.kuwo",
       "name": "酷我音乐",
       "author": "hebijunge",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuwo.js"
     },
     {
@@ -284,7 +284,7 @@
       "id": "org.hebijunge.mixdj",
       "name": "MixDJ",
       "author": "hebijunge",
-      "version": "1.2.2",
+      "version": "1.0.4",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/mixdj.js"
     },
     {
