@@ -1166,7 +1166,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "file": "migu.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/migu.js",
       "id": "org.hebijunge.migu",
@@ -1424,7 +1424,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "file": "qishui.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qishui.js",
       "id": "org.hebijunge.qishui",
