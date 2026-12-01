@@ -1,5 +1,5 @@
 {
-    "desc": "全部插件 55 个 · 线路 fastly（实测 3.7s）",
+    "desc": "全部插件 56 个 · 线路 fastly（实测 3.7s）",
     "plugins": [
         {
             "name": "QQ音乐",
@@ -159,7 +159,7 @@
         {
             "name": "JOOX音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/joox-source.plugin.js",
-            "version": "1.1.3"
+            "version": "1.1.4"
         },
         {
             "name": "djuu DJ",

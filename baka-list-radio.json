@@ -18,7 +18,7 @@
       "id": "org.hebijunge.fanqie",
       "name": "番茄畅听",
       "author": "hebijunge",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie.js"
     },
     {
@@ -67,7 +67,7 @@
       "id": "org.hebijunge.ximalaya",
       "name": "喜马拉雅",
       "author": "hebijunge",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/ximalaya.js"
     }
   ]

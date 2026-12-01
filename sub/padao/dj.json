@@ -135,6 +135,11 @@
             "name": "波比DJ",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bobidj-source.plugin.js",
             "version": "1.0.2"
+        },
+        {
+            "name": "番茄畅听·有声书",
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
+            "version": "1.0.0"
         }
     ]
 }

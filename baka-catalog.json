@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:01:12.208Z",
-  "count": 55,
+  "generatedAt": "2026-12-01T09:26:19.955Z",
+  "count": 56,
   "plugins": [
     {
       "name": "172Mix",
@@ -760,11 +760,11 @@
     },
     {
       "name": "番茄畅听",
-      "version": "1.0.6",
-      "file": "fanqie.js",
-      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie.js",
-      "id": "org.hebijunge.fanqie",
-      "sourceId": "fanqie.v1",
+      "version": "1.0.0",
+      "file": "fanqie-audio.js",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie-audio.js",
+      "id": "org.hebijunge.fanqie-audio",
+      "sourceId": "fanqieaudio.v1",
       "author": "hebijunge",
       "capabilities": [
         "search",
@@ -772,29 +772,29 @@
         "collections.get",
         "collections.members",
         "discovery.charts",
+        "discovery.playlistTags",
+        "discovery.playlists",
         "media.resolve",
-        "lyrics.get",
-        "comments.list",
         "links.resolve",
         "links.share",
         "media.prepare"
       ],
       "supportedSearchType": [
-        "music"
+        "album"
       ],
       "supportedQualities": [
         "96k"
       ],
-      "category": "radio",
+      "category": "music",
       "topQuality": "96k"
     },
     {
-      "name": "番茄畅听·有声书",
-      "version": "1.0.0",
+      "name": "番茄畅听",
+      "version": "1.0.6",
       "file": "fanqie.js",
-      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie-audio.js",
-      "id": "org.hebijunge.fanqie-audio",
-      "sourceId": "fanqieaudio.v1",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie.js",
+      "id": "org.hebijunge.fanqie",
+      "sourceId": "fanqie.v1",
       "author": "hebijunge",
       "capabilities": [
         "search",

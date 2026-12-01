@@ -1,5 +1,5 @@
 {
-    "desc": "全部插件 55 个",
+    "desc": "全部插件 56 个",
     "plugins": [
         {
             "name": "QQ音乐",
@@ -40,6 +40,11 @@
             "name": "番茄畅听",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-source.plugin.js",
             "version": "1.3.1"
+        },
+        {
+            "name": "番茄畅听·有声书",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-audio-source.plugin.js",
+            "version": "1.0.0"
         },
         {
             "name": "DJ多多",
@@ -154,7 +159,7 @@
         {
             "name": "JOOX音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/joox-source.plugin.js",
-            "version": "1.1.3"
+            "version": "1.1.4"
         },
         {
             "name": "djuu DJ",
