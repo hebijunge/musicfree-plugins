@@ -659,7 +659,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.0.9",
+      "version": "2.0.10",
       "file": "qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
