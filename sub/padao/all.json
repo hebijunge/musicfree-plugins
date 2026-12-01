@@ -9,17 +9,17 @@
         {
             "name": "酷我音乐",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
-            "version": "1.9.24"
+            "version": "1.9.26"
         },
         {
             "name": "酷狗音乐",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
-            "version": "1.9.27"
+            "version": "1.9.28"
         },
         {
             "name": "咪咕音乐",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
-            "version": "1.9.20"
+            "version": "1.9.21"
         },
         {
             "name": "网易云音乐",
@@ -29,12 +29,12 @@
         {
             "name": "汽水音乐",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-            "version": "1.9.26"
+            "version": "1.9.27"
         },
         {
             "name": "B站",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
-            "version": "1.1.7"
+            "version": "1.1.8"
         },
         {
             "name": "番茄畅听",
