@@ -32,7 +32,7 @@
     },
     {
       "name": "一听音乐",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "1ting.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/1ting.js",
       "id": "org.hebijunge.x1ting",
@@ -1590,7 +1590,7 @@
     },
     {
       "name": "喜马拉雅",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "file": "ximalaya.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/ximalaya.js",
       "id": "org.hebijunge.ximalaya",

@@ -11,7 +11,7 @@
       "id": "org.hebijunge.x1ting",
       "name": "一听音乐",
       "author": "hebijunge",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/1ting.js"
     },
     {
@@ -368,7 +368,7 @@
       "id": "org.hebijunge.ximalaya",
       "name": "喜马拉雅",
       "author": "hebijunge",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/ximalaya.js"
     },
     {
