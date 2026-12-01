@@ -789,6 +789,36 @@
       "topQuality": "96k"
     },
     {
+      "name": "番茄畅听·有声书",
+      "version": "1.0.0",
+      "file": "fanqie.js",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie-audio.js",
+      "id": "org.hebijunge.fanqie-audio",
+      "sourceId": "fanqieaudio.v1",
+      "author": "hebijunge",
+      "capabilities": [
+        "search",
+        "entities.get",
+        "collections.get",
+        "collections.members",
+        "discovery.charts",
+        "media.resolve",
+        "lyrics.get",
+        "comments.list",
+        "links.resolve",
+        "links.share",
+        "media.prepare"
+      ],
+      "supportedSearchType": [
+        "music"
+      ],
+      "supportedQualities": [
+        "96k"
+      ],
+      "category": "radio",
+      "topQuality": "96k"
+    },
+    {
       "name": "好听轻音乐",
       "version": "1.0.3",
       "file": "htqyy.js",

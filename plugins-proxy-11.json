@@ -42,6 +42,11 @@
             "version": "1.3.1"
         },
         {
+            "name": "番茄畅听·有声书",
+            "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
+            "version": "1.0.0"
+        },
+        {
             "name": "DJ多多",
             "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djduoduo-source.plugin.js",
             "version": "1.0.2"

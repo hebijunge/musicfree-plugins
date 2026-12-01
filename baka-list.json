@@ -190,6 +190,13 @@
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie.js"
     },
     {
+      "id": "org.hebijunge.fanqie-audio",
+      "name": "番茄畅听·有声书",
+      "author": "hebijunge",
+      "version": "1.0.0",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie-audio.js"
+    },
+    {
       "id": "org.hebijunge.htqyy",
       "name": "好听轻音乐",
       "author": "hebijunge",

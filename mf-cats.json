@@ -59,6 +59,13 @@
       "topQuality": ""
     },
     {
+      "name": "番茄畅听·有声书",
+      "version": "1.0.0",
+      "file": "fanqie-audio-source.plugin.js",
+      "category": "radio",
+      "topQuality": ""
+    },
+    {
       "name": "DJ多多",
       "version": "1.0.2",
       "file": "djduoduo-source.plugin.js",
