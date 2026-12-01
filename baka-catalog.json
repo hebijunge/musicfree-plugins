@@ -1436,7 +1436,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "file": "qq.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js",
       "id": "org.hebijunge.qq",
