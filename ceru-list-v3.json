@@ -651,7 +651,7 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "file": "v3/joox.ceru.js",
       "description": "支持音质：128k/320k/flac",
       "author": "hebijunge",
@@ -689,7 +689,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "2.1.2",
+      "version": "2.1.4",
       "file": "v3/kugou.ceru.js",
       "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；四档兜底与 24bit 守卫）",
       "author": "hebijunge",
@@ -713,7 +713,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "2.1.4",
+      "version": "2.1.5",
       "file": "v3/kuwo.ceru.js",
       "description": "酷我音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -767,7 +767,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "file": "v3/migu.ceru.js",
       "description": "咪咕音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -827,7 +827,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "2.1.2",
+      "version": "2.1.4",
       "file": "v3/netease.ceru.js",
       "description": "网易云音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",

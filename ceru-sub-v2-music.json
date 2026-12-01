@@ -105,7 +105,7 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "joox.ceru.js",
       "description": "支持音质：128k/320k/flac（含官方签名通道兜底）",
       "author": "hebijunge",
