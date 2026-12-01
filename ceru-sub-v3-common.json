@@ -23,7 +23,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "2.1.4",
+      "version": "2.1.5",
       "file": "v3/kugou.ceru.js",
       "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；四档兜底与 24bit 守卫）",
       "author": "hebijunge",
