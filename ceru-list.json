@@ -728,7 +728,7 @@
     },
     {
       "name": "喜马拉雅",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "ximalaya.ceru.js",
       "description": "支持音质：64k（免费声音）",
       "author": "hebijunge",
