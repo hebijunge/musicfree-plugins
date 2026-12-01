@@ -944,7 +944,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.1.6",
+      "version": "2.2.0",
       "file": "v3/qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -953,8 +953,7 @@
       "qualities": [
         "128k",
         "320k",
-        "flac",
-        "flac24bit"
+        "flac"
       ],
       "topQuality": "flac",
       "manifestVersion": 3,
