@@ -1564,7 +1564,7 @@
     },
     {
       "name": "相声评书",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "xiangsheng-pingshu.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/xiangsheng-pingshu.js",
       "id": "org.hebijunge.xiangsheng-pingshu",
@@ -1572,6 +1572,7 @@
       "author": "hebijunge",
       "capabilities": [
         "search",
+        "collections.get",
         "collections.members",
         "media.resolve",
         "links.resolve",
@@ -1579,7 +1580,7 @@
         "media.prepare"
       ],
       "supportedSearchType": [
-        "music"
+        "album"
       ],
       "supportedQualities": [
         "96k"
