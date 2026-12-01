@@ -1132,7 +1132,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.1.4",
+      "version": "1.2.0",
       "file": "migu.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/migu.js",
       "id": "org.hebijunge.migu",
@@ -1163,13 +1163,17 @@
         "lyric"
       ],
       "supportedQualities": [
+        "mgg",
         "128k",
         "320k",
         "flac",
-        "flac24bit"
+        "flac24bit",
+        "hires",
+        "atmos",
+        "atmos_plus"
       ],
       "category": "common",
-      "topQuality": "flac24bit"
+      "topQuality": "atmos_plus"
     },
     {
       "name": "猫耳FM",
