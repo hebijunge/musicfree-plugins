@@ -1068,7 +1068,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.3.5",
+      "version": "1.3.6",
       "file": "kuwo.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuwo.js",
       "id": "org.hebijunge.kuwo",
