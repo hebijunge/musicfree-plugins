@@ -21,7 +21,7 @@ const OUT = path.join(__dirname, '..', 'mf-cats.json');
 const CAT_EDM = /^(172mix|36dj|dianyinge|hy57|mixdj|spacedj|xxedm|y2002|82dj|dj14|ddddj)/i;
 const CAT_DJ = /^(54dj|73dj|dj6|dj766|djcsj|djkk|djmei|djshow|djyule|djyyy|huolongdj|pgdjz|qqdjs|bibdj|bobidj|djduoduo|djuu|xsdj123)/i;
 const CAT_COMMON = /^(qq|kuwo|kugou|migu|netease|qishui|bilibili)$/;
-const CAT_RADIO = /^(fanqie|lrts|bokantingshu|missevan|qingting|ximalaya|lizhi|neteaseradio|cctv|xiangsheng-pingshu)$/;
+const CAT_RADIO = /^(fanqie-audio|fanqie|lrts|bokantingshu|missevan|qingting|ximalaya|lizhi|neteaseradio|cctv|xiangsheng-pingshu)$/;
 
 const QUAL_RANK = { '64k': 1, '96k': 2, '128k': 3, '192k': 4, '320k': 5, flac: 6, flac24bit: 7, hires: 8, master: 9 };
 function topQuality(qualities) {

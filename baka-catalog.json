@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:26:19.955Z",
+  "generatedAt": "2026-12-01T09:30:03.098Z",
   "count": 56,
   "plugins": [
     {
@@ -785,7 +785,7 @@
       "supportedQualities": [
         "96k"
       ],
-      "category": "music",
+      "category": "radio",
       "topQuality": "96k"
     },
     {

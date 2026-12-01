@@ -66,7 +66,7 @@ const CATS = {
     radio: {
         label: "有声书 / 电台",
         desc: "有声书、FM、播客",
-        keys: ["fanqie", "lrts", "bokantingshu", "missevan", "qingting", "ximalaya", "lizhi", "neteaseradio", "cctv", "xiangsheng-pingshu"],
+        keys: ["fanqie-audio", "fanqie", "lrts", "bokantingshu", "missevan", "qingting", "ximalaya", "lizhi", "neteaseradio", "cctv", "xiangsheng-pingshu"],
     },
     music: {
         label: "其他音乐",

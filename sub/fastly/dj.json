@@ -135,11 +135,6 @@
             "name": "波比DJ",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bobidj-source.plugin.js",
             "version": "1.0.2"
-        },
-        {
-            "name": "番茄畅听·有声书",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-audio-source.plugin.js",
-            "version": "1.0.0"
         }
     ]
 }
