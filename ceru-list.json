@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:42:57.656Z",
+  "generatedAt": "2026-12-02T08:25:25.557Z",
   "count": 55,
   "plugins": [
     {
@@ -572,7 +572,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "2.0.6",
+      "version": "2.0.7",
       "file": "netease.ceru.js",
       "description": "网易云音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -644,7 +644,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "2.0.7",
+      "version": "2.0.8",
       "file": "qishui.ceru.js",
       "description": "汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -659,7 +659,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.0.14",
+      "version": "2.0.15",
       "file": "qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",

@@ -18,14 +18,14 @@
       "id": "org.hebijunge.kuwo",
       "name": "酷我音乐",
       "author": "hebijunge",
-      "version": "1.3.7",
+      "version": "1.3.8",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuwo.js"
     },
     {
       "id": "org.hebijunge.migu",
       "name": "咪咕音乐",
       "author": "hebijunge",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/migu.js"
     },
     {
@@ -39,14 +39,14 @@
       "id": "org.hebijunge.qishui",
       "name": "汽水音乐",
       "author": "hebijunge",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qishui.js"
     },
     {
       "id": "org.hebijunge.qq",
       "name": "QQ音乐",
       "author": "hebijunge",
-      "version": "1.7.6",
+      "version": "1.7.7",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js"
     }
   ]

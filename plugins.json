@@ -3,13 +3,13 @@
     "plugins": [
         {
             "name": "QQ音乐",
-            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.v1.9.30.js",
-            "version": "1.9.30"
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.v1.9.31.js",
+            "version": "1.9.31"
         },
         {
             "name": "酷我音乐",
-            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.v1.9.27.js",
-            "version": "1.9.27"
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.v1.9.28.js",
+            "version": "1.9.28"
         },
         {
             "name": "酷狗音乐",
@@ -23,8 +23,8 @@
         },
         {
             "name": "网易云音乐",
-            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/netease-source.plugin.v1.9.31.js",
-            "version": "1.9.31"
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/netease-source.plugin.v1.9.33.js",
+            "version": "1.9.33"
         },
         {
             "name": "汽水音乐",
