@@ -228,7 +228,7 @@
     },
     {
       "name": "djuu DJ",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "file": "djuu-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -249,7 +249,7 @@
     },
     {
       "name": "DJKK",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "file": "djkk-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -347,7 +347,7 @@
     },
     {
       "name": "DJ6",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "file": "dj6-source.plugin.js",
       "category": "dj64",
       "topQuality": ""

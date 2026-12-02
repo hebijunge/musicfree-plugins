@@ -164,7 +164,7 @@
         {
             "name": "djuu DJ",
             "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djuu-source.plugin.js",
-            "version": "1.1.2"
+            "version": "1.2.0"
         },
         {
             "name": "相声评书",
@@ -179,7 +179,7 @@
         {
             "name": "DJKK",
             "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djkk-source.plugin.js",
-            "version": "1.1.2"
+            "version": "1.2.0"
         },
         {
             "name": "清风DJ",
@@ -249,7 +249,7 @@
         {
             "name": "DJ6",
             "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/dj6-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.1.0"
         },
         {
             "name": "73DJ",
