@@ -184,7 +184,7 @@
         {
             "name": "清风DJ",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ddddj-source.plugin.js",
-            "version": "1.2.2"
+            "version": "1.3.0"
         },
         {
             "name": "DJ766",
@@ -209,12 +209,12 @@
         {
             "name": "宝贝DJ",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bibdj-source.plugin.js",
-            "version": "1.2.1"
+            "version": "1.3.0"
         },
         {
             "name": "172Mix",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/172mix-source.plugin.js",
-            "version": "1.2.1"
+            "version": "1.3.0"
         },
         {
             "name": "DJ耶耶耶",
@@ -239,7 +239,7 @@
         {
             "name": "电音阁",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/dianyinge-source.plugin.js",
-            "version": "1.1.2"
+            "version": "1.2.0"
         },
         {
             "name": "SpaceDJ",
@@ -264,7 +264,7 @@
         {
             "name": "波比DJ",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bobidj-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.1.0"
         },
         {
             "name": "魅力DJ",
