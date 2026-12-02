@@ -49,7 +49,7 @@
         {
             "name": "DJ多多",
             "url": "https://30006000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djduoduo-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.1.0"
         },
         {
             "name": "5sing",
@@ -59,12 +59,12 @@
         {
             "name": "千千音乐",
             "url": "https://30006000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qianqian-source.plugin.js",
-            "version": "1.0.4"
+            "version": "1.1.0"
         },
         {
             "name": "Y2002电音",
             "url": "https://30006000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/y2002-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.1.0"
         },
         {
             "name": "一听音乐",
@@ -84,7 +84,7 @@
         {
             "name": "街声",
             "url": "https://30006000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/streetvoice-source.plugin.js",
-            "version": "1.0.1"
+            "version": "1.1.0"
         },
         {
             "name": "火龙DJ",
