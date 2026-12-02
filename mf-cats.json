@@ -242,7 +242,7 @@
     },
     {
       "name": "皮狗DJ",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "file": "pgdjz-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -312,7 +312,7 @@
     },
     {
       "name": "黑色音频",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "file": "hy57-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -361,7 +361,7 @@
     },
     {
       "name": "MixDJ",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "file": "mixdj-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
