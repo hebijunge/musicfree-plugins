@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:04:39.772Z",
+  "generatedAt": "2026-12-02T09:40:20.536Z",
   "count": 56,
   "plugins": [
     {
@@ -300,7 +300,7 @@
     },
     {
       "name": "B站",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "file": "bilibili.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bilibili.js",
       "id": "org.hebijunge.bilibili",
