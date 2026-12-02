@@ -1,116 +1,116 @@
 {
-  "desc": "common · 7 个澜音插件",
-  "count": 7,
-  "plugins": [
-    {
-      "name": "B站",
-      "version": "1.0.5",
-      "file": "bilibili.ceru.js",
-      "description": "B站 原生澜音 provider",
-      "author": "hebijunge",
-      "id": "ceru.bilibili",
-      "category": "common",
-      "qualities": [
-        "64k",
-        "96k",
-        "192k",
-        "hires",
-        "dolby"
-      ],
-      "topQuality": "dolby"
-    },
-    {
-      "name": "酷狗音乐",
-      "version": "2.0.7",
-      "file": "kugou.ceru.js",
-      "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
-      "author": "hebijunge",
-      "id": "ceru.kugou",
-      "category": "common",
-      "qualities": [
-        "128k",
-        "320k",
-        "flac",
-        "flac24bit"
-      ],
-      "topQuality": "flac24bit"
-    },
-    {
-      "name": "酷我音乐",
-      "version": "2.0.4",
-      "file": "kuwo.ceru.js",
-      "description": "酷我音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
-      "author": "hebijunge",
-      "id": "ceru.kuwo",
-      "category": "common",
-      "qualities": [
-        "128k",
-        "320k",
-        "flac"
-      ],
-      "topQuality": "flac"
-    },
-    {
-      "name": "咪咕音乐",
-      "version": "2.0.2",
-      "file": "migu.ceru.js",
-      "description": "咪咕音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
-      "author": "hebijunge",
-      "id": "ceru.migu",
-      "category": "common",
-      "qualities": [
-        "128k",
-        "320k",
-        "flac",
-        "flac24bit"
-      ],
-      "topQuality": "flac24bit"
-    },
-    {
-      "name": "网易云音乐",
-      "version": "2.0.6",
-      "file": "netease.ceru.js",
-      "description": "网易云音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
-      "author": "hebijunge",
-      "id": "ceru.netease",
-      "category": "common",
-      "qualities": [
-        "128k",
-        "320k",
-        "flac",
-        "flac24bit"
-      ],
-      "topQuality": "flac24bit"
-    },
-    {
-      "name": "汽水音乐",
-      "version": "2.0.7",
-      "file": "qishui.ceru.js",
-      "description": "汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）",
-      "author": "hebijunge",
-      "id": "ceru.qishui",
-      "category": "common",
-      "qualities": [
-        "128k",
-        "320k",
-        "flac"
-      ],
-      "topQuality": "flac"
-    },
-    {
-      "name": "QQ音乐",
-      "version": "2.0.13",
-      "file": "qq.ceru.js",
-      "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
-      "author": "hebijunge",
-      "id": "ceru.qq",
-      "category": "common",
-      "qualities": [
-        "128k",
-        "320k",
-        "flac"
-      ],
-      "topQuality": "flac"
-    }
-  ]
+    "desc": "common · 7 个澜音插件",
+    "count": 7,
+    "plugins": [
+        {
+            "name": "B站",
+            "version": "1.0.5",
+            "file": "bilibili.ceru.js",
+            "description": "B站 原生澜音 provider",
+            "author": "hebijunge",
+            "id": "ceru.bilibili",
+            "category": "common",
+            "qualities": [
+                "64k",
+                "96k",
+                "192k",
+                "hires",
+                "dolby"
+            ],
+            "topQuality": "dolby"
+        },
+        {
+            "name": "酷狗音乐",
+            "version": "2.0.8",
+            "file": "kugou.ceru.js",
+            "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
+            "author": "hebijunge",
+            "id": "ceru.kugou",
+            "category": "common",
+            "qualities": [
+                "128k",
+                "320k",
+                "flac",
+                "flac24bit"
+            ],
+            "topQuality": "flac24bit"
+        },
+        {
+            "name": "酷我音乐",
+            "version": "2.0.6",
+            "file": "kuwo.ceru.js",
+            "description": "酷我音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
+            "author": "hebijunge",
+            "id": "ceru.kuwo",
+            "category": "common",
+            "qualities": [
+                "128k",
+                "320k",
+                "flac"
+            ],
+            "topQuality": "flac"
+        },
+        {
+            "name": "咪咕音乐",
+            "version": "2.0.2",
+            "file": "migu.ceru.js",
+            "description": "咪咕音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
+            "author": "hebijunge",
+            "id": "ceru.migu",
+            "category": "common",
+            "qualities": [
+                "128k",
+                "320k",
+                "flac",
+                "flac24bit"
+            ],
+            "topQuality": "flac24bit"
+        },
+        {
+            "name": "网易云音乐",
+            "version": "2.0.6",
+            "file": "netease.ceru.js",
+            "description": "网易云音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
+            "author": "hebijunge",
+            "id": "ceru.netease",
+            "category": "common",
+            "qualities": [
+                "128k",
+                "320k",
+                "flac",
+                "flac24bit"
+            ],
+            "topQuality": "flac24bit"
+        },
+        {
+            "name": "汽水音乐",
+            "version": "2.0.7",
+            "file": "qishui.ceru.js",
+            "description": "汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）",
+            "author": "hebijunge",
+            "id": "ceru.qishui",
+            "category": "common",
+            "qualities": [
+                "128k",
+                "320k",
+                "flac"
+            ],
+            "topQuality": "flac"
+        },
+        {
+            "name": "QQ音乐",
+            "version": "2.0.14",
+            "file": "qq.ceru.js",
+            "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
+            "author": "hebijunge",
+            "id": "ceru.qq",
+            "category": "common",
+            "qualities": [
+                "128k",
+                "320k",
+                "flac"
+            ],
+            "topQuality": "flac"
+        }
+    ]
 }
