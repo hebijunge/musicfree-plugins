@@ -25,7 +25,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.21",
+      "version": "1.9.23",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -46,7 +46,7 @@
     },
     {
       "name": "B站",
-      "version": "1.1.8",
+      "version": "1.1.9",
       "file": "bilibili-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -60,7 +60,7 @@
     },
     {
       "name": "番茄畅听·有声书",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file": "fanqie-audio-source.plugin.js",
       "category": "radio",
       "topQuality": ""
