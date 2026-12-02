@@ -18,7 +18,7 @@
   </a>
   <header class="topbar">
     <a class="brand" href="#top" aria-label="声库首页"><span class="brand-mark">声</span><span><span class="brand-name">声库</span><span class="brand-sub">Plugin Archive</span></span></a>
-    <div class="top-links"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换深色模式">☾</button><a href="https://github.com/hebijunge/musicfree-plugins" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="top-links"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换深色模式">☾</button><a href="#guide" data-view="guide">接入说明</a><a href="https://github.com/hebijunge/musicfree-plugins" target="_blank" rel="noopener">GitHub</a></div>
   </header>
 
   <main id="top">
@@ -41,11 +41,7 @@
           <div class="step"><b>2</b><p><strong>添加订阅</strong><br>点击「订阅 → +」，选择下方分类链接。</p></div>
           <div class="step"><b>3</b><p><strong>粘贴并更新</strong><br>粘贴地址后保存，等待插件列表更新完成。</p></div>
         </div>
-        <article class="sub-card"><div class="index"><span>常用平台</span><span class="pill">main.json</span></div><h3>常用平台 <span class="rec">· 推荐</span></h3><p>QQ、酷我、酷狗、咪咕、网易云、汽水、B站。</p><div class="copy-row"><button class="btn accent" data-copy="mf-main">复制订阅地址</button><a class="btn ghost" href="https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json" target="_blank" rel="noopener">打开</a></div></article>
-        <article class="sub-card"><div class="index"><span>DJ 高音质</span><span class="pill">djhq.json</span></div><h3>DJ 高音质</h3><p>13 个支持 128k 及以上音质的 DJ 与电音源。</p><div class="copy-row"><button class="btn" data-copy="mf-djhq">复制链接</button><a class="btn ghost" href="https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/djhq.json" target="_blank" rel="noopener">打开</a></div></article>
-        <article class="sub-card"><div class="index"><span>DJ 低音质</span><span class="pill">dj64.json</span></div><h3>DJ 低音质</h3><p>14 个仅支持 64k / 96k 在线流的 DJ 与电音源。</p><div class="copy-row"><button class="btn" data-copy="mf-dj64">复制链接</button><a class="btn ghost" href="https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/dj64.json" target="_blank" rel="noopener">打开</a></div></article>
-        <article class="sub-card"><div class="index"><span>有声书</span><span class="pill">radio.json</span></div><h3>有声书 / 电台</h3><p>10 个有声内容源：喜马拉雅、番茄、懒人等。</p><div class="copy-row"><button class="btn" data-copy="mf-radio">复制链接</button><a class="btn ghost" href="https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/radio.json" target="_blank" rel="noopener">打开</a></div></article>
-        <article class="sub-card"><div class="index"><span>其他</span><span class="pill">music.json</span></div><h3>其他音乐</h3><p>5sing、千千、Apple Music、华为、JOOX 等 11 个。</p><div class="copy-row"><button class="btn" data-copy="mf-music">复制链接</button><a class="btn ghost" href="https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/music.json" target="_blank" rel="noopener">打开</a></div></article>
+        <div id="mf-sub-cards"></div>
         <details class="backup"><summary>高级：全部插件与直链清单</summary><div class="backup-grid"><div class="backup-item"><b>全部插件</b><code>55 个一次装全；慢网络建议使用下方离线包。</code><div class="copy-row"><button class="mini" data-copy="mf-all">复制全部清单</button><a class="mini" href="https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/all.json" target="_blank" rel="noopener">打开</a></div></div><div class="backup-item"><b>全量备用直链</b><code>plugins.json，适合高级用户。</code><div class="copy-row"><button class="mini" data-copy="mf-plugins">复制直链清单</button><a class="mini" href="plugins.json" target="_blank" rel="noopener">打开</a></div></div></div></details>
         <details class="backup"><summary>备用线路与加速节点</summary><div class="backup-grid" id="backup-grid"></div></details>
 
@@ -89,6 +85,45 @@
 
     </section>
 
+      <section class="view" id="view-guide">
+        <h1 class="tagline">第一次接入？<br>按<span class="mark">播放器</span>照做。</h1>
+        <p class="tagline-sub">四个生态各自独立；选你正在用的播放器，按 3 步导入。</p>
+        <section class="steps">
+          <h3>MusicFree</h3>
+          <div class="step"><b>1</b><p><strong>打开插件设置</strong><br>设置 → 插件设置 → 订阅 → +。</p></div>
+          <div class="step"><b>2</b><p><strong>粘贴订阅</strong><br>常用平台用 sub/padao/main.json；其他分类按需选择。</p></div>
+          <div class="step"><b>3</b><p><strong>等待更新</strong><br>保存后刷新插件列表，首次启用授予网络权限。</p></div>
+          <div class="copy-row"><button class="btn accent" data-copy="url:https://hebijunge.github.io/musicfree-plugins/sub/padao/main.json">复制常用平台订阅</button><a class="btn ghost" href="sub/padao/main.json" target="_blank" rel="noopener">打开</a></div>
+        </section>
+        <section class="steps">
+          <h3>澜音 Ceru</h3>
+          <div class="step"><b>1</b><p><strong>选版本</strong><br>手机版用 v2；桌面 2.5.0+ 可用 v3。</p></div>
+          <div class="step"><b>2</b><p><strong>添加插件</strong><br>插件管理 → 添加插件 → 粘贴订阅 JSON，或导入本地 .ceru.js。</p></div>
+          <div class="step"><b>3</b><p><strong>授予权限</strong><br>首次启用允许 network，再到音源处切换。</p></div>
+          <div class="copy-row"><button class="btn accent" data-copy="url:https://hebijunge.github.io/musicfree-plugins/ceru-sub-v2-common.json">复制 v2 常用平台</button><a class="btn ghost" href="ceru-sub-v2-common.json" target="_blank" rel="noopener">打开</a></div>
+        </section>
+        <section class="steps">
+          <h3>Baka V2</h3>
+          <div class="step"><b>1</b><p><strong>导入 Provider</strong><br>插件管理 → 导入 Provider。</p></div>
+          <div class="step"><b>2</b><p><strong>粘贴链接</strong><br>粘贴 baka-list.json 或分类清单，也可选本地 .js。</p></div>
+          <div class="step"><b>3</b><p><strong>启用音源</strong><br>等待列表刷新后，在音源设置中启用需要的平台。</p></div>
+          <div class="copy-row"><button class="btn accent" data-copy="url:https://hebijunge.github.io/musicfree-plugins/baka-list.json">复制全部 Provider</button><a class="btn ghost" href="baka-list.json" target="_blank" rel="noopener">打开</a></div>
+        </section>
+        <section class="steps">
+          <h3>洛雪 LX</h3>
+          <div class="step"><b>1</b><p><strong>打开自定义源</strong><br>设置 → 自定义源管理 → 导入。</p></div>
+          <div class="step"><b>2</b><p><strong>在线链接</strong><br>粘贴 plugins/lx.plugin.js 的地址。</p></div>
+          <div class="step"><b>3</b><p><strong>启用五源</strong><br>导入后启用脚本，在音源处切换 QQ/网易云/酷狗/酷我/咪咕。</p></div>
+          <div class="copy-row"><button class="btn accent" data-copy="url:https://hebijunge.github.io/musicfree-plugins/plugins/lx.plugin.js">复制 LX 脚本链接</button><a class="btn ghost" href="plugins/lx.plugin.js" target="_blank" rel="noopener">打开</a></div>
+        </section>
+        <details class="backup" open><summary>怎么选？</summary><div class="backup-grid">
+          <div class="backup-item"><b>MusicFree</b><code>插件生态最全，直接订阅 JSON；适合手机与 TV。</code></div>
+          <div class="backup-item"><b>澜音 Ceru</b><code>手机用 v2，桌面 2.5.0+ 用 v3；两者 ID 相同，v3 覆盖升级。</code></div>
+          <div class="backup-item"><b>Baka V2</b><code>按 Provider 独立导入，适合 Baka 客户端。</code></div>
+          <div class="backup-item"><b>洛雪 LX</b><code>一个脚本五源合一；也可订阅 lx-list.json。</code></div>
+        </div></details>
+      </section>
+
     <section class="view" id="view-dir">
       <div class="dir-head"><h2>插件目录</h2><span>同一批音源 · 双格式</span></div>
       <div class="dir-toolbar">
@@ -103,7 +138,7 @@
         </div>
         <label class="search"><input id="dir-search" type="search" placeholder="搜索名称或版本…" autocomplete="off"><button type="button" aria-label="清空搜索">×</button></label>
       </div>
-      <div class="filters" id="dir-filters"><button class="filter active" data-cat="common">常用音乐</button><button class="filter" data-cat="music">其它音乐</button><button class="filter" data-cat="radio">听书电台</button><button class="filter" data-cat="djhq">DJ 高音质</button><button class="filter" data-cat="dj64">DJ 低音质</button><button class="filter" data-cat="all">全部</button></div>
+      <div class="filters" id="dir-filters"></div>
       <p class="result-meta" id="dir-meta">正在读取清单…</p>
       <div class="plugin-list" id="dir-list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
     </section>
@@ -156,6 +191,7 @@
 <nav class="tabbar" aria-label="页面导航">
   <button class="active" data-view="sub">订阅</button>
   <button data-view="dir">插件目录</button>
+  <button data-view="guide">接入说明</button>
   <button data-view="offline">离线包</button>
 </nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -239,14 +275,17 @@ window.Site.ready(function(){
     ['DJ娱乐','1.3.0','djyule-source.plugin.js'],
     ['小熊电音','1.0.3','xxedm-source.plugin.js']
   ].map(function(x){return {name:x[0],version:x[1],file:x[2]}})
-  var CAT_LABEL={common:'常用音乐',music:'其它音乐',radio:'听书电台',djhq:'DJ 高音质',dj64:'DJ 低音质',all:'全部'};
-  var SUB_CATS=[
-    {key:'common',label:'常用平台',desc:'QQ、酷我、酷狗、咪咕、网易云、汽水、B站'},
-    {key:'djhq',label:'DJ 高音质',desc:'支持 128k 及以上音质的 DJ 与电音源'},
-    {key:'dj64',label:'DJ 低音质',desc:'仅支持 64k / 96k 在线流的 DJ 与电音源'},
-    {key:'radio',label:'有声书 / 电台',desc:'有声书、FM、播客'},
-    {key:'music',label:'其他音乐',desc:'5sing、千千、Apple Music、华为、JOOX 等'}
+  var DEFAULT_CATS=[
+    {key:'common',label:'常用平台',short:'常用音乐',desc:'QQ、酷我、酷狗、咪咕、网易云、汽水、B站',subFile:'main.json',recommended:true},
+    {key:'djhq',label:'DJ 高音质',short:'DJ 高音质',desc:'支持 128k 及以上音质的 DJ 与电音源',subFile:'djhq.json'},
+    {key:'dj64',label:'DJ 低音质',short:'DJ 低音质',desc:'仅支持 64k / 96k 在线流的 DJ 与电音源',subFile:'dj64.json'},
+    {key:'radio',label:'有声书 / 电台',short:'听书电台',desc:'有声书、FM、播客',subFile:'radio.json'},
+    {key:'music',label:'其他音乐',short:'其它音乐',desc:'5sing、千千、Apple Music、华为、JOOX 等',subFile:'music.json'},
+    {key:'all',label:'全部',short:'全部',desc:'全部插件',subFile:'all.json',filterOnly:true}
   ];
+  var CATS=DEFAULT_CATS.slice(),CAT_LABEL={},SUB_CATS=[];
+  function deriveCats(){CAT_LABEL={};CATS.forEach(function(c){CAT_LABEL[c.key]=c.short||c.label});SUB_CATS=CATS.filter(function(c){return !c.filterOnly})}
+  deriveCats();
   var mfItems=FALLBACK.slice(),mfCats={},dirCat='common',dirEco='mf',eco='mf',ceruItems={2:[],3:[]},bakaItems=[],ceruMv=2,dirFrame=0;
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function fileOf(p){return String(p.file||(p.url||'').split('/').pop()||'')}
@@ -296,8 +335,27 @@ window.Site.ready(function(){
     ];
     document.getElementById('backup-grid').innerHTML=rows.map(function(r){return '<div class="backup-item"><b>'+esc(r[0])+'</b><code>'+esc(r[1])+'</code><div class="copy-row"><button class="mini" data-copy="url:'+esc(r[1])+'">复制</button></div></div>'}).join('')
   }
-  function subscriptionCard(cat,file,label){
-    return '<article class="sub-card"><div class="index"><span>'+esc(cat.label)+'</span><span class="pill">'+esc(file)+'</span></div><h3>'+esc(label||cat.label)+'</h3><p>'+esc(cat.desc)+'</p><div class="copy-row"><button class="btn" data-copy="url:'+esc(PAGE+file)+'">复制链接</button><a class="btn ghost" href="'+esc(file)+'" target="_blank" rel="noopener">打开</a></div></article>';
+  function subscriptionCard(cat,file,label,rec,fileLabel){
+    return '<article class="sub-card"><div class="index"><span>'+esc(cat.label)+'</span><span class="pill">'+esc(fileLabel||file.split('/').pop())+'</span></div><h3>'+esc(label||cat.label)+(rec?' <span class="rec">· 推荐</span>':'')+'</h3><p>'+esc(cat.desc)+'</p><div class="copy-row"><button class="btn" data-copy="url:'+esc(PAGE+file)+'">复制链接</button><a class="btn ghost" href="'+esc(file)+'" target="_blank" rel="noopener">打开</a></div></article>';
+  }
+  function renderCategoryFilters(){
+    var box=document.getElementById('dir-filters');if(!box)return;
+    box.innerHTML=CATS.map(function(c){return '<button class="filter'+(c.key===dirCat?' active':'')+'" data-cat="'+esc(c.key)+'">'+esc(c.short||c.label)+'</button>'}).join('');
+  }
+  function renderMfSub(){
+    var box=document.getElementById('mf-sub-cards');if(!box)return;
+    box.innerHTML=SUB_CATS.map(function(cat){
+      var count=Object.keys(mfCats).filter(function(k){return mfCats[k].category===cat.key}).length;
+      var desc=(count?count+' 个 · ':'')+cat.desc;
+      return subscriptionCard(Object.assign({},cat,{desc:desc}),'sub/padao/'+cat.subFile,cat.label,cat.recommended,cat.subFile);
+    }).join('');
+  }
+  function applyCategories(data){
+    var list=data&&Array.isArray(data.categories)?data.categories:null;
+    if(!list||!list.length)return;
+    CATS=list;deriveCats();
+    if(!CATS.some(function(c){return c.key===dirCat}))dirCat='common';
+    renderCategoryFilters();renderMfSub();renderCeruSub();renderBakaSub();renderDir();
   }
   function renderCeruSub(){
     var box=document.getElementById('ceru-sub-cards');if(!box)return;
@@ -325,12 +383,16 @@ window.Site.ready(function(){
     if(cf){window.Site.copy((dirEco==='baka'?BAKA_BASE:CERU_BASE)+cf.getAttribute('data-ceru-file'),cf)}
   });
   document.getElementById('dir-search').addEventListener('input',scheduleDir);
-  getJSON('mf-cats.json').then(function(d){(d.plugins||[]).forEach(function(p){mfCats[fileOf(p)]=p});renderDir()}).catch(function(){});
+  getJSON('mf-cats.json').then(function(d){(d.plugins||[]).forEach(function(p){mfCats[fileOf(p)]=p});renderMfSub();renderDir()}).catch(function(){});
   getJSON('plugins.json').then(function(d){mfItems=(d.plugins||mfItems).filter(function(p){return fileOf(p).indexOf('lx.plugin')<0});renderDir()}).catch(function(){renderDir()});
+  getJSON('categories.json').then(applyCategories).catch(function(){});
   getJSON('ceru-list.json').then(function(d){ceruItems[2]=d.plugins||[];renderDir()}).catch(function(){renderDir()});
   getJSON('ceru-list-v3.json').then(function(d){ceruItems[3]=(d.plugins||[]).map(function(p){p.manifestVersion=3;return p});renderDir()}).catch(function(){renderDir()});
   getJSON('baka-catalog.json').then(function(d){bakaItems=d.plugins||[];renderDir()}).catch(function(){renderDir()});
-  renderBackup();renderCeruSub();renderBakaSub();syncDirEco();renderDir();
+  renderCategoryFilters();renderMfSub();renderBackup();renderCeruSub();renderBakaSub();syncDirEco();renderDir();
+  if(location.hash==='#guide')syncViews('guide');
+  if(location.hash==='#dir')syncViews('dir');
+  if(location.hash==='#offline')syncViews('offline');
   document.getElementById('update-time').textContent='数据更新于 '+new Date().toLocaleString('zh-CN');
 });
 </script>

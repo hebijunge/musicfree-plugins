@@ -52,4 +52,6 @@ https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 ---
 
+站点分类定义：[categories.json](categories.json)（目录筛选与分类卡片自动读取）；接入说明见站点「接入说明」页签。
+
 四种生态格式互不通用，请按客户端选择对应入口。

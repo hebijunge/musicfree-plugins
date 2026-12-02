@@ -1,0 +1,49 @@
+{
+  "updatedAt": "2026-12-02",
+  "categories": [
+    {
+      "key": "common",
+      "label": "常用平台",
+      "short": "常用音乐",
+      "desc": "QQ、酷我、酷狗、咪咕、网易云、汽水、B站",
+      "subFile": "main.json",
+      "recommended": true
+    },
+    {
+      "key": "djhq",
+      "label": "DJ 高音质",
+      "short": "DJ 高音质",
+      "desc": "支持 128k 及以上音质的 DJ 与电音源",
+      "subFile": "djhq.json"
+    },
+    {
+      "key": "dj64",
+      "label": "DJ 低音质",
+      "short": "DJ 低音质",
+      "desc": "仅支持 64k / 96k 在线流的 DJ 与电音源",
+      "subFile": "dj64.json"
+    },
+    {
+      "key": "radio",
+      "label": "有声书 / 电台",
+      "short": "听书电台",
+      "desc": "有声书、FM、播客",
+      "subFile": "radio.json"
+    },
+    {
+      "key": "music",
+      "label": "其他音乐",
+      "short": "其它音乐",
+      "desc": "5sing、千千、Apple Music、华为、JOOX 等",
+      "subFile": "music.json"
+    },
+    {
+      "key": "all",
+      "label": "全部",
+      "short": "全部",
+      "desc": "全部插件",
+      "subFile": "all.json",
+      "filterOnly": true
+    }
+  ]
+}
