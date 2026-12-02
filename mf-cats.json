@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-02T10:43:27.073Z",
+  "generatedAt": "2026-12-02T11:42:40.106Z",
   "count": 56,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.31",
+      "version": "1.9.32",
       "file": "qq-source.plugin.js",
       "category": "common",
-      "topQuality": "master"
+      "topQuality": ""
     },
     {
       "name": "酷我音乐",
       "version": "1.9.28",
       "file": "kuwo-source.plugin.js",
       "category": "common",
-      "topQuality": "master"
+      "topQuality": ""
     },
     {
       "name": "酷狗音乐",
       "version": "1.9.30",
       "file": "kugou-source.plugin.js",
       "category": "common",
-      "topQuality": "flac24bit"
+      "topQuality": ""
     },
     {
       "name": "咪咕音乐",
       "version": "1.9.23",
       "file": "migu-source.plugin.js",
       "category": "common",
-      "topQuality": "flac24bit"
+      "topQuality": ""
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.33",
+      "version": "1.9.34",
       "file": "netease-source.plugin.js",
       "category": "common",
-      "topQuality": "master"
+      "topQuality": ""
     },
     {
       "name": "汽水音乐",
       "version": "1.9.27",
       "file": "qishui-source.plugin.js",
       "category": "common",
-      "topQuality": "flac"
+      "topQuality": ""
     },
     {
       "name": "B站",
@@ -56,343 +56,343 @@
       "version": "1.3.1",
       "file": "fanqie-source.plugin.js",
       "category": "radio",
-      "topQuality": "flac"
+      "topQuality": ""
     },
     {
       "name": "番茄畅听·有声书",
       "version": "1.1.0",
       "file": "fanqie-audio-source.plugin.js",
       "category": "radio",
-      "topQuality": "96k"
+      "topQuality": ""
     },
     {
       "name": "DJ多多",
       "version": "1.1.0",
       "file": "djduoduo-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "flac"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "5sing",
       "version": "1.0.2",
       "file": "5sing-source.plugin.js",
       "category": "music",
-      "topQuality": "320k"
+      "topQuality": ""
     },
     {
       "name": "千千音乐",
       "version": "1.1.0",
       "file": "qianqian-source.plugin.js",
       "category": "music",
-      "topQuality": "flac"
+      "topQuality": ""
     },
     {
       "name": "Y2002电音",
       "version": "1.1.0",
       "file": "y2002-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "flac"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "一听音乐",
       "version": "1.1.0",
       "file": "1ting-source.plugin.js",
       "category": "music",
-      "topQuality": "128k"
+      "topQuality": ""
     },
     {
       "name": "懒人听书",
       "version": "1.1.0",
       "file": "lrts-source.plugin.js",
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "博看听书",
       "version": "1.0.2",
       "file": "bokantingshu-source.plugin.js",
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "街声",
       "version": "1.1.0",
       "file": "streetvoice-source.plugin.js",
       "category": "music",
-      "topQuality": "96k"
+      "topQuality": ""
     },
     {
       "name": "火龙DJ",
       "version": "1.0.4",
       "file": "huolongdj-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "flac"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "快音",
       "version": "1.0.2",
       "file": "kuaiyin-source.plugin.js",
       "category": "music",
-      "topQuality": "128k"
+      "topQuality": ""
     },
     {
       "name": "猫耳FM",
       "version": "1.0.3",
       "file": "missevan-source.plugin.js",
       "category": "radio",
-      "topQuality": "192k"
+      "topQuality": ""
     },
     {
       "name": "DJ串烧集",
       "version": "1.0.1",
       "file": "djcsj-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "DJ秀",
       "version": "1.0.4",
       "file": "djshow.plugin.js",
-      "category": "djhq",
-      "topQuality": "flac"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "Apple Music",
       "version": "1.0.3",
       "file": "apple-music.plugin.js",
       "category": "music",
-      "topQuality": "flac"
+      "topQuality": ""
     },
     {
       "name": "华为音乐",
       "version": "1.0.3",
       "file": "hwmusic-source.plugin.js",
       "category": "music",
-      "topQuality": "flac"
+      "topQuality": ""
     },
     {
       "name": "蜻蜓FM",
       "version": "1.0.3",
       "file": "qingting-source.plugin.js",
       "category": "radio",
-      "topQuality": "128k"
+      "topQuality": ""
     },
     {
       "name": "喜马拉雅",
       "version": "1.2.2",
       "file": "ximalaya-source.plugin.js",
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "荔枝FM",
       "version": "1.0.2",
       "file": "lizhi-source.plugin.js",
       "category": "radio",
-      "topQuality": "128k"
+      "topQuality": ""
     },
     {
       "name": "网易云电台",
       "version": "1.1.3",
       "file": "neteaseradio-source.plugin.js",
       "category": "radio",
-      "topQuality": "128k"
+      "topQuality": ""
     },
     {
       "name": "CCTV听音",
       "version": "1.0.2",
       "file": "cctv-source.plugin.js",
       "category": "radio",
-      "topQuality": "128k"
+      "topQuality": ""
     },
     {
       "name": "Jamendo",
       "version": "1.0.3",
       "file": "jamendo-source.plugin.js",
       "category": "music",
-      "topQuality": "flac"
+      "topQuality": ""
     },
     {
       "name": "聚合",
       "version": "1.9.19",
       "file": "agg-source.plugin.js",
       "category": "music",
-      "topQuality": "master"
+      "topQuality": ""
     },
     {
       "name": "JOOX音乐",
       "version": "1.1.5",
       "file": "joox-source.plugin.js",
       "category": "music",
-      "topQuality": "master"
+      "topQuality": ""
     },
     {
       "name": "djuu DJ",
       "version": "1.2.0",
       "file": "djuu-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "相声评书",
       "version": "1.0.3",
       "file": "xiangsheng-pingshu-source.plugin.js",
       "category": "radio",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "皮狗DJ",
       "version": "1.2.0",
       "file": "pgdjz-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "DJKK",
       "version": "1.2.0",
       "file": "djkk-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "清风DJ",
       "version": "1.3.0",
       "file": "ddddj-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "DJ766",
       "version": "1.4.2",
       "file": "dj766-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "82DJ",
       "version": "1.2.3",
       "file": "82dj-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "QQDJ",
       "version": "1.2.2",
       "file": "qqdjs-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "36DJ",
       "version": "1.3.0",
       "file": "36dj-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "宝贝DJ",
       "version": "1.3.0",
       "file": "bibdj-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "172Mix",
       "version": "1.3.0",
       "file": "172mix-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "DJ耶耶耶",
       "version": "1.1.2",
       "file": "djyyy-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "黑色音频",
       "version": "1.2.0",
       "file": "hy57-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "好听轻音乐",
       "version": "1.2.3",
       "file": "htqyy-source.plugin.js",
       "category": "music",
-      "topQuality": "128k"
+      "topQuality": ""
     },
     {
       "name": "我是DJ",
       "version": "1.2.0",
       "file": "54dj-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "电音阁",
       "version": "1.2.0",
       "file": "dianyinge-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "SpaceDJ",
       "version": "1.1.2",
       "file": "spacedj-source.plugin.js",
       "category": "dj64",
-      "topQuality": "96k"
+      "topQuality": ""
     },
     {
       "name": "DJ6",
       "version": "1.1.0",
       "file": "dj6-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "73DJ",
       "version": "1.1.0",
       "file": "73dj-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "MixDJ",
       "version": "1.1.0",
       "file": "mixdj-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "波比DJ",
       "version": "1.1.0",
       "file": "bobidj-source.plugin.js",
       "category": "dj64",
-      "topQuality": "64k"
+      "topQuality": ""
     },
     {
       "name": "魅力DJ",
       "version": "1.0.2",
       "file": "djmei-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "128k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "DJ娱乐",
       "version": "1.3.0",
       "file": "djyule-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     },
     {
       "name": "小熊电音",
       "version": "1.0.3",
       "file": "xxedm-source.plugin.js",
-      "category": "djhq",
-      "topQuality": "320k"
+      "category": "dj64",
+      "topQuality": ""
     }
   ]
 }
