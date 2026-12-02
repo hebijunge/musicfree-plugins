@@ -46,7 +46,7 @@
     },
     {
       "name": "B站",
-      "version": "1.1.10",
+      "version": "1.1.11",
       "file": "bilibili-source.plugin.js",
       "category": "common",
       "topQuality": ""
