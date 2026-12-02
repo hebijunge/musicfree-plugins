@@ -3,18 +3,18 @@
     "plugins": [
         {
             "name": "QQ音乐",
-            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.v1.9.29.js",
-            "version": "1.9.29"
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.v1.9.30.js",
+            "version": "1.9.30"
         },
         {
             "name": "酷我音乐",
-            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.v1.9.24.js",
-            "version": "1.9.24"
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.v1.9.27.js",
+            "version": "1.9.27"
         },
         {
             "name": "酷狗音乐",
-            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kugou-source.plugin.v1.9.27.js",
-            "version": "1.9.27"
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kugou-source.plugin.v1.9.29.js",
+            "version": "1.9.29"
         },
         {
             "name": "咪咕音乐",

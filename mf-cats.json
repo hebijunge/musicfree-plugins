@@ -4,21 +4,21 @@
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.29",
+      "version": "1.9.30",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.26",
+      "version": "1.9.27",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.28",
+      "version": "1.9.29",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": ""
