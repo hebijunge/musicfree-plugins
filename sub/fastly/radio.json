@@ -4,7 +4,7 @@
         {
             "name": "番茄畅听·有声书",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-audio-source.plugin.js",
-            "version": "1.0.0"
+            "version": "1.1.0"
         },
         {
             "name": "番茄畅听",
