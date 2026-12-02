@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "B站",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "file": "bilibili.ceru.js",
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",
@@ -21,7 +21,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "2.0.5",
+      "version": "2.0.6",
       "file": "kugou.ceru.js",
       "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
       "author": "hebijunge",
@@ -68,7 +68,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "2.0.4",
+      "version": "2.0.5",
       "file": "netease.ceru.js",
       "description": "网易云音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -84,7 +84,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "2.0.4",
+      "version": "2.0.6",
       "file": "qishui.ceru.js",
       "description": "汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -99,7 +99,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.0.11",
+      "version": "2.0.12",
       "file": "qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
