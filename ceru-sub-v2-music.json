@@ -47,7 +47,7 @@
     },
     {
       "name": "Apple Music",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "apple-music.ceru.js",
       "description": "Apple Music 搜索 + 酷我兜底取链，音质 128k/320k/flac",
       "author": "hebijunge",
@@ -105,7 +105,7 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "file": "joox.ceru.js",
       "description": "支持音质：128k/320k/flac（含官方签名通道兜底）",
       "author": "hebijunge",
