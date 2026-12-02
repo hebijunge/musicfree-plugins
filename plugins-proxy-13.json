@@ -4,7 +4,7 @@
         {
             "name": "QQ音乐",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
-            "version": "1.9.32"
+            "version": "1.9.33"
         },
         {
             "name": "酷我音乐",
@@ -14,7 +14,7 @@
         {
             "name": "酷狗音乐",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
-            "version": "1.9.31"
+            "version": "1.9.32"
         },
         {
             "name": "咪咕音乐",
@@ -29,7 +29,7 @@
         {
             "name": "汽水音乐",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-            "version": "1.9.28"
+            "version": "1.9.29"
         },
         {
             "name": "B站",
