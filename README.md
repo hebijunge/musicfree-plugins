@@ -46,7 +46,7 @@ https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 ## 洛雪 LX Music
 
-五源合一脚本：[plugins/five-source-lx.plugin.v1.6.3.js](plugins/five-source-lx.plugin.v1.6.3.js)
+五源合一脚本：[plugins/lx.plugin.js](plugins/lx.plugin.js) · 订阅清单：[lx-list.json](lx-list.json)
 
 在洛雪或兼容 LX 协议的播放器中，通过「自定义源 / LX 导入」安装。
 

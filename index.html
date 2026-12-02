@@ -84,7 +84,7 @@
           <div class="step"><b>2</b><p><strong>澜音 CeruMusic</strong><br>插件管理 → 添加插件 → 粘贴链接或选本地 .js。</p></div>
           <div class="step"><b>3</b><p><strong>授予权限</strong><br>首次启用允许 network，之后在音源处切换。</p></div>
         </div>
-        <article class="lx-card plain"><div class="kicker">LX CUSTOM SOURCE / V1.6.4</div><h2>洛雪导入链接</h2><p>QQ、酷我、酷狗、网易云、咪咕。适用于支持洛雪 LX 协议的播放器，一次导入一个脚本。</p><code>https://gh.padao.fun/…/plugins/five-source-lx.plugin.v1.6.3.js</code><div class="copy-row"><button class="btn accent" data-copy="lx-url">复制导入链接</button></div></article>
+        <article class="lx-card plain"><div class="kicker">LX CUSTOM SOURCE / V1.6.4</div><h2>洛雪导入链接</h2><p>QQ、酷我、酷狗、网易云、咪咕。适用于支持洛雪 LX 协议的播放器，一次导入一个脚本。</p><code>https://gh.padao.fun/…/plugins/lx.plugin.js</code><div class="copy-row"><button class="btn accent" data-copy="lx-url">复制导入链接</button></div></article>
       </section>
 
     </section>
@@ -144,7 +144,7 @@
         <a class="offline-card" href="dl/baka-v2.zip" download><b>全部 Provider</b><span>55 个插件 · 1.83 MB</span></a>
       </div></section>
       <section class="offline-eco"><h3>洛雪 LX</h3><div class="offline-grid">
-        <a class="offline-card" href="plugins/five-source-lx.plugin.v1.6.3.js" download><b>五源合一脚本</b><span>QQ / 网易云 / 酷狗 / 酷我 / 咪咕</span></a>
+        <a class="offline-card" href="plugins/lx.plugin.js" download><b>五源合一脚本</b><span>QQ / 网易云 / 酷狗 / 酷我 / 咪咕</span></a>
       </div></section>
       <div class="offline-note">手机浏览器保存到「下载」目录后，先解压，再在 MusicFree 的「插件设置 → + → 从本地安装插件」中多选 .js 文件。</div>
     </section>
@@ -172,7 +172,7 @@ window.COPY_URLS={
   'baka-list-url':'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-list.json',
   'ceru-v2-list':'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-list.json',
   'ceru-v3-list':'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-list-v3.json',
-  'lx-url':'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/five-source-lx.plugin.v1.6.3.js'
+  'lx-url':'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lx.plugin.js'
 };
 window.Site.ready(function(){
   'use strict';
@@ -326,7 +326,7 @@ window.Site.ready(function(){
   });
   document.getElementById('dir-search').addEventListener('input',scheduleDir);
   getJSON('mf-cats.json').then(function(d){(d.plugins||[]).forEach(function(p){mfCats[fileOf(p)]=p});renderDir()}).catch(function(){});
-  getJSON('plugins.json').then(function(d){mfItems=(d.plugins||mfItems).filter(function(p){return fileOf(p).indexOf('five-source-lx')<0});renderDir()}).catch(function(){renderDir()});
+  getJSON('plugins.json').then(function(d){mfItems=(d.plugins||mfItems).filter(function(p){return fileOf(p).indexOf('lx.plugin')<0});renderDir()}).catch(function(){renderDir()});
   getJSON('ceru-list.json').then(function(d){ceruItems[2]=d.plugins||[];renderDir()}).catch(function(){renderDir()});
   getJSON('ceru-list-v3.json').then(function(d){ceruItems[3]=(d.plugins||[]).map(function(p){p.manifestVersion=3;return p});renderDir()}).catch(function(){renderDir()});
   getJSON('baka-catalog.json').then(function(d){bakaItems=d.plugins||[];renderDir()}).catch(function(){renderDir()});

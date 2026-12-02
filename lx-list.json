@@ -1,0 +1,12 @@
+{
+  "name": "洛雪 LX 自定义源",
+  "plugins": [
+    {
+      "name": "五源合一",
+      "author": "研发1号",
+      "version": "1.6.4",
+      "description": "QQ音乐 / 网易云 / 酷狗 / 酷我 / 咪咕 五源合一的洛雪 LX 自定义源",
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lx.plugin.js"
+    }
+  ]
+}
