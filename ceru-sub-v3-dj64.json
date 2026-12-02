@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "172Mix",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/172mix.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -25,7 +25,7 @@
     },
     {
       "name": "36DJ",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/36dj.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -46,7 +46,7 @@
     },
     {
       "name": "我是DJ",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/54dj.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -67,7 +67,7 @@
     },
     {
       "name": "73DJ",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/73dj.ceru.js",
       "description": "73DJ",
       "author": "hebijunge",
@@ -82,7 +82,7 @@
     },
     {
       "name": "波比DJ",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/bobidj.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -103,7 +103,7 @@
     },
     {
       "name": "电音阁",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/dianyinge.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -124,7 +124,7 @@
     },
     {
       "name": "DJ6",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "file": "v3/dj6.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -145,7 +145,7 @@
     },
     {
       "name": "DJKK",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/djkk.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -166,7 +166,7 @@
     },
     {
       "name": "DJ秀",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "v3/djshow.ceru.js",
       "description": "DJ秀 原生澜音 provider",
       "author": "hebijunge",
@@ -175,17 +175,11 @@
       "qualities": [],
       "topQuality": "",
       "manifestVersion": 3,
-      "homeSections": [
-        {
-          "id": "ceru.djshow.charts",
-          "title": "DJ秀榜单",
-          "kind": "charts"
-        }
-      ]
+      "homeSections": []
     },
     {
       "name": "djuu DJ",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "file": "v3/djuu.ceru.js",
       "description": "djuu DJ 音源（搜索 / 取链 / 榜单 / 歌单，64k m4a）",
       "author": "hebijunge",
@@ -201,12 +195,17 @@
           "id": "djuu-charts",
           "title": "djuu DJ榜单",
           "kind": "charts"
+        },
+        {
+          "id": "ceru.djdjuu.playlists",
+          "title": "djuu DJ歌单",
+          "kind": "playlists"
         }
       ]
     },
     {
       "name": "DJ耶耶耶",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/djyyy.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -227,7 +226,7 @@
     },
     {
       "name": "黑色音频",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/hy57.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -248,7 +247,7 @@
     },
     {
       "name": "皮狗DJ",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/pgdjz.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -269,7 +268,7 @@
     },
     {
       "name": "SpaceDJ",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/spacedj.ceru.js",
       "description": "支持音质：96k",
       "author": "hebijunge",
@@ -290,7 +289,7 @@
     },
     {
       "name": "小熊电音",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/xxedm.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",

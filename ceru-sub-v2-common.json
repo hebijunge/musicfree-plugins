@@ -21,7 +21,7 @@
         },
         {
             "name": "酷狗音乐",
-            "version": "2.0.8",
+            "version": "2.0.9",
             "file": "kugou.ceru.js",
             "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
             "author": "hebijunge",

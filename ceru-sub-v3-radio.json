@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "博看听书",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/bokantingshu.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -19,7 +19,7 @@
     },
     {
       "name": "CCTV听音",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/cctv.ceru.js",
       "description": "央视听音，AAC over HLS，音质 128k/64k",
       "author": "hebijunge",
@@ -41,7 +41,7 @@
     },
     {
       "name": "番茄畅听",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "v3/fanqie.ceru.js",
       "description": "番茄畅听 原生澜音 provider",
       "author": "hebijunge",
@@ -56,7 +56,7 @@
     },
     {
       "name": "荔枝FM",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/lizhi.ceru.js",
       "description": "支持音质：64k/128k",
       "author": "hebijunge",
@@ -72,7 +72,7 @@
     },
     {
       "name": "懒人听书",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "v3/lrts.ceru.js",
       "description": "懒人听书 原生澜音 provider",
       "author": "hebijunge",
@@ -83,11 +83,22 @@
       ],
       "topQuality": "64k",
       "manifestVersion": 3,
-      "homeSections": []
+      "homeSections": [
+        {
+          "id": "ceru.lrts.charts",
+          "title": "懒人听书榜单",
+          "kind": "charts"
+        },
+        {
+          "id": "ceru.lrts.playlists",
+          "title": "懒人听书歌单",
+          "kind": "playlists"
+        }
+      ]
     },
     {
       "name": "猫耳FM",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/missevan.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -102,7 +113,7 @@
     },
     {
       "name": "网易电台",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/neteaseradio.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -117,7 +128,7 @@
     },
     {
       "name": "蜻蜓FM",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/qingting.ceru.js",
       "description": "支持音质：128k/64k/24k",
       "author": "hebijunge",

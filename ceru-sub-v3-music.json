@@ -1,10 +1,10 @@
 {
-  "desc": "music · 12 个澜音插件",
-  "count": 12,
+  "desc": "music · 13 个澜音插件",
+  "count": 13,
   "plugins": [
     {
       "name": "一听音乐",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/1ting.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -19,7 +19,7 @@
     },
     {
       "name": "5sing",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/5sing.ceru.js",
       "description": "支持音质：128k/192k/320k",
       "author": "hebijunge",
@@ -36,7 +36,7 @@
     },
     {
       "name": "聚合源",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "v3/agg.ceru.js",
       "description": "聚合源 原生澜音 provider",
       "author": "hebijunge",
@@ -53,7 +53,7 @@
     },
     {
       "name": "Apple Music",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/apple-music.ceru.js",
       "description": "Apple Music 搜索 + 酷我兜底取链，音质 128k/320k/flac",
       "author": "hebijunge",
@@ -69,8 +69,27 @@
       "homeSections": []
     },
     {
+      "name": "B站",
+      "version": "1.0.4",
+      "file": "v3/bilibili.ceru.js",
+      "description": "B站 原生澜音 provider",
+      "author": "hebijunge",
+      "id": "ceru.bilibili",
+      "category": "music",
+      "qualities": [
+        "64k",
+        "96k",
+        "192k",
+        "hires",
+        "dolby"
+      ],
+      "topQuality": "192k",
+      "manifestVersion": 3,
+      "homeSections": []
+    },
+    {
       "name": "好听轻音乐",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/htqyy.ceru.js",
       "description": "支持音质：64k",
       "author": "hebijunge",
@@ -91,7 +110,7 @@
     },
     {
       "name": "华为音乐",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/hwmusic.ceru.js",
       "description": "支持音质：128k/320k/flac",
       "author": "hebijunge",
@@ -108,7 +127,7 @@
     },
     {
       "name": "Jamendo",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "file": "v3/jamendo.ceru.js",
       "description": "Jamendo 原生澜音 provider",
       "author": "hebijunge",
@@ -121,11 +140,22 @@
       ],
       "topQuality": "flac",
       "manifestVersion": 3,
-      "homeSections": []
+      "homeSections": [
+        {
+          "id": "jamendo-charts",
+          "title": "Jamendo 榜单",
+          "kind": "charts"
+        },
+        {
+          "id": "jamendo-playlists",
+          "title": "Jamendo 歌单",
+          "kind": "playlists"
+        }
+      ]
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "file": "v3/joox.ceru.js",
       "description": "支持音质：128k/320k/flac",
       "author": "hebijunge",
@@ -142,7 +172,7 @@
     },
     {
       "name": "快音",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/kuaiyin.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -163,7 +193,7 @@
     },
     {
       "name": "千千音乐",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "v3/qianqian.ceru.js",
       "description": "支持音质：128k/320k/flac",
       "author": "hebijunge",
@@ -180,7 +210,7 @@
     },
     {
       "name": "街声",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file": "v3/streetvoice.ceru.js",
       "description": "街声独立音乐，96k HLS 单档",
       "author": "hebijunge",
@@ -201,7 +231,7 @@
     },
     {
       "name": "相声评书",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "v3/xiangsheng-pingshu.ceru.js",
       "description": "相声评书 原生澜音 provider",
       "author": "hebijunge",

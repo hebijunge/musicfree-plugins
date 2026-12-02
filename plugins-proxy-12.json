@@ -14,7 +14,7 @@
         {
             "name": "酷狗音乐",
             "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kugou-source.plugin.js",
-            "version": "1.9.29"
+            "version": "1.9.30"
         },
         {
             "name": "咪咕音乐",
