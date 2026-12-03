@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T01:01:13.199Z",
+  "generatedAt": "2026-12-03T01:21:26.580Z",
   "count": 56,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.35",
+      "version": "1.9.36",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -25,14 +25,14 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.23",
+      "version": "1.9.25",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.37",
+      "version": "1.9.38",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": ""
