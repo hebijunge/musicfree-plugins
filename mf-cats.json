@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:27:01.321Z",
+  "generatedAt": "2026-12-03T13:56:01.566Z",
   "count": 56,
   "plugins": [
     {
@@ -18,14 +18,14 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.40",
+      "version": "1.9.41",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.28",
+      "version": "1.9.29",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.40",
+      "version": "1.9.41",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": ""
