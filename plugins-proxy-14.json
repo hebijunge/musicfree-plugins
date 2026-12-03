@@ -44,7 +44,7 @@
         {
             "name": "番茄畅听·有声书",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/fanqie-audio-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.1.1"
         },
         {
             "name": "DJ多多",
@@ -84,7 +84,7 @@
         {
             "name": "街声",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/streetvoice-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.1.1"
         },
         {
             "name": "火龙DJ",
@@ -99,7 +99,7 @@
         {
             "name": "猫耳FM",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/missevan-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         },
         {
             "name": "DJ串烧集",
@@ -109,7 +109,7 @@
         {
             "name": "DJ秀",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/djshow.plugin.js",
-            "version": "1.0.4"
+            "version": "1.0.5"
         },
         {
             "name": "Apple Music",
@@ -134,7 +134,7 @@
         {
             "name": "荔枝FM",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/lizhi-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.0.3"
         },
         {
             "name": "网易云电台",
@@ -144,7 +144,7 @@
         {
             "name": "CCTV听音",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/cctv-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.0.4"
         },
         {
             "name": "Jamendo",
@@ -159,12 +159,12 @@
         {
             "name": "JOOX音乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/joox-source.plugin.js",
-            "version": "1.1.5"
+            "version": "1.1.6"
         },
         {
             "name": "djuu DJ",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/djuu-source.plugin.js",
-            "version": "1.2.0"
+            "version": "1.2.1"
         },
         {
             "name": "相声评书",
@@ -194,7 +194,7 @@
         {
             "name": "82DJ",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/82dj-source.plugin.js",
-            "version": "1.2.3"
+            "version": "1.2.4"
         },
         {
             "name": "QQDJ",
@@ -209,12 +209,12 @@
         {
             "name": "宝贝DJ",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/bibdj-source.plugin.js",
-            "version": "1.3.0"
+            "version": "1.3.1"
         },
         {
             "name": "172Mix",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/172mix-source.plugin.js",
-            "version": "1.3.0"
+            "version": "1.3.1"
         },
         {
             "name": "DJ耶耶耶",
@@ -259,22 +259,22 @@
         {
             "name": "MixDJ",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/mixdj-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.1.1"
         },
         {
             "name": "波比DJ",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/bobidj-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.1.1"
         },
         {
             "name": "魅力DJ",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/djmei-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.0.4"
         },
         {
             "name": "DJ娱乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/djyule-source.plugin.js",
-            "version": "1.3.0"
+            "version": "1.3.1"
         },
         {
             "name": "小熊电音",

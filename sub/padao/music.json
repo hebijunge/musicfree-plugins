@@ -19,7 +19,7 @@
         {
             "name": "街声",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/streetvoice-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.1.1"
         },
         {
             "name": "快音",
@@ -49,7 +49,7 @@
         {
             "name": "JOOX音乐",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/joox-source.plugin.js",
-            "version": "1.1.5"
+            "version": "1.1.6"
         },
         {
             "name": "好听轻音乐",

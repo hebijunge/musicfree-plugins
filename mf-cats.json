@@ -60,7 +60,7 @@
     },
     {
       "name": "番茄畅听·有声书",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "fanqie-audio-source.plugin.js",
       "category": "radio",
       "topQuality": ""
@@ -116,7 +116,7 @@
     },
     {
       "name": "街声",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "streetvoice-source.plugin.js",
       "category": "music",
       "topQuality": ""
@@ -137,7 +137,7 @@
     },
     {
       "name": "猫耳FM",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "missevan-source.plugin.js",
       "category": "radio",
       "topQuality": ""
@@ -151,7 +151,7 @@
     },
     {
       "name": "DJ秀",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "djshow.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -186,7 +186,7 @@
     },
     {
       "name": "荔枝FM",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "lizhi-source.plugin.js",
       "category": "radio",
       "topQuality": ""
@@ -200,7 +200,7 @@
     },
     {
       "name": "CCTV听音",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "file": "cctv-source.plugin.js",
       "category": "radio",
       "topQuality": ""
@@ -221,14 +221,14 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "file": "joox-source.plugin.js",
       "category": "music",
       "topQuality": ""
     },
     {
       "name": "djuu DJ",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "file": "djuu-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -270,7 +270,7 @@
     },
     {
       "name": "82DJ",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "file": "82dj-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -291,14 +291,14 @@
     },
     {
       "name": "宝贝DJ",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "file": "bibdj-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
     },
     {
       "name": "172Mix",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "file": "172mix-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -361,28 +361,28 @@
     },
     {
       "name": "MixDJ",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "mixdj-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
     },
     {
       "name": "波比DJ",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "bobidj-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
     },
     {
       "name": "魅力DJ",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "file": "djmei-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
     },
     {
       "name": "DJ娱乐",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "file": "djyule-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
