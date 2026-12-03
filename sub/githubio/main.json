@@ -34,7 +34,7 @@
         {
             "name": "B站",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/bilibili-source.plugin.js",
-            "version": "1.1.11"
+            "version": "1.1.12"
         }
     ]
 }
