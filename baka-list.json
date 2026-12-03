@@ -249,7 +249,7 @@
       "id": "org.hebijunge.kugou",
       "name": "酷狗音乐",
       "author": "hebijunge",
-      "version": "1.3.10",
+      "version": "1.3.11",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kugou.js"
     },
     {
@@ -333,7 +333,7 @@
       "id": "org.hebijunge.qishui",
       "name": "汽水音乐",
       "author": "hebijunge",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qishui.js"
     },
     {

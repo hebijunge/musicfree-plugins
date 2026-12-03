@@ -14,7 +14,7 @@
         {
             "name": "酷狗音乐",
             "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
-            "version": "1.9.36"
+            "version": "1.9.37"
         },
         {
             "name": "咪咕音乐",
@@ -29,7 +29,7 @@
         {
             "name": "汽水音乐",
             "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-            "version": "1.9.36"
+            "version": "1.9.37"
         },
         {
             "name": "B站",

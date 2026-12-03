@@ -18,7 +18,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.36",
+      "version": "1.9.37",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.36",
+      "version": "1.9.37",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": ""
