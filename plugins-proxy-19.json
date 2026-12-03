@@ -9,7 +9,7 @@
         {
             "name": "酷我音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kuwo-source.plugin.js",
-            "version": "1.9.28"
+            "version": "1.9.30"
         },
         {
             "name": "酷狗音乐",
