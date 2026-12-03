@@ -32,14 +32,14 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.40",
+      "version": "1.9.41",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.37",
+      "version": "1.9.38",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": ""

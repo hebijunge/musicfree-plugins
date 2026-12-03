@@ -24,12 +24,12 @@
         {
             "name": "网易云音乐",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
-            "version": "1.9.40"
+            "version": "1.9.41"
         },
         {
             "name": "汽水音乐",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-            "version": "1.9.37"
+            "version": "1.9.38"
         },
         {
             "name": "B站",
