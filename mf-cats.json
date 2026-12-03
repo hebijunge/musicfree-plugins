@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T03:28:58.386Z",
+  "generatedAt": "2026-12-03T13:27:01.321Z",
   "count": 56,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.39",
+      "version": "1.9.40",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -18,14 +18,14 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.39",
+      "version": "1.9.40",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.27",
+      "version": "1.9.28",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.39",
+      "version": "1.9.40",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": ""

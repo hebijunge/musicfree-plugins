@@ -4,7 +4,7 @@
         {
             "name": "QQ音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qq-source.plugin.js",
-            "version": "1.9.39"
+            "version": "1.9.40"
         },
         {
             "name": "酷我音乐",
@@ -14,12 +14,12 @@
         {
             "name": "酷狗音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kugou-source.plugin.js",
-            "version": "1.9.39"
+            "version": "1.9.40"
         },
         {
             "name": "咪咕音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/migu-source.plugin.js",
-            "version": "1.9.27"
+            "version": "1.9.28"
         },
         {
             "name": "网易云音乐",
@@ -29,7 +29,7 @@
         {
             "name": "汽水音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qishui-source.plugin.js",
-            "version": "1.9.39"
+            "version": "1.9.40"
         },
         {
             "name": "B站",
