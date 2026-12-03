@@ -39,7 +39,7 @@
         {
             "name": "番茄畅听",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-source.plugin.js",
-            "version": "1.3.1"
+            "version": "1.3.2"
         },
         {
             "name": "番茄畅听·有声书",
@@ -94,7 +94,7 @@
         {
             "name": "快音",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuaiyin-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.0.3"
         },
         {
             "name": "猫耳FM",
@@ -119,17 +119,17 @@
         {
             "name": "华为音乐",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/hwmusic-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         },
         {
             "name": "蜻蜓FM",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qingting-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         },
         {
             "name": "喜马拉雅",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ximalaya-source.plugin.js",
-            "version": "1.2.2"
+            "version": "1.2.3"
         },
         {
             "name": "荔枝FM",
@@ -139,7 +139,7 @@
         {
             "name": "网易云电台",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/neteaseradio-source.plugin.js",
-            "version": "1.1.3"
+            "version": "1.1.5"
         },
         {
             "name": "CCTV听音",
@@ -149,12 +149,12 @@
         {
             "name": "Jamendo",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/jamendo-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         },
         {
             "name": "聚合",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/agg-source.plugin.js",
-            "version": "1.9.19"
+            "version": "1.9.21"
         },
         {
             "name": "JOOX音乐",
@@ -189,7 +189,7 @@
         {
             "name": "DJ766",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/dj766-source.plugin.js",
-            "version": "1.4.2"
+            "version": "1.4.3"
         },
         {
             "name": "82DJ",
@@ -199,7 +199,7 @@
         {
             "name": "QQDJ",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qqdjs-source.plugin.js",
-            "version": "1.2.2"
+            "version": "1.2.3"
         },
         {
             "name": "36DJ",
@@ -279,7 +279,7 @@
         {
             "name": "小熊电音",
             "url": "https://git.yylx.win/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xxedm-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         }
     ]
 }

@@ -24,7 +24,7 @@
         {
             "name": "快音",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuaiyin-source.plugin.js",
-            "version": "1.0.2"
+            "version": "1.0.3"
         },
         {
             "name": "Apple Music",
@@ -34,17 +34,17 @@
         {
             "name": "华为音乐",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/hwmusic-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         },
         {
             "name": "Jamendo",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/jamendo-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         },
         {
             "name": "聚合",
             "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/agg-source.plugin.js",
-            "version": "1.9.19"
+            "version": "1.9.21"
         },
         {
             "name": "JOOX音乐",

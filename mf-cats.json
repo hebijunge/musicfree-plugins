@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:56:01.566Z",
+  "generatedAt": "2026-12-03T19:10:38.152Z",
   "count": 56,
   "plugins": [
     {
@@ -53,7 +53,7 @@
     },
     {
       "name": "番茄畅听",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "file": "fanqie-source.plugin.js",
       "category": "radio",
       "topQuality": ""
@@ -130,7 +130,7 @@
     },
     {
       "name": "快音",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "kuaiyin-source.plugin.js",
       "category": "music",
       "topQuality": ""
@@ -165,21 +165,21 @@
     },
     {
       "name": "华为音乐",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "hwmusic-source.plugin.js",
       "category": "music",
       "topQuality": ""
     },
     {
       "name": "蜻蜓FM",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "qingting-source.plugin.js",
       "category": "radio",
       "topQuality": ""
     },
     {
       "name": "喜马拉雅",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "file": "ximalaya-source.plugin.js",
       "category": "radio",
       "topQuality": ""
@@ -193,7 +193,7 @@
     },
     {
       "name": "网易云电台",
-      "version": "1.1.3",
+      "version": "1.1.5",
       "file": "neteaseradio-source.plugin.js",
       "category": "radio",
       "topQuality": ""
@@ -207,14 +207,14 @@
     },
     {
       "name": "Jamendo",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "jamendo-source.plugin.js",
       "category": "music",
       "topQuality": ""
     },
     {
       "name": "聚合",
-      "version": "1.9.19",
+      "version": "1.9.21",
       "file": "agg-source.plugin.js",
       "category": "music",
       "topQuality": ""
@@ -263,7 +263,7 @@
     },
     {
       "name": "DJ766",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "file": "dj766-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -277,7 +277,7 @@
     },
     {
       "name": "QQDJ",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "file": "qqdjs-source.plugin.js",
       "category": "dj64",
       "topQuality": ""
@@ -389,7 +389,7 @@
     },
     {
       "name": "小熊电音",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "xxedm-source.plugin.js",
       "category": "dj64",
       "topQuality": ""

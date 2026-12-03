@@ -34,7 +34,7 @@
         {
             "name": "DJ766",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/dj766-source.plugin.js",
-            "version": "1.4.2"
+            "version": "1.4.3"
         },
         {
             "name": "82DJ",
@@ -44,7 +44,7 @@
         {
             "name": "QQDJ",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qqdjs-source.plugin.js",
-            "version": "1.2.2"
+            "version": "1.2.3"
         },
         {
             "name": "宝贝DJ",
@@ -64,7 +64,7 @@
         {
             "name": "小熊电音",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/xxedm-source.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         }
     ]
 }
