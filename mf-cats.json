@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T01:29:26.910Z",
+  "generatedAt": "2026-12-03T01:37:39.305Z",
   "count": 56,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.36",
+      "version": "1.9.37",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": ""
