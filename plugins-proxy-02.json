@@ -9,12 +9,12 @@
         {
             "name": "酷我音乐",
             "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
-            "version": "1.9.32"
+            "version": "1.9.33"
         },
         {
             "name": "酷狗音乐",
             "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
-            "version": "1.9.34"
+            "version": "1.9.35"
         },
         {
             "name": "咪咕音乐",
