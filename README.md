@@ -1,6 +1,6 @@
-# MusicFree 插件订阅站
+# MusicFree 音源插件订阅站
 
-面向 **MusicFree、澜音 CeruMusic、Baka V2、洛雪 LX Music** 的插件分发站。
+面向 **MusicFree、澜音 CeruMusic、Baka V2、洛雪 LX Music** 的音源插件分发站。
 
 | 生态 | 数量 | 说明 |
 | --- | ---: | --- |
