@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:50:17.504Z",
+  "generatedAt": "2026-12-03T03:12:24.508Z",
   "count": 56,
   "plugins": [
     {
@@ -39,14 +39,14 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.32",
+      "version": "1.9.34",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "B站",
-      "version": "1.1.12",
+      "version": "1.1.13",
       "file": "bilibili-source.plugin.js",
       "category": "common",
       "topQuality": ""
