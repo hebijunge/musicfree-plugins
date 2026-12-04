@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:32:56.038Z",
+  "generatedAt": "2026-12-04T09:35:01.877Z",
   "count": 56,
   "plugins": [
     {
@@ -11,14 +11,14 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.36",
+      "version": "1.9.37",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.41",
+      "version": "1.9.42",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -81,7 +81,7 @@
     },
     {
       "name": "千千音乐",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "qianqian-source.plugin.js",
       "category": "music",
       "topQuality": ""

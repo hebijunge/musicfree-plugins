@@ -9,12 +9,12 @@
     {
       "name": "酷我音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.js",
-      "version": "1.9.36"
+      "version": "1.9.37"
     },
     {
       "name": "酷狗音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kugou-source.plugin.js",
-      "version": "1.9.41"
+      "version": "1.9.42"
     },
     {
       "name": "咪咕音乐",
@@ -59,7 +59,7 @@
     {
       "name": "千千音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qianqian-source.plugin.js",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "Y2002电音",
