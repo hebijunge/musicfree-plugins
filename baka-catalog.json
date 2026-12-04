@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:57:47.936Z",
+  "generatedAt": "2026-12-04T00:47:35.365Z",
   "count": 56,
   "plugins": [
     {
@@ -1044,6 +1044,7 @@
         "media.video",
         "lyrics.get",
         "comments.list",
+        "recognition.identify",
         "links.resolve",
         "links.share"
       ],
@@ -1264,7 +1265,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "file": "netease.js",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/netease.js",
       "id": "org.hebijunge.netease",
