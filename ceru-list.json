@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:06:32.221Z",
+  "generatedAt": "2026-12-04T06:14:50.465Z",
   "count": 55,
   "plugins": [
     {
@@ -488,7 +488,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "2.0.7",
+      "version": "2.0.8",
       "file": "kuwo.ceru.js",
       "description": "酷我音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
