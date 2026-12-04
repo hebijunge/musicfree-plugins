@@ -3,37 +3,37 @@
     "plugins": [
         {
             "name": "QQ音乐",
-            "url": "https://hebijunge.github.io/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
             "version": "1.9.41"
         },
         {
             "name": "酷我音乐",
-            "url": "https://hebijunge.github.io/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
             "version": "1.9.35"
         },
         {
             "name": "酷狗音乐",
-            "url": "https://hebijunge.github.io/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
             "version": "1.9.41"
         },
         {
             "name": "咪咕音乐",
-            "url": "https://hebijunge.github.io/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
             "version": "1.9.29"
         },
         {
             "name": "网易云音乐",
-            "url": "https://hebijunge.github.io/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
             "version": "1.9.43"
         },
         {
             "name": "汽水音乐",
-            "url": "https://hebijunge.github.io/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
             "version": "1.9.41"
         },
         {
             "name": "B站",
-            "url": "https://hebijunge.github.io/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
             "version": "1.1.13"
         }
     ]
