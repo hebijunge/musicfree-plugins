@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:57:47.936Z",
+  "generatedAt": "2026-12-04T02:07:55.354Z",
   "manifestVersion": 3,
   "count": 55,
   "plugins": [
@@ -699,7 +699,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "2.1.8",
+      "version": "2.1.9",
       "file": "v3/kugou.ceru.js",
       "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
       "author": "hebijunge",
