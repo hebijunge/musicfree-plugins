@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:14:50.465Z",
+  "generatedAt": "2026-12-04T07:01:22.970Z",
   "count": 55,
   "plugins": [
     {
@@ -659,7 +659,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.0.16",
+      "version": "2.0.17",
       "file": "qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
