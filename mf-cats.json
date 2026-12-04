@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:23:32.042Z",
+  "generatedAt": "2026-12-04T06:30:36.332Z",
   "count": 56,
   "plugins": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.35",
+      "version": "1.9.36",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": ""
