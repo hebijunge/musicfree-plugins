@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:21:56.545Z",
+  "generatedAt": "2026-12-05T14:30:11.097Z",
   "count": 56,
   "plugins": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.48",
+      "version": "1.9.49",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
