@@ -4,37 +4,37 @@
         {
             "name": "QQ音乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.js",
-            "version": "1.9.45"
+            "version": "1.9.46"
         },
         {
             "name": "酷我音乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.js",
-            "version": "1.9.38"
+            "version": "1.9.39"
         },
         {
             "name": "酷狗音乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kugou-source.plugin.js",
-            "version": "1.9.45"
+            "version": "1.9.46"
         },
         {
             "name": "咪咕音乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/migu-source.plugin.js",
-            "version": "1.9.35"
+            "version": "1.9.36"
         },
         {
             "name": "网易云音乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/netease-source.plugin.js",
-            "version": "1.9.47"
+            "version": "1.9.50"
         },
         {
             "name": "汽水音乐",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qishui-source.plugin.js",
-            "version": "1.9.44"
+            "version": "1.9.48"
         },
         {
             "name": "B站",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/bilibili-source.plugin.js",
-            "version": "1.1.14"
+            "version": "1.1.15"
         }
     ]
 }
