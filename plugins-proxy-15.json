@@ -19,12 +19,12 @@
     {
       "name": "咪咕音乐",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
-      "version": "1.9.35"
+      "version": "1.9.36"
     },
     {
       "name": "网易云音乐",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
-      "version": "1.9.48"
+      "version": "1.9.49"
     },
     {
       "name": "汽水音乐",
@@ -34,7 +34,7 @@
     {
       "name": "B站",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
-      "version": "1.1.14"
+      "version": "1.1.15"
     },
     {
       "name": "番茄畅听",
@@ -44,7 +44,7 @@
     {
       "name": "番茄畅听·有声书",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "name": "DJ多多",
@@ -59,7 +59,7 @@
     {
       "name": "千千音乐",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qianqian-source.plugin.js",
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "name": "Y2002电音",
@@ -94,7 +94,7 @@
     {
       "name": "快音",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuaiyin-source.plugin.js",
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "name": "猫耳FM",
@@ -109,7 +109,7 @@
     {
       "name": "DJ秀",
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djshow.plugin.js",
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     {
       "name": "Apple Music",
