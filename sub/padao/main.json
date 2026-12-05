@@ -3,37 +3,37 @@
     "plugins": [
         {
             "name": "QQ音乐",
-            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
             "version": "1.9.46"
         },
         {
             "name": "酷我音乐",
-            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
             "version": "1.9.39"
         },
         {
             "name": "酷狗音乐",
-            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
-            "version": "1.9.46"
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
+            "version": "1.9.47"
         },
         {
             "name": "咪咕音乐",
-            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
             "version": "1.9.36"
         },
         {
             "name": "网易云音乐",
-            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
-            "version": "1.9.50"
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
+            "version": "1.9.51"
         },
         {
             "name": "汽水音乐",
-            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
             "version": "1.9.49"
         },
         {
             "name": "B站",
-            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
+            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
             "version": "1.1.15"
         }
     ]
