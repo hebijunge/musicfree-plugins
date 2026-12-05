@@ -90,7 +90,7 @@
     },
     {
       "name": "Jamendo",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "jamendo.ceru.js",
       "description": "Jamendo 原生澜音 provider",
       "author": "hebijunge",

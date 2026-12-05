@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:51:44.188Z",
+  "generatedAt": "2026-12-05T12:24:00.782Z",
   "count": 55,
   "plugins": [
     {
@@ -84,7 +84,7 @@
     },
     {
       "name": "82DJ舞曲网",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "82dj.ceru.js",
       "description": "支持音质：64k/320k",
       "author": "hebijunge",
@@ -253,7 +253,7 @@
     },
     {
       "name": "DJ串烧集",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "djcsj.ceru.js",
       "description": "支持音质：64k/320k",
       "author": "hebijunge",
@@ -320,7 +320,7 @@
     },
     {
       "name": "djuu DJ",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "file": "djuu.ceru.js",
       "description": "djuu DJ 音源（搜索 / 取链 / 榜单 / 歌单，64k m4a）",
       "author": "hebijunge",
@@ -429,7 +429,7 @@
     },
     {
       "name": "Jamendo",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "jamendo.ceru.js",
       "description": "Jamendo 原生澜音 provider",
       "author": "hebijunge",

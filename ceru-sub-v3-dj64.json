@@ -179,7 +179,7 @@
     },
     {
       "name": "djuu DJ",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "file": "v3/djuu.ceru.js",
       "description": "djuu DJ 音源（搜索 / 取链 / 榜单 / 歌单，64k m4a）",
       "author": "hebijunge",

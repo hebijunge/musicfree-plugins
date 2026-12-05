@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "82DJ舞曲网",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "82dj.ceru.js",
       "description": "支持音质：64k/320k",
       "author": "hebijunge",
@@ -60,7 +60,7 @@
     },
     {
       "name": "DJ串烧集",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "djcsj.ceru.js",
       "description": "支持音质：64k/320k",
       "author": "hebijunge",
