@@ -1088,7 +1088,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.3.14",
+      "version": "1.3.15",
       "file": "kugou.js",
       "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kugou.js",
       "id": "org.hebijunge.kugou",
@@ -1135,7 +1135,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.3.10",
+      "version": "1.3.11",
       "file": "kuwo.js",
       "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuwo.js",
       "id": "org.hebijunge.kuwo",
@@ -1533,7 +1533,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "1.7.10",
+      "version": "1.7.11",
       "file": "qq.js",
       "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js",
       "id": "org.hebijunge.qq",
