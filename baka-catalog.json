@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:12:29.535Z",
+  "generatedAt": "2026-12-05T02:10:07.483Z",
   "count": 56,
   "plugins": [
     {
@@ -1265,7 +1265,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "file": "netease.js",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/netease.js",
       "id": "org.hebijunge.netease",
