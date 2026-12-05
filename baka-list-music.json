@@ -5,77 +5,77 @@
       "name": "一听音乐",
       "author": "hebijunge",
       "version": "1.0.3",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/1ting.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/1ting.js"
     },
     {
       "id": "org.hebijunge.x5sing",
       "name": "5sing",
       "author": "hebijunge",
       "version": "1.0.3",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/5sing.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/5sing.js"
     },
     {
       "id": "org.hebijunge.agg",
       "name": "聚合源",
       "author": "hebijunge",
       "version": "1.1.6",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/agg.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/agg.js"
     },
     {
       "id": "org.hebijunge.apple-music",
       "name": "Apple Music",
       "author": "hebijunge",
       "version": "1.3.2",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/apple-music.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/apple-music.js"
     },
     {
       "id": "org.hebijunge.htqyy",
       "name": "好听轻音乐",
       "author": "hebijunge",
       "version": "1.0.3",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/htqyy.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/htqyy.js"
     },
     {
       "id": "org.hebijunge.hwmusic",
       "name": "华为音乐",
       "author": "hebijunge",
       "version": "1.0.1",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/hwmusic.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/hwmusic.js"
     },
     {
       "id": "org.hebijunge.jamendo",
       "name": "Jamendo",
       "author": "hebijunge",
       "version": "1.0.2",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/jamendo.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/jamendo.js"
     },
     {
       "id": "org.hebijunge.joox",
       "name": "JOOX音乐",
       "author": "hebijunge",
       "version": "1.2.0",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/joox.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/joox.js"
     },
     {
       "id": "org.hebijunge.kuaiyin",
       "name": "快音",
       "author": "hebijunge",
       "version": "1.0.2",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuaiyin.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/kuaiyin.js"
     },
     {
       "id": "org.hebijunge.qianqian",
       "name": "千千音乐",
       "author": "hebijunge",
       "version": "1.0.1",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qianqian.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qianqian.js"
     },
     {
       "id": "org.hebijunge.streetvoice",
       "name": "街声",
       "author": "hebijunge",
       "version": "1.0.3",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/streetvoice.js"
+      "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/streetvoice.js"
     }
   ]
 }

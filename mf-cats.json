@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:35:01.877Z",
+  "generatedAt": "2026-12-05T04:31:48.691Z",
   "count": 56,
   "plugins": [
     {
@@ -11,28 +11,28 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.37",
+      "version": "1.9.38",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.44",
+      "version": "1.9.45",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.34",
+      "version": "1.9.35",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": ""
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.46",
+      "version": "1.9.47",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": ""
@@ -46,7 +46,7 @@
     },
     {
       "name": "B站",
-      "version": "1.1.13",
+      "version": "1.1.14",
       "file": "bilibili-source.plugin.js",
       "category": "common",
       "topQuality": ""
