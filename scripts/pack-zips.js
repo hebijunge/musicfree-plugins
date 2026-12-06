@@ -31,6 +31,7 @@ const MF_CATS = [
   ["dj64", "mf-dj64"],
   ["radio", "mf-radio"],
   ["music", "mf-music"],
+  ["selfhosted", "mf-selfhosted"],
   ["dj", "mf-dj"],
   ["all", "mf-all"],
 ];

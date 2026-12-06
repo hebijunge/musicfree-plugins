@@ -1,0 +1,10 @@
+{
+    "desc": "自建音乐库 · Subsonic 兼容服务：Navidrome / Airsonic / Gonic",
+    "plugins": [
+        {
+            "name": "自建音乐库（Subsonic）",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/subsonic-source.plugin.js",
+            "version": "1.0.0"
+        }
+    ]
+}

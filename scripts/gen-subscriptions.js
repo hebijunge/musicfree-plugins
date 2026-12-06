@@ -73,6 +73,11 @@ const CATS = {
         desc: "5sing、千千、Apple Music、华为、JOOX 等",
         keys: ["5sing", "qianqian", "1ting", "streetvoice", "kuaiyin", "apple-music", "hwmusic", "jamendo", "agg", "joox", "htqyy"],
     },
+    selfhosted: {
+        label: "自建音乐库",
+        desc: "Subsonic 兼容服务：Navidrome / Airsonic / Gonic",
+        keys: ["subsonic"],
+    },
     dj: {
         label: "DJ / 舞曲 / 电音",
         desc: "DJ 高音质与低音质合集",

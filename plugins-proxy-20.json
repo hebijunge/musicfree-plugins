@@ -1,5 +1,5 @@
 {
-    "desc": "全部插件 56 个 · 线路 cnxiaobai（实测 3.8s）",
+    "desc": "全部插件 57 个 · 线路 cnxiaobai（实测 3.8s）",
     "plugins": [
         {
             "name": "QQ音乐",
@@ -280,6 +280,11 @@
             "name": "小熊电音",
             "url": "https://github.cnxiaobai.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xxedm-source.plugin.js",
             "version": "1.0.4"
+        },
+        {
+            "name": "自建音乐库（Subsonic）",
+            "url": "https://github.cnxiaobai.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/subsonic-source.plugin.js",
+            "version": "1.0.0"
         }
     ]
 }

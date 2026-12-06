@@ -231,6 +231,7 @@ window.COPY_URLS={
   'mf-dj64':'https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/dj64.json',
   'mf-radio':'https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/radio.json',
   'mf-music':'https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/music.json',
+  'mf-selfhosted':'https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/selfhosted.json',
   'mf-all':'https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/all.json',
   'mf-plugins':'https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins.json',
   'baka-list-url':'https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-list.json',
@@ -276,6 +277,7 @@ window.Site.ready(function(){
     ['网易云电台','1.1.5','neteaseradio-source.plugin.js'],
     ['CCTV听音','1.0.4','cctv-source.plugin.js'],
     ['Jamendo','1.0.4','jamendo-source.plugin.js'],
+    ['自建音乐库','1.0.0','subsonic-source.plugin.js'],
     ['聚合','1.9.22','agg-source.plugin.js'],
     ['JOOX音乐','1.1.6','joox-source.plugin.js'],
     ['djuu DJ','1.2.1','djuu-source.plugin.js'],
@@ -309,6 +311,7 @@ window.Site.ready(function(){
     {key:'dj64',label:'DJ 低音质',short:'DJ 低音质',desc:'仅支持 64k / 96k 在线流的 DJ 与电音源',subFile:'dj64.json'},
     {key:'radio',label:'有声书 / 电台',short:'听书电台',desc:'有声书、FM、播客',subFile:'radio.json'},
     {key:'music',label:'其他音乐',short:'其它音乐',desc:'5sing、千千、Apple Music、华为、JOOX 等',subFile:'music.json'},
+    {key:'selfhosted',label:'自建音乐库',short:'自建库',desc:'Subsonic / Navidrome / Airsonic',subFile:'selfhosted.json'},
     {key:'all',label:'全部',short:'全部',desc:'全部插件',subFile:'all.json',filterOnly:true}
   ];
   var CATS=DEFAULT_CATS.slice(),CAT_LABEL={},SUB_CATS=[];

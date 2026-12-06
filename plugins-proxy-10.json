@@ -1,5 +1,5 @@
 {
-    "desc": "全部插件 56 个 · 线路 acmsz（实测 5.1s）",
+    "desc": "全部插件 57 个 · 线路 acmsz（实测 5.1s）",
     "plugins": [
         {
             "name": "QQ音乐",
@@ -280,6 +280,11 @@
             "name": "小熊电音",
             "url": "https://gh.acmsz.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xxedm-source.plugin.js",
             "version": "1.0.4"
+        },
+        {
+            "name": "自建音乐库（Subsonic）",
+            "url": "https://gh.acmsz.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/subsonic-source.plugin.js",
+            "version": "1.0.0"
         }
     ]
 }

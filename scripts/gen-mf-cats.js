@@ -22,6 +22,7 @@ const CAT_EDM = /^(172mix|36dj|dianyinge|hy57|mixdj|spacedj|xxedm|y2002|82dj|dj1
 const CAT_DJ = /^(54dj|73dj|dj6|dj766|djcsj|djkk|djmei|djshow|djyule|djyyy|huolongdj|pgdjz|qqdjs|bibdj|bobidj|djduoduo|djuu|xsdj123)/i;
 const CAT_COMMON = /^(qq|kuwo|kugou|migu|netease|qishui|bilibili)$/;
 const CAT_RADIO = /^(fanqie-audio|fanqie|lrts|bokantingshu|missevan|qingting|ximalaya|lizhi|neteaseradio|cctv|xiangsheng-pingshu)$/;
+const CAT_SELFHOSTED = /^(subsonic)$/;
 
 const QUAL_RANK = { '64k': 1, '96k': 2, '128k': 3, '192k': 4, '320k': 5, flac: 6, flac24bit: 7, hires: 8, master: 9 };
 function topQuality(qualities) {
@@ -76,6 +77,7 @@ for (const p of manifest) {
     category = (top === '320k' || top === 'flac' || top === '192k' || top === '128k' || top === 'flac24bit' || top === 'hires' || top === 'master') ? 'djhq' : 'dj64';
   }
   else if (CAT_COMMON.test(key)) category = 'common';
+  else if (CAT_SELFHOSTED.test(key)) category = 'selfhosted';
   else if (CAT_RADIO.test(key)) category = 'radio';
   else category = 'music';
   list.push({ name: p.name || src.name, version: p.version, file, category, topQuality: src.topQuality || '' });
