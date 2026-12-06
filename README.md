@@ -77,7 +77,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 ## Music Free plugins
 
-A subscription hub for **Music Free plugins** (MusicFree), **LX Music sources**, **CeruMusic plugins**, and **Baka V2 providers**. Pick your client, copy a subscription URL, and import it in the plugin settings.
+A subscription hub for **Music Free plugin** subscriptions (MusicFree), **LX Music sources**, **CeruMusic plugins**, and **Baka V2 providers**. Pick your client, copy a subscription URL, and import it in the plugin settings.
 
 ---
 
