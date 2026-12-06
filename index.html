@@ -4,8 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fbfbfa">
-<meta name="description" content="声库：汇合 MusicFree、澜音 Ceru、Baka V2、洛雪 LX 四大生态的插件订阅与安装站。选好播放器，一键拿订阅链接。">
-<title>声库 · 四生态插件订阅站</title>
+<meta name="description" content="声库：MusicFree 插件订阅、洛雪 LX 音源、澜音 CeruMusic 插件与 Baka V2 Provider 的一站式分发站，55+ 插件，提供订阅清单、离线包与接入说明。">
+<meta name="keywords" content="MusicFree 插件, MusicFree 插件订阅, MusicFree 音源, 洛雪 LX 音源, 洛雪音源, 澜音插件, CeruMusic 插件, Baka V2 插件, Baka Provider, 音源插件, 插件订阅">
+<title>MusicFree 插件订阅 / 洛雪 LX 音源 / 澜音 Ceru / Baka V2 插件站 · 声库</title>
+<link rel="canonical" href="https://hebijunge.github.io/musicfree-plugins/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="声库">
+<meta property="og:title" content="MusicFree 插件订阅 / 洛雪 LX 音源 / 澜音 Ceru / Baka V2 插件站">
+<meta property="og:description" content="MusicFree 插件订阅、洛雪 LX 音源、澜音 CeruMusic 插件与 Baka V2 Provider 的一站式分发站，55+ 插件，提供订阅清单、离线包与接入说明。">
+<meta property="og:url" content="https://hebijunge.github.io/musicfree-plugins/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MusicFree 插件订阅 / 洛雪 LX 音源 / 澜音 Ceru / Baka V2 插件站">
+<meta name="twitter:description" content="MusicFree、洛雪 LX、澜音 CeruMusic、Baka V2 四大生态的插件订阅与安装站。">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"声库","alternateName":["MusicFree 插件订阅站","洛雪 LX 音源","澜音 CeruMusic 插件","Baka V2 Provider"],"url":"https://hebijunge.github.io/musicfree-plugins/","description":"MusicFree 插件订阅、洛雪 LX 音源、澜音 CeruMusic 插件与 Baka V2 Provider 的一站式分发站。","inLanguage":"zh-CN"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"MusicFree 插件订阅怎么导入？","acceptedAnswer":{"@type":"Answer","text":"打开 MusicFree，进入设置 → 插件设置 → 订阅 → +，粘贴订阅地址并保存。"}},{"@type":"Question","name":"洛雪 LX 音源怎么导入？","acceptedAnswer":{"@type":"Answer","text":"在洛雪或兼容 LX 协议的播放器中进入自定义源管理 → 导入 → 在线链接，粘贴 plugins/lx.plugin.js 地址。"}},{"@type":"Question","name":"澜音 CeruMusic 插件 v2 和 v3 怎么选？","acceptedAnswer":{"@type":"Answer","text":"手机版用 v2；桌面 2.5.0+ 用 v3，两者 ID 相同，v3 会覆盖升级。"}},{"@type":"Question","name":"Baka V2 Provider 怎么导入？","acceptedAnswer":{"@type":"Answer","text":"Baka 客户端进入插件管理 → 导入 Provider，粘贴 baka-list.json 或分类清单。"}}]}
+</script>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/index.css">
@@ -24,7 +41,7 @@
   <main id="top">
     <section class="view active" id="view-sub">
       <h1 class="tagline">选好播放器，<br>一键拿<span class="mark">订阅链接</span>。</h1>
-      <p class="tagline-sub">四个生态 · 一份目录 · 点生态卡片切换</p>
+      <p class="tagline-sub">四个生态：MusicFree 插件订阅 · 洛雪 LX 音源 · 澜音 CeruMusic 插件 · Baka V2 Provider</p>
 
       <nav class="tiles" aria-label="选择插件生态">
         <button class="tile active" data-eco="mf"><b>MusicFree</b><span id="tile-mf">— 个插件</span></button>
@@ -82,6 +99,16 @@
         </div>
         <article class="lx-card plain"><div class="kicker">LX CUSTOM SOURCE / V1.6.4</div><h2>洛雪导入链接</h2><p>QQ、酷我、酷狗、网易云、咪咕。适用于支持洛雪 LX 协议的播放器，一次导入一个脚本。</p><code>https://gh-proxy.org/…/plugins/lx.plugin.js</code><div class="copy-row"><button class="btn accent" data-copy="lx-url">复制导入链接</button></div></article>
       </section>
+
+      <details class="backup" open>
+        <summary>常见问题：MusicFree 插件订阅 / 洛雪 LX 音源 / 澜音 / Baka</summary>
+        <div class="backup-grid">
+          <div class="backup-item"><b>MusicFree 插件订阅怎么导入？</b><code>打开 MusicFree，进入设置 → 插件设置 → 订阅 → +，粘贴订阅地址并保存。</code></div>
+          <div class="backup-item"><b>洛雪 LX 音源怎么导入？</b><code>在洛雪或兼容 LX 协议的播放器中进入自定义源管理 → 导入 → 在线链接，粘贴 plugins/lx.plugin.js 地址。</code></div>
+          <div class="backup-item"><b>澜音 CeruMusic 插件 v2 和 v3 怎么选？</b><code>手机版用 v2；桌面 2.5.0+ 用 v3，两者 ID 相同，v3 会覆盖升级。</code></div>
+          <div class="backup-item"><b>Baka V2 Provider 怎么导入？</b><code>Baka 客户端进入插件管理 → 导入 Provider，粘贴 baka-list.json 或分类清单。</code></div>
+        </div>
+      </details>
 
     </section>
 
@@ -185,7 +212,7 @@
     </section>
   </main>
 
-  <footer>声库 · MusicFree / 澜音 Ceru / Baka V2 / 洛雪 LX<br>插件由沙箱构建并逐项自测后发布 · <a href="https://github.com/hebijunge/musicfree-plugins" target="_blank" rel="noopener">GitHub</a><br><span id="update-time"></span></footer>
+  <footer>声库 · MusicFree 插件订阅 / 洛雪 LX 音源 / 澜音 CeruMusic 插件 / Baka V2 Provider<br>插件由沙箱构建并逐项自测后发布 · <a href="https://github.com/hebijunge/musicfree-plugins" target="_blank" rel="noopener">GitHub</a><br><span id="update-time"></span></footer>
 </div>
 
 <nav class="tabbar" aria-label="页面导航">

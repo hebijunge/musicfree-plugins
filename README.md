@@ -1,6 +1,8 @@
-# MusicFree 音源插件订阅站
+# MusicFree 插件订阅站 · 洛雪 LX 音源 · 澜音 Ceru · Baka V2
 
-面向 **MusicFree、澜音 CeruMusic、Baka V2、洛雪 LX Music** 的音源插件分发站。
+面向 **MusicFree 插件订阅、洛雪 LX 音源、澜音 CeruMusic 插件与 Baka V2 Provider** 的一站式分发站。
+
+[![Stars](https://img.shields.io/github/stars/hebijunge/musicfree-plugins?style=flat-square)](https://github.com/hebijunge/musicfree-plugins) [![Last commit](https://img.shields.io/github/last-commit/hebijunge/musicfree-plugins?style=flat-square)](https://github.com/hebijunge/musicfree-plugins/commits/master)
 
 | 生态 | 数量 | 说明 |
 | --- | ---: | --- |
@@ -11,7 +13,14 @@
 
 首页：https://hebijunge.github.io/musicfree-plugins/
 
-## MusicFree
+## 支持范围
+
+- **MusicFree 插件订阅**：常用音乐、DJ/电音、听书与电台、其他音乐，55 个插件。
+- **洛雪 LX 音源**：五源合一脚本，一个文件接入多个来源。
+- **澜音 CeruMusic 插件**：v2 / v3 双版本，55 组原生插件。
+- **Baka V2 Provider**：55 个标准 Provider，支持批量订阅。
+
+## MusicFree 插件订阅
 
 在「插件设置 → 订阅」填入地址，一键安装或更新：
 
@@ -26,7 +35,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 - 全部插件：`all.json`
 - 备用线路与离线包：见[订阅站首页](https://hebijunge.github.io/musicfree-plugins/)
 
-## 澜音 CeruMusic
+## 澜音 CeruMusic 插件
 
 原生 `.ceru.js` 插件，按宿主版本选择：
 
@@ -37,18 +46,32 @@ https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 示例：`https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/qq.ceru.js`
 
-## Baka V2
+## Baka V2 Provider
 
 - 批量导入清单：`baka-list.json`
 - 单文件示例：`https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js`
 
 导入：Baka 客户端 → 插件管理 → 导入 Provider / 订阅。
 
-## 洛雪 LX Music
+## 洛雪 LX 音源
 
 五源合一脚本：[plugins/lx.plugin.js](plugins/lx.plugin.js) · 订阅清单：[lx-list.json](lx-list.json)
 
 在洛雪或兼容 LX 协议的播放器中，通过「自定义源 / LX 导入」安装。
+
+## 常见问题
+
+**MusicFree 插件订阅怎么导入？** 打开 MusicFree，进入设置 → 插件设置 → 订阅 → +，粘贴上方订阅地址并保存。
+
+**洛雪 LX 音源怎么导入？** 在洛雪或兼容 LX 协议的播放器中进入「自定义源管理 → 导入 → 在线链接」，粘贴 `plugins/lx.plugin.js` 地址。
+
+**澜音 CeruMusic 插件 v2 和 v3 怎么选？** 手机版用 v2；桌面 2.5.0+ 用 v3，两者 ID 相同，v3 会覆盖升级。
+
+**Baka V2 Provider 怎么导入？** Baka 客户端 → 插件管理 → 导入 Provider，粘贴 `baka-list.json` 或分类清单。
+
+## English
+
+A subscription hub for **MusicFree plugins**, **LX Music sources**, **CeruMusic plugins**, and **Baka V2 providers**. Pick your client, copy a subscription URL, and import it in the plugin settings.
 
 ---
 
