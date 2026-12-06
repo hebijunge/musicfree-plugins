@@ -1,6 +1,6 @@
-# MusicFree 插件订阅站 · 洛雪 LX 音源 · 澜音 Ceru · Baka V2
+# MusicFree（Music Free）插件订阅站 · 洛雪 LX 音源 · 澜音 Ceru · Baka V2
 
-面向 **MusicFree 插件订阅、洛雪 LX 音源、澜音 CeruMusic 插件与 Baka V2 Provider** 的一站式分发站。
+面向 **MusicFree（Music Free）插件订阅、洛雪 LX 音源、澜音 CeruMusic 插件与 Baka V2 Provider** 的一站式分发站。
 
 [![Stars](https://img.shields.io/github/stars/hebijunge/musicfree-plugins?style=flat-square)](https://github.com/hebijunge/musicfree-plugins) [![Last commit](https://img.shields.io/github/last-commit/hebijunge/musicfree-plugins?style=flat-square)](https://github.com/hebijunge/musicfree-plugins/commits/master)
 
@@ -15,16 +15,16 @@
 
 ## 支持范围
 
-- **MusicFree 插件订阅**：常用音乐、DJ/电音、听书与电台、其他音乐，55 个插件。
+- **MusicFree（Music Free）插件订阅**：常用音乐、DJ/电音、听书与电台、其他音乐，55 个插件。
 - **洛雪 LX 音源**：五源合一脚本，一个文件接入多个来源。
 - **澜音 CeruMusic 插件**：v2 / v3 双版本，55 组原生插件。
 - **Baka V2 Provider**：55 个标准 Provider，支持批量订阅。
 
 ## 搜索入口
 
-在 GitHub 搜索 `MusicFree 插件`、`MusicFree 音源`、`洛雪 音源`、`澜音 插件`、`Baka 插件`、`音源 插件` 或 `插件订阅`，都能找到本仓库。
+在 GitHub 搜索 `MusicFree 插件`、`Music Free 插件`、`Music Free plugins`、`MusicFree 音源`、`洛雪 音源`、`澜音 插件`、`Baka 插件`、`音源 插件` 或 `插件订阅`，都能找到本仓库。
 
-## MusicFree 插件订阅
+## MusicFree（Music Free）插件订阅
 
 在「插件设置 → 订阅」填入地址，一键安装或更新：
 
@@ -65,7 +65,9 @@ https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 ## 常见问题
 
-**MusicFree 插件订阅怎么导入？** 打开 MusicFree，进入设置 → 插件设置 → 订阅 → +，粘贴上方订阅地址并保存。
+**MusicFree（Music Free）插件订阅怎么导入？** 打开 MusicFree，进入设置 → 插件设置 → 订阅 → +，粘贴上方订阅地址并保存。
+
+**Music Free 和 MusicFree 是同一个吗？** 是，同一个客户端。搜索 `Music Free 插件`、`Music Free plugins` 或 `MusicFree 插件` 都能找到本仓库。
 
 **洛雪 LX 音源怎么导入？** 在洛雪或兼容 LX 协议的播放器中进入「自定义源管理 → 导入 → 在线链接」，粘贴 `plugins/lx.plugin.js` 地址。
 
@@ -75,7 +77,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 ## English
 
-A subscription hub for **MusicFree plugins**, **LX Music sources**, **CeruMusic plugins**, and **Baka V2 providers**. Pick your client, copy a subscription URL, and import it in the plugin settings.
+A subscription hub for **Music Free plugins** (MusicFree), **LX Music sources**, **CeruMusic plugins**, and **Baka V2 providers**. Pick your client, copy a subscription URL, and import it in the plugin settings.
 
 ---
 
