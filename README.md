@@ -20,6 +20,10 @@
 - **澜音 CeruMusic 插件**：v2 / v3 双版本，55 组原生插件。
 - **Baka V2 Provider**：55 个标准 Provider，支持批量订阅。
 
+## 搜索入口
+
+在 GitHub 搜索 `MusicFree 插件`、`MusicFree 音源`、`洛雪 音源`、`澜音 插件`、`Baka 插件`、`音源 插件` 或 `插件订阅`，都能找到本仓库。
+
 ## MusicFree 插件订阅
 
 在「插件设置 → 订阅」填入地址，一键安装或更新：
