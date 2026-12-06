@@ -75,7 +75,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 **Baka V2 Provider 怎么导入？** Baka 客户端 → 插件管理 → 导入 Provider，粘贴 `baka-list.json` 或分类清单。
 
-## English
+## Music Free plugins
 
 A subscription hub for **Music Free plugins** (MusicFree), **LX Music sources**, **CeruMusic plugins**, and **Baka V2 providers**. Pick your client, copy a subscription URL, and import it in the plugin settings.
 
