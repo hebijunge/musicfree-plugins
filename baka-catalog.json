@@ -1331,7 +1331,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.2.13",
+      "version": "1.2.14",
       "file": "netease.js",
       "url": "https://fastgit.cc/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/netease.js",
       "id": "org.hebijunge.netease",

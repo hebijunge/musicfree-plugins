@@ -11,14 +11,14 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.41",
+      "version": "1.9.42",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": "master"
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.50",
+      "version": "1.9.51",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -32,7 +32,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.56",
+      "version": "1.9.57",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": "master"
