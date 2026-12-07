@@ -3,7 +3,7 @@
     "plugins": [
         {
             "name": "YouTube Music",
-            "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
+            "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
             "version": "0.1.0"
         }
     ]
