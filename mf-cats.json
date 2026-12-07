@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:44:01.220Z",
+  "generatedAt": "2026-12-07T16:37:52.352Z",
   "count": 58,
   "plugins": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.58",
+      "version": "1.9.59",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": "master"
