@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T22:57:23.816Z",
-  "count": 57,
+  "generatedAt": "2026-12-07T00:37:22.849Z",
+  "count": 58,
   "plugins": [
     {
       "name": "QQ音乐",
@@ -400,6 +400,13 @@
       "file": "subsonic-source.plugin.js",
       "category": "selfhosted",
       "topQuality": "flac"
+    },
+    {
+      "name": "YouTube Music",
+      "version": "0.1.0",
+      "file": "ytmusic-source.plugin.js",
+      "category": "overseas",
+      "topQuality": "320k"
     }
   ]
 }

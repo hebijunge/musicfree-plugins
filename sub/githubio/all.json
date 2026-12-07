@@ -1,5 +1,5 @@
 {
-    "desc": "全部插件 57 个",
+    "desc": "全部插件 58 个",
     "plugins": [
         {
             "name": "QQ音乐",
@@ -285,6 +285,11 @@
             "name": "自建音乐库（Subsonic）",
             "url": "https://hebijunge.github.io/musicfree-plugins/plugins/subsonic-source.plugin.js",
             "version": "1.0.0"
+        },
+        {
+            "name": "YouTube Music",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/ytmusic-source.plugin.js",
+            "version": "0.1.0"
         }
     ]
 }

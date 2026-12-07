@@ -78,6 +78,11 @@ const CATS = {
         desc: "Subsonic 兼容服务：Navidrome / Airsonic / Gonic",
         keys: ["subsonic"],
     },
+    overseas: {
+        label: "海外平台",
+        desc: "YouTube Music 等（需可访问 Google 的网络）",
+        keys: ["ytmusic"],
+    },
     dj: {
         label: "DJ / 舞曲 / 电音",
         desc: "DJ 高音质与低音质合集",

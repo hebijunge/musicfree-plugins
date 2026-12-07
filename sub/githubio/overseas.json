@@ -1,0 +1,10 @@
+{
+    "desc": "海外平台 · YouTube Music 等（需可访问 Google 的网络）",
+    "plugins": [
+        {
+            "name": "YouTube Music",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/ytmusic-source.plugin.js",
+            "version": "0.1.0"
+        }
+    ]
+}

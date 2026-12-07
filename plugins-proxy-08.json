@@ -1,5 +1,5 @@
 {
-    "desc": "全部插件 57 个 · 线路 xsadwsd（实测 4.3s）",
+    "desc": "全部插件 58 个 · 线路 xsadwsd（实测 4.3s）",
     "plugins": [
         {
             "name": "QQ音乐",
@@ -285,6 +285,11 @@
             "name": "自建音乐库（Subsonic）",
             "url": "https://xsadwsd.kdns.fr/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/subsonic-source.plugin.js",
             "version": "1.0.0"
+        },
+        {
+            "name": "YouTube Music",
+            "url": "https://xsadwsd.kdns.fr/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
+            "version": "0.1.0"
         }
     ]
 }
