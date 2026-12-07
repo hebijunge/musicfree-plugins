@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:25:51.088Z",
+  "generatedAt": "2026-12-07T04:42:00.057Z",
   "count": 58,
   "plugins": [
     {
@@ -11,14 +11,14 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.40",
+      "version": "1.9.41",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": "master"
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.49",
+      "version": "1.9.50",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"

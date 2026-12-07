@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:25:35.606Z",
+  "generatedAt": "2026-12-07T04:41:57.756Z",
   "manifestVersion": 3,
   "count": 55,
   "plugins": [
@@ -699,7 +699,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "2.1.11",
+      "version": "2.1.12",
       "file": "v3/kugou.ceru.js",
       "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
       "author": "hebijunge",
@@ -728,7 +728,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "2.1.9",
+      "version": "2.1.10",
       "file": "v3/kuwo.ceru.js",
       "description": "酷我音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
