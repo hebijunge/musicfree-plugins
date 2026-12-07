@@ -47,6 +47,20 @@ const DEAD = [
     { id: "github.xxlab.tech", base: "https://github.xxlab.tech/", reason: "302 跳转异常" },
 ];
 
+// 稳定入口（sub/padao、plugins-ghproxy）使用自动轮换线路，事实源为 scripts/active-proxy.json；
+// 该文件由 rotate-download-proxy.js 切换线路时更新，缺失或非法时回退 LINES 的 padao 固定线路。
+// plugins-proxy-NN 仍按原 LINES 生成，保持“固定线路”语义不变。
+const ACTIVE = (() => {
+    try {
+        const { host } = JSON.parse(fs.readFileSync(path.join(__dirname, "active-proxy.json"), "utf8"));
+        if (host && /^[a-z0-9.-]+\.[a-z]{2,}$/.test(host)) {
+            return { id: "padao", base: `https://${host}/`, raw: true, ms: 0, note: "自动轮换" };
+        }
+    } catch {}
+    return null;
+})();
+const STABLE_LINES = LINES.map((l) => (ACTIVE && l.id === "padao" ? { ...l, base: ACTIVE.base, note: ACTIVE.note } : l));
+
 const CATS = {
     main: {
         label: "常用平台",
@@ -152,7 +166,7 @@ function main() {
     const summary = {};
 
     // ---- 1. 分类订阅 × 3 条线路 ----
-    const SUB_LINES = LINES.filter((l) => ["padao", "fastly", "githubio"].includes(l.id));
+    const SUB_LINES = STABLE_LINES.filter((l) => ["padao", "fastly", "githubio"].includes(l.id));
     for (const line of SUB_LINES) {
         const dir = path.join(ROOT, "sub", line.id);
         fs.mkdirSync(dir, { recursive: true });
@@ -172,22 +186,20 @@ function main() {
     }
 
     // ---- 2. 根目录历史通道重排到可用线路 ----
+    const stableById = new Map(STABLE_LINES.map((l) => [l.id, l]));
     const legacy = [
-        ["plugins.json", "githubio"],
-        ["plugins-cdn.json", "fastly"],
-        ["plugins-fastly.json", "fastly"],
-        ["plugins-gcore.json", "gcore"],
-        ["plugins-ghproxy.json", "padao"],
+        ["plugins.json", stableById.get("githubio")],
+        ["plugins-cdn.json", stableById.get("fastly")],
+        ["plugins-fastly.json", stableById.get("fastly")],
+        ["plugins-gcore.json", stableById.get("gcore")],
+        ["plugins-ghproxy.json", stableById.get("padao")],
     ];
     for (let i = 1; i <= 20; i++) {
-        const line = LINES[(i - 1) % LINES.length];
-        legacy.push([`plugins-proxy-${String(i).padStart(2, "0")}.json`, line.id]);
+        legacy.push([`plugins-proxy-${String(i).padStart(2, "0")}.json`, LINES[(i - 1) % LINES.length]]);
     }
-    const lineById = new Map(LINES.map((l) => [l.id, l]));
-    for (const [file, lineId] of legacy) {
-        const line = lineById.get(lineId);
+    for (const [file, line] of legacy) {
         const out = {
-            desc: `全部插件 ${manifest.plugins.length} 个 · 线路 ${lineId}（实测 ${(line.ms / 1000).toFixed(1)}s）`,
+            desc: `全部插件 ${manifest.plugins.length} 个 · 线路 ${line.id}${line.ms ? `（实测 ${(line.ms / 1000).toFixed(1)}s）` : ""}`,
             plugins: manifest.plugins.map((p) => ({
                 name: p.name,
                 url: buildUrl(line, fileOf(p.url)),

@@ -18,6 +18,15 @@ const path = require("path");
 const ROOT = path.resolve(__dirname, "..");
 const README = path.join(ROOT, "README.md");
 
+// 稳定入口线路的事实源：scripts/active-proxy.json（rotate-download-proxy.js 切换时更新）
+const ACTIVE_HOST = (() => {
+  try {
+    const { host } = JSON.parse(fs.readFileSync(path.join(__dirname, "active-proxy.json"), "utf8"));
+    return /^[a-z0-9.-]+\.[a-z]{2,}$/.test(host || "") ? host : "";
+  } catch { return ""; }
+})();
+const SUB_BASE = `https://${ACTIVE_HOST || "gh.padao.fun"}/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master`;
+
 // ---- 读权威数据 ----
 const plugins = JSON.parse(fs.readFileSync(path.join(ROOT, "plugins.json"), "utf8")).plugins;
 const sizes = JSON.parse(fs.readFileSync(path.join(ROOT, "dl", "sizes.json"), "utf8"));
@@ -77,12 +86,12 @@ ${pluginTable()}
 const dynCats = `<!-- README:cat-stats -->
 | 类别 | 条目 | 体积 | 订阅地址 |
 |---|---|---|---|
-| ① 常用平台 | ${stats.main.count} | ${stats.main.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json\` |
-| ② DJ 高音质 | ${stats.djhq.count} | ${stats.djhq.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/djhq.json\` |
-| ③ DJ 低音质 | ${stats.dj64.count} | ${stats.dj64.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/dj64.json\` |
-| ④ 有声书 / 电台 | ${stats.radio.count} | ${stats.radio.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/radio.json\` |
-| ⑤ 其他音乐 | ${stats.music.count} | ${stats.music.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/music.json\` |
-| ⑥ 全部插件 | ${stats.all.count} | ${stats.all.mb} MB | \`https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/all.json\` |
+| ① 常用平台 | ${stats.main.count} | ${stats.main.mb} MB | \`${SUB_BASE}/sub/padao/main.json\` |
+| ② DJ 高音质 | ${stats.djhq.count} | ${stats.djhq.mb} MB | \`${SUB_BASE}/sub/padao/djhq.json\` |
+| ③ DJ 低音质 | ${stats.dj64.count} | ${stats.dj64.mb} MB | \`${SUB_BASE}/sub/padao/dj64.json\` |
+| ④ 有声书 / 电台 | ${stats.radio.count} | ${stats.radio.mb} MB | \`${SUB_BASE}/sub/padao/radio.json\` |
+| ⑤ 其他音乐 | ${stats.music.count} | ${stats.music.mb} MB | \`${SUB_BASE}/sub/padao/music.json\` |
+| ⑥ 全部插件 | ${stats.all.count} | ${stats.all.mb} MB | \`${SUB_BASE}/sub/padao/all.json\` |
 <!-- /README:cat-stats -->`;
 
 const dynDesc = `<!-- README:cat-desc -->

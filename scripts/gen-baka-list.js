@@ -9,7 +9,14 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const DIR = process.env.BAKA_SRC_DIR || path.join(ROOT, 'baka-plugins');
-const PUBLIC_BASE = (process.env.BAKA_PUBLIC_BASE || 'https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/').replace(/\/$/, '') + '/';
+// 稳定入口线路的事实源：scripts/active-proxy.json（rotate-download-proxy.js 切换时更新）
+const ACTIVE_HOST = (() => {
+  try {
+    const { host } = JSON.parse(fs.readFileSync(path.join(__dirname, 'active-proxy.json'), 'utf8'));
+    return /^[a-z0-9.-]+\.[a-z]{2,}$/.test(host || '') ? host : '';
+  } catch { return ''; }
+})();
+const PUBLIC_BASE = (process.env.BAKA_PUBLIC_BASE || `https://${ACTIVE_HOST || 'gh.padao.fun'}/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/`).replace(/\/$/, '') + '/';
 const CAT_EDM = /电音|舞曲|Mix|黑色音频|172|36dj|dianyinge|hy57|mixdj|spacedj|xxedm|y2002|82dj/i;
 const CAT_DJ = /DJ|54dj|73dj|dj6|dj766|djcsj|djkk|djmei|djdjuu|djyule|djyyy|huole|huolongdj|pgdjz|qqdj|bibdj|bobidj|ddddj|djduoduo/i;
 const CAT_COMMON = /^org\.hebijunge\.(qq|kuwo|kugou|migu|netease|qishui|bilibili)$/;
