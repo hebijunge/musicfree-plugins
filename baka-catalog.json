@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:05:36.038Z",
+  "generatedAt": "2026-12-07T22:44:44.038Z",
   "count": 56,
   "plugins": [
     {
@@ -759,7 +759,7 @@
       "topQuality": "96k"
     },
     {
-      "name": "番茄畅听·有声书",
+      "name": "番茄畅听",
       "version": "1.0.0",
       "file": "fanqie-audio.js",
       "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie-audio.js",
@@ -1265,7 +1265,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.2.17",
+      "version": "1.2.18",
       "file": "netease.js",
       "url": "https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/netease.js",
       "id": "org.hebijunge.netease",
