@@ -9,14 +9,14 @@
 | MusicFree | 58 | 常用音乐、DJ/电音、听书与电台 |
 | 澜音 CeruMusic | 55 × 2 | 原生插件，v2 / v3 双版本 |
 | Baka V2 | 58 | 标准 Provider |
-| 洛雪 LX Music | 1 | 五源合一自定义源 |
+| 洛雪 LX Music | 1 | 六源合一自定义源（含改版汽水源 qs） |
 
 首页：https://hebijunge.github.io/musicfree-plugins/
 
 ## 支持范围
 
 - **MusicFree（Music Free）插件订阅**：常用音乐、DJ/电音、听书与电台、其他音乐，58 个插件。
-- **洛雪 LX 音源**：五源合一脚本，一个文件接入多个来源。
+- **洛雪 LX 音源**：六源合一脚本，一个文件接入多个来源（官方五源 + 改版汽水源）。
 - **澜音 CeruMusic 插件**：v2 / v3 双版本，55 组原生插件。
 - **Baka V2 Provider**：58 个标准 Provider，支持批量订阅。
 
@@ -59,7 +59,7 @@ https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plug
 
 ## 洛雪 LX 音源
 
-五源合一脚本：[plugins/lx.plugin.js](plugins/lx.plugin.js) · 订阅清单：[lx-list.json](lx-list.json)
+六源合一脚本：[plugins/lx.plugin.js](plugins/lx.plugin.js) · 订阅清单：[lx-list.json](lx-list.json)
 
 在洛雪或兼容 LX 协议的播放器中，通过「自定义源 / LX 导入」安装。
 
