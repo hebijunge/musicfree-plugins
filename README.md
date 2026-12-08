@@ -6,19 +6,19 @@
 
 | 生态 | 数量 | 说明 |
 | --- | ---: | --- |
-| MusicFree | 55 | 常用音乐、DJ/电音、听书与电台 |
+| MusicFree | 58 | 常用音乐、DJ/电音、听书与电台 |
 | 澜音 CeruMusic | 55 × 2 | 原生插件，v2 / v3 双版本 |
-| Baka V2 | 55 | 标准 Provider |
+| Baka V2 | 58 | 标准 Provider |
 | 洛雪 LX Music | 1 | 五源合一自定义源 |
 
 首页：https://hebijunge.github.io/musicfree-plugins/
 
 ## 支持范围
 
-- **MusicFree（Music Free）插件订阅**：常用音乐、DJ/电音、听书与电台、其他音乐，55 个插件。
+- **MusicFree（Music Free）插件订阅**：常用音乐、DJ/电音、听书与电台、其他音乐，58 个插件。
 - **洛雪 LX 音源**：五源合一脚本，一个文件接入多个来源。
 - **澜音 CeruMusic 插件**：v2 / v3 双版本，55 组原生插件。
-- **Baka V2 Provider**：55 个标准 Provider，支持批量订阅。
+- **Baka V2 Provider**：58 个标准 Provider，支持批量订阅。
 
 ## 搜索入口
 
@@ -29,7 +29,7 @@
 在「插件设置 → 订阅」填入地址，一键安装或更新：
 
 ```text
-https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json
+https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json
 ```
 
 - 常用平台：`main.json`
@@ -48,12 +48,12 @@ https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugi
 
 导入：插件管理 → 添加插件 → 粘贴在线链接或选择本地 `.ceru.js`；首次启用授予网络权限。
 
-示例：`https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/qq.ceru.js`
+示例：`https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/qq.ceru.js`
 
 ## Baka V2 Provider
 
 - 批量导入清单：`baka-list.json`
-- 单文件示例：`https://gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js`
+- 单文件示例：`https://gh.monlor.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js`
 
 导入：Baka 客户端 → 插件管理 → 导入 Provider / 订阅。
 
