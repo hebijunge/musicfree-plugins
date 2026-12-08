@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-07T22:43:50.233Z",
+  "generatedAt": "2026-12-08T02:02:51.338Z",
   "count": 58,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.47",
+      "version": "1.9.49",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": "master"
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.43",
+      "version": "1.9.44",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": "master"
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.53",
+      "version": "1.9.54",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -32,14 +32,14 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.61",
+      "version": "1.9.62",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": "master"
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.50",
+      "version": "1.9.51",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
