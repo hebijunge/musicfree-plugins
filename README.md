@@ -29,7 +29,7 @@
 在「插件设置 → 订阅」填入地址，一键安装或更新：
 
 ```text
-https://cdn.akaere.online/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json
+https://gh.linkseek.net.cn/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json
 ```
 
 - 常用平台：`main.json`
@@ -48,12 +48,12 @@ https://cdn.akaere.online/https://raw.githubusercontent.com/hebijunge/musicfree-
 
 导入：插件管理 → 添加插件 → 粘贴在线链接或选择本地 `.ceru.js`；首次启用授予网络权限。
 
-示例：`https://cdn.akaere.online/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/qq.ceru.js`
+示例：`https://gh.linkseek.net.cn/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/ceru-plugins/qq.ceru.js`
 
 ## Baka V2 Provider
 
 - 批量导入清单：`baka-list.json`
-- 单文件示例：`https://cdn.akaere.online/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js`
+- 单文件示例：`https://gh.linkseek.net.cn/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js`
 
 导入：Baka 客户端 → 插件管理 → 导入 Provider / 订阅。
 
