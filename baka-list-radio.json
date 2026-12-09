@@ -16,7 +16,7 @@
     },
     {
       "id": "org.hebijunge.fanqie-audio",
-      "name": "番茄畅听",
+      "name": "番茄畅听·有声书",
       "author": "hebijunge",
       "version": "1.0.1",
       "url": "https://gh.linkseek.net.cn/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie-audio.js"
@@ -46,7 +46,7 @@
       "id": "org.hebijunge.missevan",
       "name": "猫耳FM",
       "author": "hebijunge",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "url": "https://gh.linkseek.net.cn/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/missevan.js"
     },
     {

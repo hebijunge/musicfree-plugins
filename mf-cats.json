@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T02:02:51.338Z",
+  "generatedAt": "2026-12-09T09:39:58.002Z",
   "count": 58,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.49",
+      "version": "1.9.50",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": "master"
@@ -18,14 +18,14 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.54",
+      "version": "1.9.55",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.37",
+      "version": "1.9.38",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.51",
+      "version": "1.9.52",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
@@ -60,7 +60,7 @@
     },
     {
       "name": "番茄畅听·有声书",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "file": "fanqie-audio-source.plugin.js",
       "category": "radio",
       "topQuality": "96k"
@@ -88,7 +88,7 @@
     },
     {
       "name": "Y2002电音",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "y2002-source.plugin.js",
       "category": "djhq",
       "topQuality": "flac"
@@ -102,7 +102,7 @@
     },
     {
       "name": "懒人听书",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file": "lrts-source.plugin.js",
       "category": "radio",
       "topQuality": "64k"
@@ -137,7 +137,7 @@
     },
     {
       "name": "猫耳FM",
-      "version": "1.0.4",
+      "version": "1.1.0",
       "file": "missevan-source.plugin.js",
       "category": "radio",
       "topQuality": "192k"
@@ -284,7 +284,7 @@
     },
     {
       "name": "36DJ",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "file": "36dj-source.plugin.js",
       "category": "dj64",
       "topQuality": "64k"

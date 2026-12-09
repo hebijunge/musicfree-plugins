@@ -4,7 +4,7 @@
         {
             "name": "番茄畅听·有声书",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-audio-source.plugin.js",
-            "version": "1.1.2"
+            "version": "1.1.3"
         },
         {
             "name": "番茄畅听",
@@ -14,7 +14,7 @@
         {
             "name": "懒人听书",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/lrts-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.2.0"
         },
         {
             "name": "博看听书",
@@ -24,7 +24,7 @@
         {
             "name": "猫耳FM",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/missevan-source.plugin.js",
-            "version": "1.0.4"
+            "version": "1.1.0"
         },
         {
             "name": "蜻蜓FM",

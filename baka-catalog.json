@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:09:10.348Z",
+  "generatedAt": "2026-12-09T09:39:57.818Z",
   "count": 56,
   "plugins": [
     {
@@ -759,7 +759,7 @@
       "topQuality": "96k"
     },
     {
-      "name": "番茄畅听",
+      "name": "番茄畅听·有声书",
       "version": "1.0.1",
       "file": "fanqie-audio.js",
       "url": "https://gh.linkseek.net.cn/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/fanqie-audio.js",
@@ -1212,7 +1212,7 @@
     },
     {
       "name": "猫耳FM",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "missevan.js",
       "url": "https://gh.linkseek.net.cn/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/missevan.js",
       "id": "org.hebijunge.missevan",
