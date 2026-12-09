@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.50",
+      "version": "1.9.51",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": "master"
