@@ -3,7 +3,7 @@
     "plugins": [
         {
             "name": "YouTube Music",
-            "url": "https://github.cnxiaobai.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
+            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
             "version": "0.1.0"
         }
     ]
