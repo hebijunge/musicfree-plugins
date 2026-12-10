@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:38:54.061Z",
+  "generatedAt": "2026-12-10T23:44:30.039Z",
   "count": 58,
   "plugins": [
     {
@@ -53,14 +53,14 @@
     },
     {
       "name": "番茄畅听",
-      "version": "1.3.3",
+      "version": "1.4.0",
       "file": "fanqie-source.plugin.js",
       "category": "radio",
       "topQuality": "flac"
     },
     {
       "name": "番茄畅听·有声书",
-      "version": "1.1.3",
+      "version": "1.2.0",
       "file": "fanqie-audio-source.plugin.js",
       "category": "radio",
       "topQuality": "96k"
