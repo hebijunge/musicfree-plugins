@@ -728,7 +728,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "2.1.11",
+      "version": "2.1.12",
       "file": "v3/kuwo.ceru.js",
       "description": "酷我音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -863,7 +863,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "2.1.23",
+      "version": "2.1.24",
       "file": "v3/netease.ceru.js",
       "description": "网易云音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",

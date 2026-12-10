@@ -11,7 +11,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.45",
+      "version": "1.9.46",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": "master"
@@ -32,7 +32,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.63",
+      "version": "1.9.64",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": "master"
