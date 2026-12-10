@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:20:27.035Z",
+  "generatedAt": "2026-12-10T14:38:54.061Z",
   "count": 58,
   "plugins": [
     {
@@ -172,7 +172,7 @@
     },
     {
       "name": "蜻蜓FM",
-      "version": "1.0.4",
+      "version": "1.1.0",
       "file": "qingting-source.plugin.js",
       "category": "radio",
       "topQuality": "128k"
