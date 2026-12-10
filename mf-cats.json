@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:39:58.002Z",
+  "generatedAt": "2026-12-10T06:20:27.035Z",
   "count": 58,
   "plugins": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.44",
+      "version": "1.9.45",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": "master"
@@ -25,7 +25,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.38",
+      "version": "1.9.39",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -179,7 +179,7 @@
     },
     {
       "name": "喜马拉雅",
-      "version": "1.2.3",
+      "version": "1.2.5",
       "file": "ximalaya-source.plugin.js",
       "category": "radio",
       "topQuality": "64k"
