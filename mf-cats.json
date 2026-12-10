@@ -18,7 +18,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.55",
+      "version": "1.9.59",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
