@@ -3,57 +3,57 @@
     "plugins": [
         {
             "name": "番茄畅听·有声书",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
             "version": "1.2.0"
         },
         {
             "name": "番茄畅听",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-source.plugin.js",
             "version": "1.4.0"
         },
         {
             "name": "懒人听书",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lrts-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lrts-source.plugin.js",
             "version": "1.2.0"
         },
         {
             "name": "博看听书",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bokantingshu-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bokantingshu-source.plugin.js",
             "version": "1.0.2"
         },
         {
             "name": "猫耳FM",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/missevan-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/missevan-source.plugin.js",
             "version": "1.1.0"
         },
         {
             "name": "蜻蜓FM",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qingting-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qingting-source.plugin.js",
             "version": "1.1.0"
         },
         {
             "name": "喜马拉雅",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ximalaya-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ximalaya-source.plugin.js",
             "version": "1.2.5"
         },
         {
             "name": "荔枝FM",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lizhi-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lizhi-source.plugin.js",
             "version": "1.0.3"
         },
         {
             "name": "网易云电台",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/neteaseradio-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/neteaseradio-source.plugin.js",
             "version": "1.1.5"
         },
         {
             "name": "CCTV听音",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/cctv-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/cctv-source.plugin.js",
             "version": "1.0.4"
         },
         {
             "name": "相声评书",
-            "url": "https://down.mxw.xx.kg/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xiangsheng-pingshu-source.plugin.js",
+            "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xiangsheng-pingshu-source.plugin.js",
             "version": "1.0.3"
         }
     ]
