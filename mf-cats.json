@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.59",
+      "version": "1.9.60",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
