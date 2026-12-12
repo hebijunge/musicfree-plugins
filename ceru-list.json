@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:40:23.412Z",
+  "generatedAt": "2026-12-12T03:17:14.107Z",
   "count": 55,
   "plugins": [
     {
@@ -142,7 +142,7 @@
     },
     {
       "name": "B站",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "file": "bilibili.ceru.js",
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",
@@ -546,7 +546,7 @@
     },
     {
       "name": "猫耳FM",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "missevan.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",

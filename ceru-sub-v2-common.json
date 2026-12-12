@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "B站",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "file": "bilibili.ceru.js",
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",

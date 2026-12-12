@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:40:23.240Z",
+  "generatedAt": "2026-12-12T03:17:13.950Z",
   "manifestVersion": 3,
   "count": 55,
   "plugins": [
@@ -198,12 +198,12 @@
     },
     {
       "name": "B站",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "v3/bilibili.ceru.js",
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",
       "id": "ceru.bilibili",
-      "category": "music",
+      "category": "common",
       "qualities": [
         "64k",
         "96k",
@@ -211,7 +211,7 @@
         "hires",
         "dolby"
       ],
-      "topQuality": "192k",
+      "topQuality": "dolby",
       "manifestVersion": 3,
       "homeSections": []
     },
@@ -711,7 +711,7 @@
         "flac",
         "flac24bit"
       ],
-      "topQuality": "flac",
+      "topQuality": "flac24bit",
       "manifestVersion": 3,
       "homeSections": [
         {
@@ -810,7 +810,7 @@
         "flac",
         "flac24bit"
       ],
-      "topQuality": "flac",
+      "topQuality": "flac24bit",
       "manifestVersion": 3,
       "homeSections": [
         {
@@ -827,7 +827,7 @@
     },
     {
       "name": "猫耳FM",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "file": "v3/missevan.ceru.js",
       "description": "支持音质：128k",
       "author": "hebijunge",
@@ -875,7 +875,7 @@
         "flac",
         "flac24bit"
       ],
-      "topQuality": "flac",
+      "topQuality": "flac24bit",
       "manifestVersion": 3,
       "homeSections": [
         {
