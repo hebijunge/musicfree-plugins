@@ -18,7 +18,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.60",
+      "version": "1.9.61",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.60",
+      "version": "1.9.61",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
@@ -221,7 +221,7 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "file": "joox-source.plugin.js",
       "category": "music",
       "topQuality": "master"
