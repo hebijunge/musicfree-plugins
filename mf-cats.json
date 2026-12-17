@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.52",
+      "version": "1.9.54",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": "master"
@@ -32,7 +32,7 @@
     },
     {
       "name": "网易云音乐",
-      "version": "1.9.67",
+      "version": "1.9.69",
       "file": "netease-source.plugin.js",
       "category": "common",
       "topQuality": "master"
