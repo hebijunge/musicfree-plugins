@@ -29,7 +29,7 @@
         {
             "name": "Apple Music",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/apple-music.plugin.js",
-            "version": "1.0.3"
+            "version": "1.0.4"
         },
         {
             "name": "华为音乐",
@@ -44,7 +44,7 @@
         {
             "name": "聚合",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/agg-source.plugin.js",
-            "version": "1.9.22"
+            "version": "1.9.23"
         },
         {
             "name": "JOOX音乐",

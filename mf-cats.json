@@ -11,21 +11,21 @@
     },
     {
       "name": "酷我音乐",
-      "version": "1.9.47",
+      "version": "1.9.48",
       "file": "kuwo-source.plugin.js",
       "category": "common",
       "topQuality": "master"
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.62",
+      "version": "1.9.63",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.40",
+      "version": "1.9.41",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.63",
+      "version": "1.9.64",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
@@ -123,7 +123,7 @@
     },
     {
       "name": "火龙DJ",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "huolongdj-source.plugin.js",
       "category": "djhq",
       "topQuality": "flac"
@@ -158,7 +158,7 @@
     },
     {
       "name": "Apple Music",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "file": "apple-music.plugin.js",
       "category": "music",
       "topQuality": "flac"
@@ -214,7 +214,7 @@
     },
     {
       "name": "聚合",
-      "version": "1.9.22",
+      "version": "1.9.23",
       "file": "agg-source.plugin.js",
       "category": "music",
       "topQuality": "master"
