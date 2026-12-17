@@ -4,7 +4,7 @@
         {
             "name": "QQ音乐",
             "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
-            "version": "1.9.55"
+            "version": "1.9.56"
         },
         {
             "name": "酷我音乐",
@@ -29,7 +29,7 @@
         {
             "name": "汽水音乐",
             "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-            "version": "1.9.62"
+            "version": "1.9.63"
         },
         {
             "name": "B站",

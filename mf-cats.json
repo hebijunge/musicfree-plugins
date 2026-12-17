@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.55",
+      "version": "1.9.56",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": "master"
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.62",
+      "version": "1.9.63",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
