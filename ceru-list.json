@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:17:14.107Z",
+  "generatedAt": "2026-12-20T23:40:46.628Z",
   "count": 55,
   "plugins": [
     {
@@ -530,7 +530,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "2.0.4",
+      "version": "2.0.5",
       "file": "migu.ceru.js",
       "description": "咪咕音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
