@@ -290,6 +290,11 @@
             "name": "YouTube Music",
             "url": "https://30006000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
             "version": "0.1.0"
+        },
+        {
+            "name": "Audius",
+            "url": "https://30006000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/audius-source.plugin.js",
+            "version": "1.0.0"
         }
     ]
 }
