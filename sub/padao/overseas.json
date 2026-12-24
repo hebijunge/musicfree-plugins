@@ -3,12 +3,12 @@
     "plugins": [
         {
             "name": "YouTube Music",
-            "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
             "version": "0.1.0"
         },
         {
             "name": "Audius",
-            "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/audius-source.plugin.js",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/audius-source.plugin.js",
             "version": "1.0.0"
         }
     ]
