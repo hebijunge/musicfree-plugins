@@ -63,6 +63,12 @@ https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfr
 
 在洛雪或兼容 LX 协议的播放器中，通过「自定义源 / LX 导入」安装。
 
+## MyGo Music 插件
+
+仓库：[hebijunge/mygo-music-plugin](https://github.com/hebijunge/mygo-music-plugin)（「合璧音源」，六平台聚合，免登录可用）。
+
+在 MyGo Music → 插件 → + → 从 GitHub 安装 `hebijunge/mygo-music-plugin`，或打开 `mygo-music://install-plugin?repo=hebijunge/mygo-music-plugin`。
+
 ## 常见问题
 
 **MusicFree（Music Free）插件订阅怎么导入？** 打开 MusicFree，进入设置 → 插件设置 → 订阅 → +，粘贴上方订阅地址并保存。
@@ -83,4 +89,4 @@ A subscription hub for **Music Free plugin** subscriptions (MusicFree), **LX Mus
 
 站点分类定义：[categories.json](categories.json)（目录筛选与分类卡片自动读取）；接入说明见站点「接入说明」页签。
 
-四种生态格式互不通用，请按客户端选择对应入口。
+五种生态格式互不通用，请按客户端选择对应入口。
