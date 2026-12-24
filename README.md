@@ -69,6 +69,8 @@ https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfr
 
 在 MyGo Music → 插件 → + → 从 GitHub 安装 `hebijunge/mygo-music-plugin`，或打开 `mygo-music://install-plugin?repo=hebijunge/mygo-music-plugin`。
 
+觉得好用欢迎给插件仓库点 star，支持它进入 MyGo 插件市场前列。
+
 ## 常见问题
 
 **MusicFree（Music Free）插件订阅怎么导入？** 打开 MusicFree，进入设置 → 插件设置 → 订阅 → +，粘贴上方订阅地址并保存。
