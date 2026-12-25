@@ -4,7 +4,7 @@
         {
             "name": "QQ音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qq-source.plugin.js",
-            "version": "1.9.64"
+            "version": "1.9.66"
         },
         {
             "name": "酷我音乐",

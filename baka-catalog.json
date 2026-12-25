@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:40:48.078Z",
+  "generatedAt": "2026-12-25T18:43:40.856Z",
   "count": 56,
   "plugins": [
     {
@@ -1467,7 +1467,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "1.7.15",
+      "version": "1.7.17",
       "file": "qq.js",
       "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/qq.js",
       "id": "org.hebijunge.qq",
