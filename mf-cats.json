@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.67",
+      "version": "1.9.68",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": "master"
@@ -25,7 +25,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.42",
+      "version": "1.9.44",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
