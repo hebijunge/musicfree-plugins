@@ -4,7 +4,7 @@
         {
             "name": "QQ音乐",
             "url": "https://ghpxy.hwinzniej.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
-            "version": "1.9.66"
+            "version": "1.9.65"
         },
         {
             "name": "酷我音乐",
@@ -19,7 +19,7 @@
         {
             "name": "咪咕音乐",
             "url": "https://ghpxy.hwinzniej.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
-            "version": "1.9.42"
+            "version": "1.9.43"
         },
         {
             "name": "网易云音乐",
@@ -39,12 +39,12 @@
         {
             "name": "番茄畅听",
             "url": "https://ghpxy.hwinzniej.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-source.plugin.js",
-            "version": "1.4.0"
+            "version": "1.4.1"
         },
         {
             "name": "番茄畅听·有声书",
             "url": "https://ghpxy.hwinzniej.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
-            "version": "1.2.0"
+            "version": "1.2.1"
         },
         {
             "name": "DJ多多",
@@ -124,7 +124,7 @@
         {
             "name": "蜻蜓FM",
             "url": "https://ghpxy.hwinzniej.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qingting-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.1.1"
         },
         {
             "name": "喜马拉雅",
