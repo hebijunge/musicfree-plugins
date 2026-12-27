@@ -1,70 +1,83 @@
 {
-    "desc": "DJ 高音质 · 支持 128k 及以上音质的 DJ 与电音源",
-    "plugins": [
-        {
-            "name": "DJ多多",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djduoduo-source.plugin.js",
-            "version": "1.1.0"
-        },
-        {
-            "name": "Y2002电音",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/y2002-source.plugin.js",
-            "version": "1.1.1"
-        },
-        {
-            "name": "火龙DJ",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/huolongdj-source.plugin.js",
-            "version": "1.0.5"
-        },
-        {
-            "name": "DJ串烧集",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djcsj-source.plugin.js",
-            "version": "1.0.1"
-        },
-        {
-            "name": "DJ秀",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djshow.plugin.js",
-            "version": "1.0.6"
-        },
-        {
-            "name": "清风DJ",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ddddj-source.plugin.js",
-            "version": "1.3.1"
-        },
-        {
-            "name": "DJ766",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/dj766-source.plugin.js",
-            "version": "1.4.4"
-        },
-        {
-            "name": "82DJ",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/82dj-source.plugin.js",
-            "version": "1.2.4"
-        },
-        {
-            "name": "QQDJ",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qqdjs-source.plugin.js",
-            "version": "1.2.3"
-        },
-        {
-            "name": "宝贝DJ",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bibdj-source.plugin.js",
-            "version": "1.3.1"
-        },
-        {
-            "name": "魅力DJ",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djmei-source.plugin.js",
-            "version": "1.0.4"
-        },
-        {
-            "name": "DJ娱乐",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djyule-source.plugin.js",
-            "version": "1.3.1"
-        },
-        {
-            "name": "小熊电音",
-            "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xxedm-source.plugin.js",
-            "version": "1.0.4"
-        }
-    ]
+  "desc": "DJ 高音质 · 支持 128k 及以上音质的 DJ 与电音源",
+  "plugins": [
+    {
+      "name": "DJ多多",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djduoduo-source.plugin.js",
+      "version": "1.1.0",
+      "sha256": "1b8c8b30292a241c8e660e81f6fbb202e718167d0f9f3d9ca6462a56be90b440"
+    },
+    {
+      "name": "Y2002电音",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/y2002-source.plugin.js",
+      "version": "1.1.1",
+      "sha256": "ccc3a3143046eb975063ed5bae2d9ee48746fb64a7ce31859b96da687a545566"
+    },
+    {
+      "name": "火龙DJ",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/huolongdj-source.plugin.js",
+      "version": "1.0.5",
+      "sha256": "cbaf9a1b0279cdb6c0b5fcd65e25eadbf8e4c149bda4f68dafd7b0afd1bcdc46"
+    },
+    {
+      "name": "DJ串烧集",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djcsj-source.plugin.js",
+      "version": "1.0.1",
+      "sha256": "9f6c68bced9cafef54d9045363337331b5ee3cd0c4e8ffa6c36fd20c96cc1970"
+    },
+    {
+      "name": "DJ秀",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djshow.plugin.js",
+      "version": "1.0.6",
+      "sha256": "7541b787d166f357e21f996cc8807d93faf8f156677a0f048c59aa5bd8cc5edb"
+    },
+    {
+      "name": "清风DJ",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ddddj-source.plugin.js",
+      "version": "1.3.1",
+      "sha256": "d8bb278984e9140212d658b938693c8f21c50f8285036841c4271c4acd5403b3"
+    },
+    {
+      "name": "DJ766",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/dj766-source.plugin.js",
+      "version": "1.4.4",
+      "sha256": "0872c009cf22051502ab4001133d3329f8c30f101497c11261221e33d3f710c1"
+    },
+    {
+      "name": "82DJ",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/82dj-source.plugin.js",
+      "version": "1.2.4",
+      "sha256": "79afac32cb15995d642a5fbd25e9e3b120210837b556a509c794435049a179ad"
+    },
+    {
+      "name": "QQDJ",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qqdjs-source.plugin.js",
+      "version": "1.2.3",
+      "sha256": "fd34f8d57045a7495bb9364cdd30cf7f0b4a903d49309b3a11ca4f755ec9b96b"
+    },
+    {
+      "name": "宝贝DJ",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bibdj-source.plugin.js",
+      "version": "1.3.1",
+      "sha256": "8cce4f8b5628785a44e607970df9290875fbd90128fc058c503d6dcec9963a3c"
+    },
+    {
+      "name": "魅力DJ",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djmei-source.plugin.js",
+      "version": "1.0.4",
+      "sha256": "c218770f383f3beac9edaf6e6f2a475179241193e6b8a529a776ff5cd4ecada3"
+    },
+    {
+      "name": "DJ娱乐",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djyule-source.plugin.js",
+      "version": "1.3.1",
+      "sha256": "eae04301335c17a3fe5377df1d0e897eb256eece1d4a01bdb226545fadd9e3ac"
+    },
+    {
+      "name": "小熊电音",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xxedm-source.plugin.js",
+      "version": "1.0.4",
+      "sha256": "72714bdcb8f3b2171c49e713366a639ad722be71cacd38ae4fa1add0e41ab104"
+    }
+  ]
 }
