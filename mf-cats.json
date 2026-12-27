@@ -18,7 +18,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.63",
+      "version": "1.9.66",
       "file": "kugou-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -39,7 +39,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "1.9.64",
+      "version": "1.9.78",
       "file": "qishui-source.plugin.js",
       "category": "common",
       "topQuality": "flac"
