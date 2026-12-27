@@ -4,22 +4,22 @@
         {
             "name": "QQ音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qq-source.plugin.js",
-            "version": "1.9.66"
+            "version": "1.9.65"
         },
         {
             "name": "酷我音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kuwo-source.plugin.js",
-            "version": "1.9.49"
+            "version": "1.9.51"
         },
         {
             "name": "酷狗音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kugou-source.plugin.js",
-            "version": "1.9.63"
+            "version": "1.9.65"
         },
         {
             "name": "咪咕音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/migu-source.plugin.js",
-            "version": "1.9.42"
+            "version": "1.9.43"
         },
         {
             "name": "网易云音乐",
@@ -29,7 +29,7 @@
         {
             "name": "汽水音乐",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qishui-source.plugin.js",
-            "version": "1.9.64"
+            "version": "1.9.77"
         },
         {
             "name": "B站",
@@ -39,12 +39,12 @@
         {
             "name": "番茄畅听",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-source.plugin.js",
-            "version": "1.4.0"
+            "version": "1.4.1"
         },
         {
             "name": "番茄畅听·有声书",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-audio-source.plugin.js",
-            "version": "1.2.0"
+            "version": "1.2.1"
         },
         {
             "name": "DJ多多",
@@ -99,7 +99,7 @@
         {
             "name": "猫耳FM",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/missevan-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.2.0"
         },
         {
             "name": "DJ串烧集",
@@ -124,7 +124,7 @@
         {
             "name": "蜻蜓FM",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qingting-source.plugin.js",
-            "version": "1.1.0"
+            "version": "1.1.1"
         },
         {
             "name": "喜马拉雅",
@@ -154,7 +154,7 @@
         {
             "name": "聚合",
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/agg-source.plugin.js",
-            "version": "1.9.23"
+            "version": "1.9.24"
         },
         {
             "name": "JOOX音乐",
