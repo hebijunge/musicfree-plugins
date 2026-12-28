@@ -3,67 +3,67 @@
   "plugins": [
     {
       "name": "5sing",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/5sing-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/5sing-source.plugin.js",
       "version": "1.0.2",
       "sha256": "8d5b8eef39c4d67b42abfd2c7157c1b96232a81142e09bce76ca11611a17f9b6"
     },
     {
       "name": "千千音乐",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qianqian-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qianqian-source.plugin.js",
       "version": "1.1.2",
       "sha256": "88faf3f6e5dd2227ff703fd4a73c733ad79e302c681db72e5259a654e2bdceb1"
     },
     {
       "name": "一听音乐",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/1ting-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/1ting-source.plugin.js",
       "version": "1.1.0",
       "sha256": "d1ab650d7da414783fcf817af63470060f7c56fc6f4a2dce372d700033befd90"
     },
     {
       "name": "街声",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/streetvoice-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/streetvoice-source.plugin.js",
       "version": "1.1.1",
       "sha256": "ec8cf3926fe238e667a799a656b15db13113b1adcbd710d3a41b2353d98ccec4"
     },
     {
       "name": "快音",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuaiyin-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuaiyin-source.plugin.js",
       "version": "1.0.4",
       "sha256": "a23d7c22e470936ced46eed544a2cff3b84a777f4758feb65b3c820839c2e1d7"
     },
     {
       "name": "Apple Music",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/apple-music.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/apple-music.plugin.js",
       "version": "1.0.4",
       "sha256": "a6252a293b94e005ff6c7afdc70f8cd1f58618263ef111a7e7c1147ee04cf0ea"
     },
     {
       "name": "华为音乐",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/hwmusic-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/hwmusic-source.plugin.js",
       "version": "1.0.4",
       "sha256": "b44a24a1ade27dcd1d8ff1862d493f02cf656e77e426b83728f0416ce1295a71"
     },
     {
       "name": "Jamendo",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/jamendo-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/jamendo-source.plugin.js",
       "version": "1.0.4",
       "sha256": "5b464229bd074186ef09a1218fdb8e7f321f00a065e6b3744578c992d4c51a9f"
     },
     {
       "name": "聚合",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/agg-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/agg-source.plugin.js",
       "version": "1.9.25",
       "sha256": "25c5bb8f32f3f261200e7a50e6217f875e6fb388d417018b7136a629c7fed967"
     },
     {
       "name": "JOOX音乐",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/joox-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/joox-source.plugin.js",
       "version": "1.1.8",
       "sha256": "b3dfea9646c5e9ee2398f800caacb9135e3e8dc109cbd563aa1e99162f31eb30"
     },
     {
       "name": "好听轻音乐",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/htqyy-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/htqyy-source.plugin.js",
       "version": "1.2.4",
       "sha256": "b603f55d3b5ff0e49c294d545251449f4a9ef5ec9e4a2f18ea7e23417e48b9d5"
     }

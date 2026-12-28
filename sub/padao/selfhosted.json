@@ -3,7 +3,7 @@
   "plugins": [
     {
       "name": "自建音乐库（Subsonic）",
-      "url": "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/subsonic-source.plugin.js",
+      "url": "https://proxy.gitwarp.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/subsonic-source.plugin.js",
       "version": "1.0.0",
       "sha256": "666385af9dbd2fd51308bbbea385bc7a1ffef0e6d070253ef62608dca35a737e"
     }
