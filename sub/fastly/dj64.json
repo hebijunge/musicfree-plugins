@@ -84,12 +84,6 @@
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bobidj-source.plugin.js",
             "version": "1.1.1",
             "sha256": "7f01e7f62abb5a551f16ec57b3aa011b38aff8d924543f450585f452a6291e38"
-        },
-        {
-            "name": "Radio Browser",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/radio-browser.plugin.js",
-            "version": "1.0.0",
-            "sha256": "59efa0f682fd7c6a8cdccaf3bd1b9564ba98099c9c3f55a65efc08473f781f8f"
         }
     ]
 }

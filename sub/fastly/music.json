@@ -66,12 +66,6 @@
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/htqyy-source.plugin.js",
             "version": "1.2.4",
             "sha256": "b603f55d3b5ff0e49c294d545251449f4a9ef5ec9e4a2f18ea7e23417e48b9d5"
-        },
-        {
-            "name": "Radio Browser",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/radio-browser.plugin.js",
-            "version": "1.0.0",
-            "sha256": "59efa0f682fd7c6a8cdccaf3bd1b9564ba98099c9c3f55a65efc08473f781f8f"
         }
     ]
 }

@@ -78,12 +78,6 @@
             "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/xxedm-source.plugin.js",
             "version": "1.0.4",
             "sha256": "72714bdcb8f3b2171c49e713366a639ad722be71cacd38ae4fa1add0e41ab104"
-        },
-        {
-            "name": "Radio Browser",
-            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/radio-browser.plugin.js",
-            "version": "1.0.0",
-            "sha256": "59efa0f682fd7c6a8cdccaf3bd1b9564ba98099c9c3f55a65efc08473f781f8f"
         }
     ]
 }

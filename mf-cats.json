@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-10T23:44:30.039Z",
-  "count": 59,
+  "count": 60,
   "plugins": [
     {
       "name": "QQ音乐",
@@ -414,6 +414,12 @@
       "file": "audius-source.plugin.js",
       "category": "overseas",
       "topQuality": "320k"
+    },
+    {
+      "name": "Radio Browser",
+      "version": "1.0.0",
+      "file": "radio-browser.plugin.js",
+      "category": "radio"
     }
   ]
 }

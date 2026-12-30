@@ -3,67 +3,67 @@
     "plugins": [
         {
             "name": "番茄畅听·有声书",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-audio-source.plugin.js",
             "version": "1.2.1",
             "sha256": "06b432ccbc60d2e151a53b2356a064c82e33e7a264065875308cf8ffe332d42f"
         },
         {
             "name": "番茄畅听",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-source.plugin.js",
             "version": "1.4.1",
             "sha256": "289951ac9ba6ac328970839cf69a4649d44bbb60d9ba55764b4bdcf998696e4e"
         },
         {
             "name": "懒人听书",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lrts-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/lrts-source.plugin.js",
             "version": "1.2.0",
             "sha256": "79f89c8d80389a67365e6e2052cc49cfae235d29cbb4a70b1762120c3b3b04dc"
         },
         {
             "name": "博看听书",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bokantingshu-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bokantingshu-source.plugin.js",
             "version": "1.0.2",
             "sha256": "2b57d596118281563ca3b1e3681ed29c7a13ea0b695d4253508ccada81cb8981"
         },
         {
             "name": "猫耳FM",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/missevan-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/missevan-source.plugin.js",
             "version": "1.2.0",
             "sha256": "fa2647b01453b6c700be04d5d1ccbfc0a65f4238d5936e40403e8a583885c372"
         },
         {
             "name": "蜻蜓FM",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qingting-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qingting-source.plugin.js",
             "version": "1.1.1",
             "sha256": "3702d09887968e949b817621559c109338b3ca6999074e24c7b5b985e995cc0d"
         },
         {
             "name": "喜马拉雅",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ximalaya-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/ximalaya-source.plugin.js",
             "version": "1.2.6",
             "sha256": "96f3e6a8325d649e31f2aed8fa92b92eab2c9f97243d5b78d18dccdc8abc9df9"
         },
         {
             "name": "荔枝FM",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lizhi-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/lizhi-source.plugin.js",
             "version": "1.0.3",
             "sha256": "b2627a95468c52830ae862ac2931b7729d6a8c2270c1c06b47901de831a8173a"
         },
         {
             "name": "网易云电台",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/neteaseradio-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/neteaseradio-source.plugin.js",
             "version": "1.1.5",
             "sha256": "101fd580061024a08dbf525a86e0ebe97456a14465f43c5a50664aa99ac58f48"
         },
         {
             "name": "CCTV听音",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/cctv-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/cctv-source.plugin.js",
             "version": "1.0.4",
             "sha256": "8ba36d6966b09343ab5a2bc1af5e3efec764b692353267c78d0ff42c8985d4bc"
         },
         {
             "name": "相声评书",
-            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xiangsheng-pingshu-source.plugin.js",
+            "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/xiangsheng-pingshu-source.plugin.js",
             "version": "1.0.3",
             "sha256": "b17d5f16341123d3cbd646c6b448996287a7f30a6a53341d1e1c19ffe76c309e"
         },
