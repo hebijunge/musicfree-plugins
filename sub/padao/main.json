@@ -1,47 +1,53 @@
 {
-  "desc": "常用平台 · QQ音乐 / 酷我 / 酷狗 / 咪咕 / 网易云 / 汽水 / B站",
-  "plugins": [
-    {
-      "name": "QQ音乐",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
-      "version": "1.9.68",
-      "sha256": "33dd1c2c9bcc9b73bcbf0ffc46f42b149fb6c5267a8339941586da998b3a796d"
-    },
-    {
-      "name": "酷我音乐",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
-      "version": "1.9.53",
-      "sha256": "25a0481a26bd89bdaccbfbf1cbe0bbbcd764a05e7c9ae797083bcfffb28195e0"
-    },
-    {
-      "name": "酷狗音乐",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
-      "version": "1.9.66",
-      "sha256": "5a00b05668622a38464f327fc621b1f5af2e481432a7c694a0b1222342bc7687"
-    },
-    {
-      "name": "咪咕音乐",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
-      "version": "1.9.43",
-      "sha256": "108819367e6fe02049ede52fa3b585c044c85f5e67515aa3eafdeaa520f0700c"
-    },
-    {
-      "name": "网易云音乐",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
-      "version": "1.9.75",
-      "sha256": "e6694c97d2f465d9488f3989578021db508b670c7413a04398672f0fd15cc62a"
-    },
-    {
-      "name": "汽水音乐",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-      "version": "1.9.82",
-      "sha256": "c29e3a8cbe7fb5210d29262437293036338bef00ac0e3b7068994cefb8bd5fd9"
-    },
-    {
-      "name": "B站",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
-      "version": "1.1.16",
-      "sha256": "ed752156c4cd419fdecf7e201f2b739c497847bb82ec983e8bce79afb420cc3a"
-    }
-  ]
+    "desc": "常用平台 · QQ音乐 / 酷我 / 酷狗 / 咪咕 / 网易云 / 汽水 / B站",
+    "plugins": [
+        {
+            "name": "QQ音乐",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
+            "version": "1.9.68",
+            "sha256": "33dd1c2c9bcc9b73bcbf0ffc46f42b149fb6c5267a8339941586da998b3a796d"
+        },
+        {
+            "name": "酷我音乐",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
+            "version": "1.9.53",
+            "sha256": "25a0481a26bd89bdaccbfbf1cbe0bbbcd764a05e7c9ae797083bcfffb28195e0"
+        },
+        {
+            "name": "酷狗音乐",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
+            "version": "1.9.66",
+            "sha256": "5a00b05668622a38464f327fc621b1f5af2e481432a7c694a0b1222342bc7687"
+        },
+        {
+            "name": "咪咕音乐",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
+            "version": "1.9.43",
+            "sha256": "108819367e6fe02049ede52fa3b585c044c85f5e67515aa3eafdeaa520f0700c"
+        },
+        {
+            "name": "网易云音乐",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
+            "version": "1.9.75",
+            "sha256": "e6694c97d2f465d9488f3989578021db508b670c7413a04398672f0fd15cc62a"
+        },
+        {
+            "name": "汽水音乐",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
+            "version": "1.9.82",
+            "sha256": "c29e3a8cbe7fb5210d29262437293036338bef00ac0e3b7068994cefb8bd5fd9"
+        },
+        {
+            "name": "B站",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bilibili-source.plugin.js",
+            "version": "1.1.16",
+            "sha256": "ed752156c4cd419fdecf7e201f2b739c497847bb82ec983e8bce79afb420cc3a"
+        },
+        {
+            "name": "Radio Browser",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/radio-browser.plugin.js",
+            "version": "1.0.0",
+            "sha256": "59efa0f682fd7c6a8cdccaf3bd1b9564ba98099c9c3f55a65efc08473f781f8f"
+        }
+    ]
 }

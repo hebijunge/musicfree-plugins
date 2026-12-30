@@ -1,17 +1,23 @@
 {
-  "desc": "海外平台 · YouTube Music 等（需可访问 Google 的网络）",
-  "plugins": [
-    {
-      "name": "YouTube Music",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
-      "version": "0.1.0",
-      "sha256": "2949037500315a6abd41e41fe91c9fe4f7c09dc04037f83b7a142b514ee4527f"
-    },
-    {
-      "name": "Audius",
-      "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/audius-source.plugin.js",
-      "version": "1.0.0",
-      "sha256": "1380b1cf7093cccfeef09c975358d9dde1e0227060a38520c147010f1762478d"
-    }
-  ]
+    "desc": "海外平台 · YouTube Music 等（需可访问 Google 的网络）",
+    "plugins": [
+        {
+            "name": "YouTube Music",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
+            "version": "0.1.0",
+            "sha256": "2949037500315a6abd41e41fe91c9fe4f7c09dc04037f83b7a142b514ee4527f"
+        },
+        {
+            "name": "Audius",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/audius-source.plugin.js",
+            "version": "1.0.0",
+            "sha256": "1380b1cf7093cccfeef09c975358d9dde1e0227060a38520c147010f1762478d"
+        },
+        {
+            "name": "Radio Browser",
+            "url": "https://gh.gpt6666.org/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/radio-browser.plugin.js",
+            "version": "1.0.0",
+            "sha256": "59efa0f682fd7c6a8cdccaf3bd1b9564ba98099c9c3f55a65efc08473f781f8f"
+        }
+    ]
 }

@@ -285,6 +285,11 @@
       "name": "Audius",
       "url": "https://gh.acmsz.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/audius-source.plugin.js",
       "version": "1.0.0"
+    },
+    {
+      "name": "Radio Browser",
+      "url": "https://gh.acmsz.top/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/radio-browser.plugin.js",
+      "version": "1.0.0"
     }
   ]
 }

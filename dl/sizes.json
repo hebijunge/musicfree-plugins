@@ -58,5 +58,6 @@
   "subsonic-source.plugin.js": 70495,
   "ytmusic-source.plugin.js": 105273,
   "audius-source.plugin.js": 26523,
-  "lx.plugin.js": 284331
+  "lx.plugin.js": 284331,
+  "radio-browser.plugin.js": 68702
 }

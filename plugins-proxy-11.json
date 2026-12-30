@@ -295,6 +295,11 @@
       "name": "Audius",
       "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/audius-source.plugin.js",
       "version": "1.0.0"
+    },
+    {
+      "name": "Radio Browser",
+      "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/radio-browser.plugin.js",
+      "version": "1.0.0"
     }
   ]
 }
