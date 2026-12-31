@@ -4,8 +4,8 @@
     {
       "name": "QQ音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
-      "version": "1.9.68",
-      "sha256": "33dd1c2c9bcc9b73bcbf0ffc46f42b149fb6c5267a8339941586da998b3a796d"
+      "version": "1.9.69",
+      "sha256": "82bc532d6bc3898b8394bc7834dfd475ed7d6c92da0d6c28e0c7f3bb31566801"
     },
     {
       "name": "酷我音乐",

@@ -1,5 +1,5 @@
 {
-  "qq-source.plugin.js": 697750,
+  "qq-source.plugin.js": 699444,
   "kuwo-source.plugin.js": 517152,
   "kugou-source.plugin.js": 654395,
   "migu-source.plugin.js": 479345,
@@ -58,6 +58,6 @@
   "subsonic-source.plugin.js": 70495,
   "ytmusic-source.plugin.js": 105273,
   "audius-source.plugin.js": 26523,
-  "lx.plugin.js": 284331,
+  "lx.plugin.js": 288838,
   "radio-browser.plugin.js": 68702
 }
