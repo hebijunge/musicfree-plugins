@@ -182,12 +182,6 @@
       "sha256": "5b464229bd074186ef09a1218fdb8e7f321f00a065e6b3744578c992d4c51a9f"
     },
     {
-      "name": "聚合",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/agg-source.plugin.js",
-      "version": "1.9.25",
-      "sha256": "25c5bb8f32f3f261200e7a50e6217f875e6fb388d417018b7136a629c7fed967"
-    },
-    {
       "name": "JOOX音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/joox-source.plugin.js",
       "version": "1.1.8",

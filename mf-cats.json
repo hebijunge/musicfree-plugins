@@ -213,13 +213,6 @@
       "topQuality": "flac"
     },
     {
-      "name": "聚合",
-      "version": "1.9.25",
-      "file": "agg-source.plugin.js",
-      "category": "music",
-      "topQuality": "master"
-    },
-    {
       "name": "JOOX音乐",
       "version": "1.1.8",
       "file": "joox-source.plugin.js",

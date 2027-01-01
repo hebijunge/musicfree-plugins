@@ -31,21 +31,6 @@
       "topQuality": "320k"
     },
     {
-      "name": "聚合源",
-      "version": "1.0.2",
-      "file": "agg.ceru.js",
-      "description": "聚合源 原生澜音 provider",
-      "author": "hebijunge",
-      "id": "ceru.agg",
-      "category": "music",
-      "qualities": [
-        "128k",
-        "320k",
-        "flac"
-      ],
-      "topQuality": "flac"
-    },
-    {
       "name": "Apple Music",
       "version": "1.0.4",
       "file": "apple-music.ceru.js",
