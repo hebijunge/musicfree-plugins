@@ -5,7 +5,7 @@
       "name": "自建音乐库（Subsonic）",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/subsonic-source.plugin.js",
       "version": "1.0.0",
-      "sha256": "666385af9dbd2fd51308bbbea385bc7a1ffef0e6d070253ef62608dca35a737e"
+      "sha256": "b8a0a33a3230ca6925190a7f28f3ba265909f04e08364060a4207dd4016ef7ec"
     }
   ]
 }

@@ -5,73 +5,73 @@
       "name": "番茄畅听·有声书",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-audio-source.plugin.js",
       "version": "1.2.1",
-      "sha256": "06b432ccbc60d2e151a53b2356a064c82e33e7a264065875308cf8ffe332d42f"
+      "sha256": "0b41ba90919f82e80006c398371c3e7621b34bf524e6c92f439165be8f16c406"
     },
     {
       "name": "番茄畅听",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/fanqie-source.plugin.js",
       "version": "1.4.1",
-      "sha256": "289951ac9ba6ac328970839cf69a4649d44bbb60d9ba55764b4bdcf998696e4e"
+      "sha256": "3fd96ebc1fed6485837397564e6ddf42966b753e07f69b0dc9a3956a49b3f625"
     },
     {
       "name": "懒人听书",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/lrts-source.plugin.js",
       "version": "1.2.0",
-      "sha256": "79f89c8d80389a67365e6e2052cc49cfae235d29cbb4a70b1762120c3b3b04dc"
+      "sha256": "7393f29bc562e1a3b8c5a0b4fb2f91ddd36a67fd6e80250905d386465e8f9015"
     },
     {
       "name": "博看听书",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bokantingshu-source.plugin.js",
       "version": "1.0.2",
-      "sha256": "2b57d596118281563ca3b1e3681ed29c7a13ea0b695d4253508ccada81cb8981"
+      "sha256": "5ba5b1adae15b0243fdda49f13d159f5e51d0424ced571e25f95369e891888bd"
     },
     {
       "name": "猫耳FM",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/missevan-source.plugin.js",
       "version": "1.2.0",
-      "sha256": "fa2647b01453b6c700be04d5d1ccbfc0a65f4238d5936e40403e8a583885c372"
+      "sha256": "d8b2d6989e844d02ef24450dc428b9a413933f06cef1bbcb5badf646e846e07f"
     },
     {
       "name": "蜻蜓FM",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qingting-source.plugin.js",
       "version": "1.1.1",
-      "sha256": "3702d09887968e949b817621559c109338b3ca6999074e24c7b5b985e995cc0d"
+      "sha256": "a66368703cd64e1888a4583b2deefe0a5037dae6900077db1b7d12613c8eea74"
     },
     {
       "name": "喜马拉雅",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/ximalaya-source.plugin.js",
       "version": "1.2.6",
-      "sha256": "96f3e6a8325d649e31f2aed8fa92b92eab2c9f97243d5b78d18dccdc8abc9df9"
+      "sha256": "d49a9a4cc7598d8f25132079a7fef787217f719e00a6cb1bea8e9eed4a7ddc01"
     },
     {
       "name": "荔枝FM",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/lizhi-source.plugin.js",
       "version": "1.0.3",
-      "sha256": "b2627a95468c52830ae862ac2931b7729d6a8c2270c1c06b47901de831a8173a"
+      "sha256": "1753ca3b887efdbaa7ed79cc0de0681fe2341ec632c6f81969258bf578165b8c"
     },
     {
       "name": "网易云电台",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/neteaseradio-source.plugin.js",
       "version": "1.1.5",
-      "sha256": "101fd580061024a08dbf525a86e0ebe97456a14465f43c5a50664aa99ac58f48"
+      "sha256": "005bea0f72e8d10490e1b045d74e242ff78dd15589541fbb89c23f66bee63ee1"
     },
     {
       "name": "CCTV听音",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/cctv-source.plugin.js",
       "version": "1.0.4",
-      "sha256": "8ba36d6966b09343ab5a2bc1af5e3efec764b692353267c78d0ff42c8985d4bc"
+      "sha256": "f7d403fef6b6d676511f1225a182e33a6b64be0e4fb7a635a4b3de7bee8ef956"
     },
     {
       "name": "相声评书",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/xiangsheng-pingshu-source.plugin.js",
       "version": "1.0.3",
-      "sha256": "b17d5f16341123d3cbd646c6b448996287a7f30a6a53341d1e1c19ffe76c309e"
+      "sha256": "d65e4bc6a376fa9352f92ebd85ef5c23375b22ac8eeb95fb0d7c23e25ce4dfe9"
     },
     {
       "name": "Radio Browser",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/radio-browser.plugin.js",
       "version": "1.0.0",
-      "sha256": "59efa0f682fd7c6a8cdccaf3bd1b9564ba98099c9c3f55a65efc08473f781f8f"
+      "sha256": "db4b31a1ed1fcd2b517093c4a5abc6680427b06d10ccd823b6ebb2d2e3fb9c4c"
     }
   ]
 }
