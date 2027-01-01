@@ -52,8 +52,8 @@
     {
       "name": "JOOX音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/joox-source.plugin.js",
-      "version": "1.1.8",
-      "sha256": "d70b01a1a9848dd411b902ee56e7ba9652f82b217976a0e557783e7f0e5baa25"
+      "version": "1.1.9",
+      "sha256": "88791a415f0c37a06a1545b61efa9550657ad06182b29536c3131f5503577490"
     },
     {
       "name": "好听轻音乐",
