@@ -53,7 +53,7 @@
       "name": "网易云电台",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/neteaseradio-source.plugin.js",
       "version": "1.1.5",
-      "sha256": "005bea0f72e8d10490e1b045d74e242ff78dd15589541fbb89c23f66bee63ee1"
+      "sha256": "f0727dc4ee8b3caf874d64bc66dcccea978c14331b410934d3e77caf0964ab92"
     },
     {
       "name": "CCTV听音",
