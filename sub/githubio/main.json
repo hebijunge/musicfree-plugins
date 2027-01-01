@@ -5,37 +5,37 @@
       "name": "QQ音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qq-source.plugin.js",
       "version": "1.9.69",
-      "sha256": "62af84b35dd30ca24e26cc303cd136cb92cd0f36491056ac2a15b78a91091a15"
+      "sha256": "4b9da3ca89305160182ec0fe9b1a5fe9c2af544e38da88de37aae2162b05c802"
     },
     {
       "name": "酷我音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kuwo-source.plugin.js",
       "version": "1.9.53",
-      "sha256": "410416cbd860ff348498277cac83fb5a0ded1284d3b43f5bdf004007f3cf52eb"
+      "sha256": "0d84cae8a165eac3f3e0b92585538418b255c79d51abe2d710936293829dfb3f"
     },
     {
       "name": "酷狗音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kugou-source.plugin.js",
       "version": "1.9.66",
-      "sha256": "018374fa6dbff93d0f04bf92f44da954d3587361c735391a5f22d76a2ae408b2"
+      "sha256": "77d0ae519ac5216b497cf421e5800af085dc1770a8a1989d1cb309e40cc5c76b"
     },
     {
       "name": "咪咕音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/migu-source.plugin.js",
       "version": "1.9.43",
-      "sha256": "9a4dc63543d89d8c69b353fd7d527e678a8db90ac0c3988fa80cccfec1283a14"
+      "sha256": "97fe30c6f6973f18904599b14046942d0b28c397a7a1fb921cde2009b5e5f302"
     },
     {
       "name": "网易云音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/netease-source.plugin.js",
       "version": "1.9.75",
-      "sha256": "ae6f88ea01a1e508b7c3bf26712f7b4a8af475079aba3595d17916ac761d3cb1"
+      "sha256": "043ecfa58cd53f9a198ba0d02fcb11eab025866133363145915a9e4d7d691bc1"
     },
     {
       "name": "汽水音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qishui-source.plugin.js",
       "version": "1.9.82",
-      "sha256": "f5cfc64f49a7e209cdccd34b10e9f7452fc40c2e45e339f344e3d17ae389f7f2"
+      "sha256": "828a089af6f33caedade2040d3ec1566f1d7fc7faa82bb187a8e6b7bfd3fd84c"
     },
     {
       "name": "B站",
