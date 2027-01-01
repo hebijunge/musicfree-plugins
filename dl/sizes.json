@@ -1,10 +1,10 @@
 {
-  "qq-source.plugin.js": 699444,
-  "kuwo-source.plugin.js": 517152,
+  "qq-source.plugin.js": 682197,
+  "kuwo-source.plugin.js": 510566,
   "kugou-source.plugin.js": 654395,
-  "migu-source.plugin.js": 479345,
-  "netease-source.plugin.js": 515168,
-  "qishui-source.plugin.js": 753714,
+  "migu-source.plugin.js": 480148,
+  "netease-source.plugin.js": 509982,
+  "qishui-source.plugin.js": 754471,
   "bilibili-source.plugin.js": 148622,
   "fanqie-source.plugin.js": 149962,
   "fanqie-audio-source.plugin.js": 147618,
@@ -57,6 +57,6 @@
   "subsonic-source.plugin.js": 70495,
   "ytmusic-source.plugin.js": 105273,
   "audius-source.plugin.js": 26523,
-  "lx.plugin.js": 288838,
+  "lx.plugin.js": 273592,
   "radio-browser.plugin.js": 68702
 }

@@ -5,13 +5,13 @@
       "name": "QQ音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.js",
       "version": "1.9.69",
-      "sha256": "82bc532d6bc3898b8394bc7834dfd475ed7d6c92da0d6c28e0c7f3bb31566801"
+      "sha256": "a3011f1d2836390d538845aa2c5259c42b6105b68a7a8dff6aacc0a7f6f7f662"
     },
     {
       "name": "酷我音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.js",
       "version": "1.9.53",
-      "sha256": "25a0481a26bd89bdaccbfbf1cbe0bbbcd764a05e7c9ae797083bcfffb28195e0"
+      "sha256": "5f1902cbc4a7b237081f24f38254781cab2583b6b91e473bf80e5b7b1b286160"
     },
     {
       "name": "酷狗音乐",
@@ -23,19 +23,19 @@
       "name": "咪咕音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/migu-source.plugin.js",
       "version": "1.9.43",
-      "sha256": "108819367e6fe02049ede52fa3b585c044c85f5e67515aa3eafdeaa520f0700c"
+      "sha256": "7764aff65f4e0ee8d101eda17199e96de5bf6c3f8bebd9bc37c168547c62a76a"
     },
     {
       "name": "网易云音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/netease-source.plugin.js",
       "version": "1.9.75",
-      "sha256": "e6694c97d2f465d9488f3989578021db508b670c7413a04398672f0fd15cc62a"
+      "sha256": "ae71376834c64ab36a6fd40212127d8b931e9c03b0c6e058a55d7b3692371e59"
     },
     {
       "name": "汽水音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qishui-source.plugin.js",
       "version": "1.9.82",
-      "sha256": "c29e3a8cbe7fb5210d29262437293036338bef00ac0e3b7068994cefb8bd5fd9"
+      "sha256": "506b56fbcd5fdd7f9c32d1ec6a7ad11a905a7c2a1e8c6db44620fef33f5c9233"
     },
     {
       "name": "B站",
