@@ -5,37 +5,37 @@
       "name": "QQ音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qq-source.plugin.js",
       "version": "1.9.69",
-      "sha256": "bb9c5c689ebea8b2c474ad8a60aa46e9ec8b143365bb44a28057d6379975a23b"
+      "sha256": "de6665d043de570850c2ce197ad0d61678041edfd152dc47b2eeb5e6dc74cbc3"
     },
     {
       "name": "酷我音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kuwo-source.plugin.js",
       "version": "1.9.53",
-      "sha256": "9f617345e00ec1273e4035343b1802312b191817f3b734a0abf55cf8bed12d2a"
+      "sha256": "661a1d1f1da82270ff558804022e1f30bb56f4c46a64049351273b75c6651510"
     },
     {
       "name": "酷狗音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kugou-source.plugin.js",
       "version": "1.9.66",
-      "sha256": "5f0ea38f95f4a076285fb12bb48eb29e8a5749d3813f61f84b8bd75592971fe5"
+      "sha256": "f4eca778b429f21e5f47b32ecd286655a3c4a9c94b6a41df37df597c7e78b290"
     },
     {
       "name": "咪咕音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/migu-source.plugin.js",
       "version": "1.9.43",
-      "sha256": "19515d4c8a572ec281af3e86e49d25d726567a1284e99f1b68892d34097109b3"
+      "sha256": "aa2b5efff80c6277852afcfde65b275942a582a14ba3b79cb00abf2e15a89114"
     },
     {
       "name": "网易云音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/netease-source.plugin.js",
       "version": "1.9.75",
-      "sha256": "fd76865b12b90b8cc06610f965587229a38d8edb36d3bcf487b0e82529990f4f"
+      "sha256": "482cf7e4557f871ba56b92b4875f7913b25dfcc9a03e4c5a31b4bbf69db04372"
     },
     {
       "name": "汽水音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qishui-source.plugin.js",
       "version": "1.9.82",
-      "sha256": "e16a722d8df62caed037c67ef066733b688b0d86863d4ed6eb912441a53c1788"
+      "sha256": "cd01956309eac351b5061d250ea5369c648e4d28b10ea69aa9fc22d47d02ad56"
     },
     {
       "name": "B站",
@@ -185,7 +185,7 @@
       "name": "JOOX音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/joox-source.plugin.js",
       "version": "1.1.8",
-      "sha256": "38fa929a0b058e2b65dae8c3356551b4035665e482af0ba694216c10fa25e8b7"
+      "sha256": "29fb27cbea718cd9a9fb1cc0d4d796333d7d067e38553fa27c58ecaa86cb32fa"
     },
     {
       "name": "djuu DJ",

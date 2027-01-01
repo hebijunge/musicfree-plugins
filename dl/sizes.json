@@ -1,10 +1,10 @@
 {
-  "qq-source.plugin.js": 595795,
-  "kuwo-source.plugin.js": 480932,
-  "kugou-source.plugin.js": 636483,
-  "migu-source.plugin.js": 471373,
-  "netease-source.plugin.js": 421805,
-  "qishui-source.plugin.js": 712612,
+  "qq-source.plugin.js": 594647,
+  "kuwo-source.plugin.js": 482057,
+  "kugou-source.plugin.js": 648095,
+  "migu-source.plugin.js": 468508,
+  "netease-source.plugin.js": 427748,
+  "qishui-source.plugin.js": 718183,
   "bilibili-source.plugin.js": 148622,
   "fanqie-source.plugin.js": 149962,
   "fanqie-audio-source.plugin.js": 147618,
@@ -29,7 +29,7 @@
   "neteaseradio-source.plugin.js": 73600,
   "cctv-source.plugin.js": 36312,
   "jamendo-source.plugin.js": 45487,
-  "joox-source.plugin.js": 78325,
+  "joox-source.plugin.js": 77046,
   "djuu-source.plugin.js": 60145,
   "xiangsheng-pingshu-source.plugin.js": 32750,
   "pgdjz-source.plugin.js": 33541,
@@ -57,6 +57,6 @@
   "subsonic-source.plugin.js": 70495,
   "ytmusic-source.plugin.js": 105273,
   "audius-source.plugin.js": 26523,
-  "lx.plugin.js": 278956,
+  "lx.plugin.js": 278135,
   "radio-browser.plugin.js": 68702
 }
