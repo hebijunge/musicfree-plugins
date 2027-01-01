@@ -4,8 +4,8 @@
     {
       "name": "QQ音乐",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qq-source.plugin.js",
-      "version": "1.9.70",
-      "sha256": "32a6f7666508aa21609e40055f8d670e82f582bea7ac0f5c240152bcc38e8c3e"
+      "version": "1.9.71",
+      "sha256": "0a4ba90ece2b1e0176a7ffd7deba79605b7cbe18adb6f2c9b9206f0ade2fc2cf"
     },
     {
       "name": "酷我音乐",
@@ -28,8 +28,8 @@
     {
       "name": "网易云音乐",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/netease-source.plugin.js",
-      "version": "1.9.76",
-      "sha256": "c385fb54971dc13b7bf8d5cb9bf69b68f14c812cc5621cb7d42f9cd40341ebcf"
+      "version": "1.9.77",
+      "sha256": "96578c7a1833b486cf83def80343271da6493e6379e258cf62affac9631130ac"
     },
     {
       "name": "汽水音乐",
@@ -167,7 +167,7 @@
       "name": "网易云电台",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/neteaseradio-source.plugin.js",
       "version": "1.1.5",
-      "sha256": "dabd90357e28f50e15bb0cfe05fafc6b68859f6ee8f6edc1798f74082d72f583"
+      "sha256": "9f8bb5227aaac7a624e255b2bc6e6533038de91c1f7c41916f1bafcb81859ae6"
     },
     {
       "name": "CCTV听音",
@@ -233,7 +233,7 @@
       "name": "QQDJ",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qqdjs-source.plugin.js",
       "version": "1.2.3",
-      "sha256": "1b22254e084a39dc718e6f30f118f5be25eb488243ef5b40513bc934b7513f84"
+      "sha256": "51c313bbb720e46154c09029cf93cdca3dab1f18a10b2e2bbbdaba33671cc41f"
     },
     {
       "name": "36DJ",
