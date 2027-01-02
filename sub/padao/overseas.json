@@ -3,7 +3,7 @@
   "plugins": [
     {
       "name": "YouTube Music",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/ytmusic-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ytmusic-source.plugin.js",
       "version": "0.1.0",
       "sha256": "c1e5c1c7f2e794216f7c30aacae15720313da984f0a7bcfae6853f7fda85f094"
     }

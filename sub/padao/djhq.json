@@ -3,79 +3,79 @@
   "plugins": [
     {
       "name": "DJ多多",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djduoduo-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djduoduo-source.plugin.js",
       "version": "1.1.0",
       "sha256": "e544d38c9ac7c8dafcdb089103045439856b957dfac62484e585ae6c388f5495"
     },
     {
       "name": "Y2002电音",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/y2002-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/y2002-source.plugin.js",
       "version": "1.1.1",
       "sha256": "e649a93173c76c53cd0b24e57fbd6f73c608d608a4641d318258242b4af8e53d"
     },
     {
       "name": "火龙DJ",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/huolongdj-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/huolongdj-source.plugin.js",
       "version": "1.0.5",
       "sha256": "45e1f7a9ec59568709cf2560e844d9da712c898cf1dc4c56c0884cc0b1e577ae"
     },
     {
       "name": "DJ串烧集",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djcsj-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djcsj-source.plugin.js",
       "version": "1.0.1",
       "sha256": "6ff2bef0c8eb4c7f2a67b72cdebb8c6bde967191a693bd56ea0a3084baaa420f"
     },
     {
       "name": "DJ秀",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djshow.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djshow.plugin.js",
       "version": "1.0.6",
       "sha256": "0a854445ca3b4fc34ba487cdda9aefff242e7f97006bd11307764cf8300d6c06"
     },
     {
       "name": "清风DJ",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/ddddj-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ddddj-source.plugin.js",
       "version": "1.3.1",
       "sha256": "b92c3f637567ddc89b5234e9755ce32020f79fbd247313447cf8881c5649f23f"
     },
     {
       "name": "DJ766",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/dj766-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/dj766-source.plugin.js",
       "version": "1.4.4",
       "sha256": "bfa3260d49c27abdeaa06c020b2e49454a26e321342a50f19b9a00f7321ebf4e"
     },
     {
       "name": "82DJ",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/82dj-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/82dj-source.plugin.js",
       "version": "1.2.4",
       "sha256": "cbadb8d6ed8d030798aadef452f7108c23fcc59cfcafe2cb521f541264f993cc"
     },
     {
       "name": "QQDJ",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qqdjs-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qqdjs-source.plugin.js",
       "version": "1.2.3",
       "sha256": "2d2acf9b8e3d91011ffc95fed173e383240ccb933a8b96b02be954a6472423b2"
     },
     {
       "name": "宝贝DJ",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/bibdj-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bibdj-source.plugin.js",
       "version": "1.3.1",
       "sha256": "c76ccec904233285df905f4e5e9f65efbab593b6b96deb543ba0c101d47920c9"
     },
     {
       "name": "魅力DJ",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djmei-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djmei-source.plugin.js",
       "version": "1.0.4",
       "sha256": "b95e273e31c8415aa896f1a1390e25f232b5bc95b16a77ffced92743f402d154"
     },
     {
       "name": "DJ娱乐",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/djyule-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/djyule-source.plugin.js",
       "version": "1.3.1",
       "sha256": "aa9c37609e962aaf51f402e872631be6f4276102c23dfddd911ee3cdcbc012ec"
     },
     {
       "name": "小熊电音",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/xxedm-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xxedm-source.plugin.js",
       "version": "1.0.4",
       "sha256": "9e52c7ce1293c1396175a3d59e0d52c21f79b32737e36b91e0b9bb738da36fe7"
     }

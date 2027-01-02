@@ -3,7 +3,7 @@
   "plugins": [
     {
       "name": "自建音乐库（Subsonic）",
-      "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/subsonic-source.plugin.js",
+      "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/subsonic-source.plugin.js",
       "version": "1.0.0",
       "sha256": "b8a0a33a3230ca6925190a7f28f3ba265909f04e08364060a4207dd4016ef7ec"
     }
