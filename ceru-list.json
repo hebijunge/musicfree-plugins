@@ -429,7 +429,7 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "file": "joox.ceru.js",
       "description": "支持音质：128k/320k/flac（含官方签名通道兜底）",
       "author": "hebijunge",
@@ -457,7 +457,7 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "2.0.15",
+      "version": "2.0.16",
       "file": "kugou.ceru.js",
       "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
       "author": "hebijunge",
@@ -473,7 +473,7 @@
     },
     {
       "name": "酷我音乐",
-      "version": "2.0.14",
+      "version": "2.0.15",
       "file": "kuwo.ceru.js",
       "description": "酷我音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -515,7 +515,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "2.0.5",
+      "version": "2.0.6",
       "file": "migu.ceru.js",
       "description": "咪咕音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -629,7 +629,7 @@
     },
     {
       "name": "汽水音乐",
-      "version": "2.0.16",
+      "version": "2.0.17",
       "file": "qishui.ceru.js",
       "description": "汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
@@ -644,7 +644,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.0.23",
+      "version": "2.0.24",
       "file": "qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",
