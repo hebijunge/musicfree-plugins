@@ -2,7 +2,7 @@ exports.manifest = {
   "manifestVersion": 3,
   "id": "ceru.migu",
   "name": "咪咕音乐",
-  "version": "2.1.9",
+  "version": "2.1.12",
   "description": "咪咕音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
   "author": "hebijunge",
   "engines": {

@@ -2,7 +2,7 @@ exports.manifest = {
   manifestVersion: 2,
   id: 'ceru.joox',
   name: 'JOOX音乐',
-  version: '1.1.7',
+  version: '1.1.9',
   description: '支持音质：128k/320k/flac（含官方签名通道兜底）',
   author: 'hebijunge',
   engines: { hostApi: '^2.0.0', logicRuntime: 'ceru-js@1' },

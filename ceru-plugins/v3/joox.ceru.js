@@ -2,7 +2,7 @@ exports.manifest = {
   "manifestVersion": 3,
   "id": "ceru.joox",
   "name": "JOOX音乐",
-  "version": "1.1.8",
+  "version": "1.1.10",
   "description": "支持音质：128k/320k/flac",
   "author": "hebijunge",
   "engines": {

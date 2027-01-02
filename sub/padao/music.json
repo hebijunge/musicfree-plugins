@@ -52,8 +52,8 @@
     {
       "name": "JOOX音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/joox-source.plugin.js",
-      "version": "1.1.13",
-      "sha256": "02f6b3d04fd264f2f22456545db1378e3550ec98c49c896825102cf867a8aba1"
+      "version": "1.1.15",
+      "sha256": "d70955d0de8577e2c0a6d1ae80d3c6658d0c93b7807d3da4bd2318d3fceb0a37"
     },
     {
       "name": "好听轻音乐",
