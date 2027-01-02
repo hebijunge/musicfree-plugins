@@ -37,9 +37,9 @@
 | 洛雪 LX | **薄荷音乐/MintMusic**：UI 与交互参考 CeruMusic 的设计理念，自带部分音源 ，支持导入洛雪（LX Music插件|  Android | [GitHub Releases](https://github.com/kingmuchen/Mint-Music/releases) |
 | CeruMusic | **Mio-Music/薄荷音乐**：复刻CeruMusic，支持Dlna，支持 澜音和洛雪插件 | Windows / macOS / Android / Linux   | [GitHub Releases](https://github.com/Mio888888/Mio-Music/releases) |
 | MusicFree | **CTZZG/MusicFree**：和原版不能共存 |   Android   | [GitHub Releases](https://github.com/CTZZG/MusicFree/releases)·[PC版](https://github.com/CTZZG/MusicFreeDesktop-1) |
-| MusicFree/Baka | **Toskysun/MusicFree**：TSS版，支持Baka music音源 |  Android/iOS  | [GitHub Releases](https://github.com/Toskysun/MusicFree/releases) |
-| MusicFree | **MusicWEP**：musicfree的windows重写版本，比原版减少了50%内存占用 |  Android /windows  | [GitHub Releases](https://github.com/WEP-56/MusicWEP/releases) |
-| 洛雪 LX | **AnhePlayer**： |  Android/windows  | [GitHub Releases](https://github.com/raclen/OuterTune/releases)·[PC版](https://github.com/raclen/AnhePlayer-Desktop)|
+| MusicFree/Baka | **Toskysun/MusicFree**：TSS版，支持Baka music音源 |  Android / iOS  | [GitHub Releases](https://github.com/Toskysun/MusicFree/releases) |
+| MusicFree | **MusicWEP**：musicfree的windows重写版本，比原版减少了50%内存占用 |  Android / windows  | [GitHub Releases](https://github.com/WEP-56/MusicWEP/releases) |
+| 洛雪 LX | **AnhePlayer**： |  Android / windows  | [GitHub Releases](https://github.com/raclen/OuterTune/releases)·[PC版](https://github.com/raclen/AnhePlayer-Desktop)|
 | 洛雪 LX | **UniBeatMusic**：类似洛雪音乐并支持其插件 |  Android  | [GitHub Releases](https://github.com/ccccshark/UniBeatMusic/releases) |
 
 兼容提示：澜音手机版与 BakaMusic 也能导入洛雪 LX 脚本；各生态插件格式互不通用，请按宿主选择对应入口。
