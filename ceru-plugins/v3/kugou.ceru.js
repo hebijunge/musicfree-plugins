@@ -2,7 +2,7 @@ exports.manifest = {
   "manifestVersion": 3,
   "id": "ceru.kugou",
   "name": "酷狗音乐",
-  "version": "2.1.14",                                                                                                                                                                                                                                                                                    
+  "version": "2.1.15",                                                                                                                                                                                                                                                                                    
   "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
   "author": "hebijunge",
   "engines": {

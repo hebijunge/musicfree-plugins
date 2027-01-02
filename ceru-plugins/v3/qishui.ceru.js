@@ -2,7 +2,7 @@ exports.manifest = {
   "manifestVersion": 3,
   "id": "ceru.qishui",
   "name": "汽水音乐",
-  "version": "2.1.16",
+  "version": "2.1.17",
   "description": "汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）",
   "author": "hebijunge",
   "engines": {

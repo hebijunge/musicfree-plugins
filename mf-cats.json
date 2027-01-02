@@ -25,7 +25,7 @@
     },
     {
       "name": "咪咕音乐",
-      "version": "1.9.48",
+      "version": "1.9.49",
       "file": "migu-source.plugin.js",
       "category": "common",
       "topQuality": "flac24bit"
@@ -214,7 +214,7 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "file": "joox-source.plugin.js",
       "category": "music",
       "topQuality": "master"

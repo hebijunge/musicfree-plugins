@@ -2,7 +2,7 @@ exports.manifest = {
   manifestVersion: 2,
   id: 'ceru.migu',
   name: '咪咕音乐',
-  version: '2.0.6',
+  version: '2.0.7',
   description: '咪咕音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）',
   author: 'hebijunge',
   engines: { hostApi: '^2.0.0', logicRuntime: 'ceru-js@1' },

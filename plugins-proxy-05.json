@@ -4,7 +4,7 @@
     {
       "name": "QQ音乐",
       "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
-      "version": "1.9.68"
+      "version": "1.9.74"
     },
     {
       "name": "酷我音乐",
@@ -19,17 +19,17 @@
     {
       "name": "咪咕音乐",
       "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
-      "version": "1.9.43"
+      "version": "1.9.49"
     },
     {
       "name": "网易云音乐",
       "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
-      "version": "1.9.75"
+      "version": "1.9.80"
     },
     {
       "name": "汽水音乐",
       "url": "https://ghproxy.053000.xyz/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-      "version": "1.9.82"
+      "version": "1.9.88"
     },
     {
       "name": "B站",

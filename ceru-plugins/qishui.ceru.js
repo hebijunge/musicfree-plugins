@@ -2,7 +2,7 @@ exports.manifest = {
   manifestVersion: 2,
   id: 'ceru.qishui',
   name: '汽水音乐',
-  version: '2.0.17',
+  version: '2.0.18',
   description: '汽水音乐音源（匿名全库搜索 / 取链 / 歌词 / 榜单 / 歌单）',
   author: 'hebijunge',
   engines: { hostApi: '^2.0.0', logicRuntime: 'ceru-js@1' },

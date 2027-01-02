@@ -5,37 +5,37 @@
       "name": "QQ音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.js",
       "version": "1.9.74",
-      "sha256": "6bf4344ab161425dee1f36fa26cfd5b3ccaa5089ad705e585b4d7734371a9d07"
+      "sha256": "a7920d6419f493897e5f9ec291e0906b87b878da7dd42807f9bc3185fe5ffc57"
     },
     {
       "name": "酷我音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.js",
       "version": "1.9.58",
-      "sha256": "dbcace95e25157a5bcd16b2bffbca3302158830b3862afbfdec735a5be6cac42"
+      "sha256": "ea89d4cd231e3cc6ba059b86041194b8a688b01fc7e6f3df640d802b8055b5f3"
     },
     {
       "name": "酷狗音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kugou-source.plugin.js",
       "version": "1.9.70",
-      "sha256": "bf9b646782838853222577ce0befddd5a8c3bd143b84d23cb79b2aaefd798b76"
+      "sha256": "6063c336bd7a3963be89930c147565d2c912e07e5ef926c8e8c64142f7689bb2"
     },
     {
       "name": "咪咕音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/migu-source.plugin.js",
-      "version": "1.9.48",
-      "sha256": "1212eab0ef7d737d808858fff82aacc685a8acf96b54842e4870d565bbfa876a"
+      "version": "1.9.49",
+      "sha256": "615ea31659d5a55f50e38a09e3b9fcf1d0d74d733d448216483da5410fcc24cd"
     },
     {
       "name": "网易云音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/netease-source.plugin.js",
       "version": "1.9.80",
-      "sha256": "a748a17a5a3d0b232f67c0e7242ed164d24e92c151e5a3a22e15b9d6e2dd6a78"
+      "sha256": "34ebb3839b023d2183af216f3c6813602ac0efa483cbec3074da2c55ea75544c"
     },
     {
       "name": "汽水音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qishui-source.plugin.js",
       "version": "1.9.88",
-      "sha256": "f4afd9c3aa61d995f90010bef40cb1c76e90a4b871a2385eb4ff36784260dc97"
+      "sha256": "2e24dc1e193f8cecac3eba637672ab2b6e4216c9ad97ebdf20dcd7e222f82b54"
     },
     {
       "name": "B站",
@@ -184,8 +184,8 @@
     {
       "name": "JOOX音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/joox-source.plugin.js",
-      "version": "1.1.11",
-      "sha256": "62eaa81dc680893d742164004bdfc52acf609ae6a6d4b4bbc53bb00e88328963"
+      "version": "1.1.12",
+      "sha256": "2669358a73854142c48144ac1817919767449524396119ea676a038299a39025"
     },
     {
       "name": "djuu DJ",
