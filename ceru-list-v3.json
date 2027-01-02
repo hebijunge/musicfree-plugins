@@ -644,18 +644,19 @@
     },
     {
       "name": "JOOX音乐",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "file": "v3/joox.ceru.js",
-      "description": "支持音质：128k/320k/flac",
+      "description": "支持音质：128k/320k/flac/master",
       "author": "hebijunge",
       "id": "ceru.joox",
       "category": "music",
       "qualities": [
         "128k",
         "320k",
-        "flac"
+        "flac",
+        "master"
       ],
-      "topQuality": "flac",
+      "topQuality": "master",
       "manifestVersion": 3,
       "homeSections": []
     },
