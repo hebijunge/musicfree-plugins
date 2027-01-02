@@ -184,8 +184,8 @@
     {
       "name": "JOOX音乐",
       "url": "https://hebijunge.github.io/musicfree-plugins/plugins/joox-source.plugin.js",
-      "version": "1.1.12",
-      "sha256": "2669358a73854142c48144ac1817919767449524396119ea676a038299a39025"
+      "version": "1.1.13",
+      "sha256": "02f6b3d04fd264f2f22456545db1378e3550ec98c49c896825102cf867a8aba1"
     },
     {
       "name": "djuu DJ",
