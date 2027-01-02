@@ -34,8 +34,8 @@
     {
       "name": "汽水音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qishui-source.plugin.js",
-      "version": "1.9.84",
-      "sha256": "1217b3fc1b59bb2f8b0344dc2611bdfaf236134d36ff41d4b53ed1b3c208120b"
+      "version": "1.9.86",
+      "sha256": "abb9cef1266514169acb4658b07f58ba44f6b45687e1f4d04eecb1e7d526e72c"
     },
     {
       "name": "B站",
