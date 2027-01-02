@@ -22,8 +22,8 @@
     {
       "name": "咪咕音乐",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/migu-source.plugin.js",
-      "version": "1.9.45",
-      "sha256": "15f261ea5541496b3afa566334d104f87621cb07aa170718cc2347cb71b8ee7a"
+      "version": "1.9.46",
+      "sha256": "468d5bc74676fdee3c6edbc26740976389336dffc9c62b349c5dbc923d582497"
     },
     {
       "name": "网易云音乐",
