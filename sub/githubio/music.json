@@ -4,62 +4,62 @@
     {
       "name": "5sing",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/5sing-source.plugin.js",
-      "version": "1.0.2",
-      "sha256": "df816c9679e92d237b2eada6079fffd536651b974788c5d5cb3e3a157c9a2448"
+      "version": "1.0.3",
+      "sha256": "3a153724ae6a84eba27da4ef663f3a5b00a682a2377b7662dd3c65fb302511e0"
     },
     {
       "name": "千千音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qianqian-source.plugin.js",
-      "version": "1.1.2",
-      "sha256": "6f025f21efaf9da17f41810fe3b85091b12a2ac1d4998929461c45ae42f81053"
+      "version": "1.1.3",
+      "sha256": "d1ed6b98be183c14aeaec1bb41eec98da31997092a21a0ccc21e27a40043e411"
     },
     {
       "name": "一听音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/1ting-source.plugin.js",
-      "version": "1.1.0",
-      "sha256": "e6e533957f3ff73071334c2ec87897fb58795fd8616b3678cf6c71381c64b2ad"
+      "version": "1.1.1",
+      "sha256": "aa94747c0c500b05782a68e33f93cf10e4628604d43435184919946dc913600d"
     },
     {
       "name": "街声",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/streetvoice-source.plugin.js",
-      "version": "1.1.1",
-      "sha256": "0952cc9fa4d4de14dab78a57812c6a6fe1908bba0ece50f9a59e566c11b037dd"
+      "version": "1.1.2",
+      "sha256": "fb04a66fb614f5b086d01fd73d3f8624bc9860aeeebe39303af80f72442233e7"
     },
     {
       "name": "快音",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kuaiyin-source.plugin.js",
       "version": "1.0.4",
-      "sha256": "7161ab7afe127d7225e202c00164a2ca41784fa8531507e2c0d1fd9f3bfa8bcc"
+      "sha256": "e2eeb00b619590be30d7a2ac5e0313054d38e6c00958bb7dc7ea155cd6fcc175"
     },
     {
       "name": "Apple Music",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/apple-music.plugin.js",
       "version": "1.0.4",
-      "sha256": "3f978c559a0ce4cb5ee69622cd8105644ab97446905de51f6c36a8a85fad3b95"
+      "sha256": "c53c8872b1ad30fa4094575c23acbd773466abdc4399ec7a3a4103227e54f79f"
     },
     {
       "name": "华为音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/hwmusic-source.plugin.js",
       "version": "1.0.4",
-      "sha256": "6dc23018f0f7636ee6174b9db6468cf6785150e07ea3db7d2c58885e91fd9f50"
+      "sha256": "8a85b049f1a221fc54d73e7557cdffed78531d0d064893d5a6f6612e672f5af4"
     },
     {
       "name": "Jamendo",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/jamendo-source.plugin.js",
       "version": "1.0.4",
-      "sha256": "ef23067a4061bc560b52972d12a11e12b5cef8d2775a6aa41b8464f6b8cf124f"
+      "sha256": "571e29f1d2cef3d94fc318149d096c308f0ead0aff63004fd5bbe2f438bb0f30"
     },
     {
       "name": "JOOX音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/joox-source.plugin.js",
-      "version": "1.1.9",
-      "sha256": "88791a415f0c37a06a1545b61efa9550657ad06182b29536c3131f5503577490"
+      "version": "1.1.10",
+      "sha256": "8a03681bd097b879cd289c5b4e0995fed1f7d54214de036bb77f0fecba3c0b58"
     },
     {
       "name": "好听轻音乐",
       "url": "https://fastly.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/htqyy-source.plugin.js",
       "version": "1.2.4",
-      "sha256": "91f182a7b9d31767bbf398582993e95bd42ded45c182f300ba3bc7e064b443f9"
+      "sha256": "015b047e04510c4f10858d631f9d5f0e12a7602ce2292091be62afa8bddce2aa"
     }
   ]
 }

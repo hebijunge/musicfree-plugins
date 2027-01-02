@@ -4,74 +4,74 @@
     {
       "name": "番茄畅听·有声书",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-audio-source.plugin.js",
-      "version": "1.2.1",
-      "sha256": "0b41ba90919f82e80006c398371c3e7621b34bf524e6c92f439165be8f16c406"
+      "version": "1.2.2",
+      "sha256": "7a3fbefc8954bafbe0329205c1d491ad6aafbed9d1a01dfee29933b5d4ea477f"
     },
     {
       "name": "番茄畅听",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/fanqie-source.plugin.js",
       "version": "1.4.1",
-      "sha256": "3fd96ebc1fed6485837397564e6ddf42966b753e07f69b0dc9a3956a49b3f625"
+      "sha256": "ae6e12a2c7957d9f10e57dffe713b89e3c1d9fc8c4b4c672d00a8b7819146aa7"
     },
     {
       "name": "懒人听书",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lrts-source.plugin.js",
-      "version": "1.2.0",
-      "sha256": "7393f29bc562e1a3b8c5a0b4fb2f91ddd36a67fd6e80250905d386465e8f9015"
+      "version": "1.2.1",
+      "sha256": "c65b7ba64a3b1473fc1f9c012263888ff99529b5571a0f3d3dc32d9675a8d411"
     },
     {
       "name": "博看听书",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/bokantingshu-source.plugin.js",
-      "version": "1.0.2",
-      "sha256": "5ba5b1adae15b0243fdda49f13d159f5e51d0424ced571e25f95369e891888bd"
+      "version": "1.0.3",
+      "sha256": "c921c96ed5845abc039aa78c860f525bb7ee12c18c89685b4b11ea9e2720d48f"
     },
     {
       "name": "猫耳FM",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/missevan-source.plugin.js",
-      "version": "1.2.0",
-      "sha256": "d8b2d6989e844d02ef24450dc428b9a413933f06cef1bbcb5badf646e846e07f"
+      "version": "1.2.1",
+      "sha256": "6f869f3eda9aebde458fa2ab353b84baabdb65ff27e102adcd5ef4634e25372b"
     },
     {
       "name": "蜻蜓FM",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qingting-source.plugin.js",
-      "version": "1.1.1",
-      "sha256": "a66368703cd64e1888a4583b2deefe0a5037dae6900077db1b7d12613c8eea74"
+      "version": "1.1.2",
+      "sha256": "9bc6fb44387eeb6b33acaa7295c819460fb15ff9a7131e4f59e557c9d954e102"
     },
     {
       "name": "喜马拉雅",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/ximalaya-source.plugin.js",
-      "version": "1.2.6",
-      "sha256": "d49a9a4cc7598d8f25132079a7fef787217f719e00a6cb1bea8e9eed4a7ddc01"
+      "version": "1.2.7",
+      "sha256": "fee2f0456325458fc113d6d2facd3840ea5c392509363264cabb0b1cbe74fcea"
     },
     {
       "name": "荔枝FM",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lizhi-source.plugin.js",
       "version": "1.0.3",
-      "sha256": "1753ca3b887efdbaa7ed79cc0de0681fe2341ec632c6f81969258bf578165b8c"
+      "sha256": "3b1acda6cd89b4d0c44008faf3649a38158d35e7a7d0e92878a89becfc31cb8b"
     },
     {
       "name": "网易云电台",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/neteaseradio-source.plugin.js",
-      "version": "1.1.5",
-      "sha256": "5678e3d34965561b11a70af7f313af597b89edbb59521089b8b43d315cbd134e"
+      "version": "1.1.6",
+      "sha256": "537fd5acbd2491bdddb9d883a002640518ec2af2c82687971c634fa726a4507a"
     },
     {
       "name": "CCTV听音",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/cctv-source.plugin.js",
       "version": "1.0.4",
-      "sha256": "f7d403fef6b6d676511f1225a182e33a6b64be0e4fb7a635a4b3de7bee8ef956"
+      "sha256": "745fd8ca318542f546908f15b75c0cdbe77b356e97144a72052a2b62fcc88cf4"
     },
     {
       "name": "相声评书",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/xiangsheng-pingshu-source.plugin.js",
       "version": "1.0.3",
-      "sha256": "d65e4bc6a376fa9352f92ebd85ef5c23375b22ac8eeb95fb0d7c23e25ce4dfe9"
+      "sha256": "f1284a336e7b44a74857567182f9fec8bf6446a3e44768f467a58bd072162ad5"
     },
     {
       "name": "Radio Browser",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/radio-browser.plugin.js",
       "version": "1.0.0",
-      "sha256": "db4b31a1ed1fcd2b517093c4a5abc6680427b06d10ccd823b6ebb2d2e3fb9c4c"
+      "sha256": "a68a07df359715000c874ea5be341025f4641d7dd23dafeea2636b0ae72ab117"
     }
   ]
 }
