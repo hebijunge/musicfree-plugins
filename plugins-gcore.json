@@ -4,14 +4,14 @@
     {
       "name": "QQ音乐",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qq-source.plugin.js",
-      "version": "1.9.71",
-      "sha256": "0a4ba90ece2b1e0176a7ffd7deba79605b7cbe18adb6f2c9b9206f0ade2fc2cf"
+      "version": "1.9.72",
+      "sha256": "7fe204e1dd66136df3554574f73e2cc0a0a864e7103041775ed326ed8edabc40"
     },
     {
       "name": "酷我音乐",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/kuwo-source.plugin.js",
-      "version": "1.9.54",
-      "sha256": "efacb893e26c333f16ff4be1b38f2020372c9e82c2325aea2f156ca3616e5471"
+      "version": "1.9.55",
+      "sha256": "40a2598120df1115115a3a1f3a3ec411b8a724a9f68d8c697a459fd1bfb2873e"
     },
     {
       "name": "酷狗音乐",
@@ -22,14 +22,14 @@
     {
       "name": "咪咕音乐",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/migu-source.plugin.js",
-      "version": "1.9.44",
-      "sha256": "58c891242dddc65465bca548138ad550ebd608ea656da3f13f0e195e1fe9e6d4"
+      "version": "1.9.45",
+      "sha256": "15f261ea5541496b3afa566334d104f87621cb07aa170718cc2347cb71b8ee7a"
     },
     {
       "name": "网易云音乐",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/netease-source.plugin.js",
-      "version": "1.9.77",
-      "sha256": "96578c7a1833b486cf83def80343271da6493e6379e258cf62affac9631130ac"
+      "version": "1.9.78",
+      "sha256": "0827288e93e671af010bc35517cbf217fdd41b967478dbfe7468ebc704c0176f"
     },
     {
       "name": "汽水音乐",
@@ -167,7 +167,7 @@
       "name": "网易云电台",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/neteaseradio-source.plugin.js",
       "version": "1.1.5",
-      "sha256": "9f8bb5227aaac7a624e255b2bc6e6533038de91c1f7c41916f1bafcb81859ae6"
+      "sha256": "5678e3d34965561b11a70af7f313af597b89edbb59521089b8b43d315cbd134e"
     },
     {
       "name": "CCTV听音",
@@ -233,7 +233,7 @@
       "name": "QQDJ",
       "url": "https://gcore.jsdelivr.net/gh/hebijunge/musicfree-plugins@master/plugins/qqdjs-source.plugin.js",
       "version": "1.2.3",
-      "sha256": "51c313bbb720e46154c09029cf93cdca3dab1f18a10b2e2bbbdaba33671cc41f"
+      "sha256": "2d2acf9b8e3d91011ffc95fed173e383240ccb933a8b96b02be954a6472423b2"
     },
     {
       "name": "36DJ",
