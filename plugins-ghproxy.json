@@ -4,38 +4,38 @@
     {
       "name": "QQ音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qq-source.plugin.js",
-      "version": "1.9.73",
-      "sha256": "3fe413815d2faf59f1223222091f29de0b6ec3d22cdf5694ddbfba7357004ed3"
+      "version": "1.9.74",
+      "sha256": "6bf4344ab161425dee1f36fa26cfd5b3ccaa5089ad705e585b4d7734371a9d07"
     },
     {
       "name": "酷我音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kuwo-source.plugin.js",
-      "version": "1.9.57",
-      "sha256": "280b0c1a24706b874c471cd612bcbf7f44e162428da02692c5e62e89a3758d8f"
+      "version": "1.9.58",
+      "sha256": "dbcace95e25157a5bcd16b2bffbca3302158830b3862afbfdec735a5be6cac42"
     },
     {
       "name": "酷狗音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/kugou-source.plugin.js",
-      "version": "1.9.69",
-      "sha256": "9a32a7393eb430cf37cef3598c3f8312681b0a52d3ebbcf8ed0096cfe83122a8"
+      "version": "1.9.70",
+      "sha256": "bf9b646782838853222577ce0befddd5a8c3bd143b84d23cb79b2aaefd798b76"
     },
     {
       "name": "咪咕音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/migu-source.plugin.js",
-      "version": "1.9.47",
-      "sha256": "82b1a39256705ad01017d007879df47d1a0884e92db314262fa5c710d0267378"
+      "version": "1.9.48",
+      "sha256": "1212eab0ef7d737d808858fff82aacc685a8acf96b54842e4870d565bbfa876a"
     },
     {
       "name": "网易云音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/netease-source.plugin.js",
-      "version": "1.9.79",
-      "sha256": "424e4b99540fa15025aa0872e1891f15b13050d2d4a15d488a3463e248defcb6"
+      "version": "1.9.80",
+      "sha256": "a748a17a5a3d0b232f67c0e7242ed164d24e92c151e5a3a22e15b9d6e2dd6a78"
     },
     {
       "name": "汽水音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/qishui-source.plugin.js",
-      "version": "1.9.87",
-      "sha256": "b08394394f19fe7d11647719b44104f2057bc8a1dfc35c57eb4cf1f440eedc2a"
+      "version": "1.9.88",
+      "sha256": "f4afd9c3aa61d995f90010bef40cb1c76e90a4b871a2385eb4ff36784260dc97"
     },
     {
       "name": "B站",
@@ -178,8 +178,8 @@
     {
       "name": "JOOX音乐",
       "url": "https://ghproxy.mirror.skybyte.me/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/joox-source.plugin.js",
-      "version": "1.1.10",
-      "sha256": "8a03681bd097b879cd289c5b4e0995fed1f7d54214de036bb77f0fecba3c0b58"
+      "version": "1.1.11",
+      "sha256": "62eaa81dc680893d742164004bdfc52acf609ae6a6d4b4bbc53bb00e88328963"
     },
     {
       "name": "djuu DJ",
